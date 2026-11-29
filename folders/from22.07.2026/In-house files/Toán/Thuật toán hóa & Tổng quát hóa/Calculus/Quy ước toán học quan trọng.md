@@ -82,5 +82,23 @@ Tin tôi đi =)), thật sự là ngày xưa, tôi thực sự vì nhận ra có
 
 Giải thích kỹ:
 
-Đâu là biến độc lập 
+**Thế nào là biến độc lập?** Tức là biến để điền đầu vào (input) vào, đảm bảo rằng nó thật sự là input gốc, không phải phụ thuộc vào 1 input nào khác.
+
+Ví dụ: Nếu như x(t), y(t), z(t) là hàm cho thấy vị trí tức thời của chất điểm tại thời điểm t thì cả ba hàm này đều phụ thuộc vào 1 biến độc lập t duy nhất;
+
+Tuy nhiên, giả sử ta có T(x,y,z,t), nó không phải T(x(t), y(t), z(t), t) và khác hoàn toàn. Nó coi x,y,z,t đều là các biến độc lập thật sự (tức các input gốc), và T chính là hàm trả về giá trị nhiệt độ của một điểm trong căn phòng trong 1 thời điểm t.
+
+**Các biểu diễn của các hàm:**
+
+F(x_1,...x_n) thì hàm F này là hàm đa biến;
+
+F(x_1(t), x_2(t),...,x_n(t)) thì hàm F này là hàm là hàm 1 biến nếu như ta nhìn **theo biến t**, nếu ta nhìn theo biến x_1,...,x_n thì nó là hàm đa biến, tuy nhiên điểm đặc biệt của loại hàm này là thực tế nó có nhiều góc nhìn, phụ thuộc vào cách ta xét **theo biến nào.**
+
+F_2(F_1(x(t))) hoặc đơn giản hơn là a(v(x(t))) là hàm hợp. Bởi vì: dx(t)/dt = v(t) = v(x(t)) do có 2 góc nhìn; và tương tự:  a(v(x(t))) hoặc  a(t) hoặc a(x(t));
+
+F(x(t), t) thực ra chính là hàm đa biến, và nó không phải F(x(t)), thử minh họa nhé: ∂F(x(t),t)/∂x(t) khác với ∂F(x(t),t)/∂t, có thể hiểu là F(x(t), t) mặc dù có x(t) nhưng t không nằm trọn hoàn toàn trong x(t) mà bị "thừa" ra ngoài.
+
+Hàm đa biến buộc phải dùng đạo hàm riêng (∂)!
+
+
 
