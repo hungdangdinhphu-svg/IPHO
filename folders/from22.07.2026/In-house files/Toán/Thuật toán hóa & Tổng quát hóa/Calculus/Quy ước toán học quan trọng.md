@@ -94,7 +94,7 @@ F(x_1,...x_n) thì hàm F này là hàm đa biến;
 
 F(x_1(t), x_2(t),...,x_n(t)) thì hàm F này là hàm là hàm 1 biến nếu như ta nhìn **theo biến t**, nếu ta nhìn theo biến x_1,...,x_n thì nó là hàm đa biến, tuy nhiên điểm đặc biệt của loại hàm này là thực tế nó có nhiều góc nhìn, phụ thuộc vào cách ta xét **theo biến nào.**
 
-F_2(F_1(x(t))) hoặc đơn giản hơn là a(v(x(t))) là hàm hợp. Bởi vì: dx(t)/dt = v(t) = v(x(t)) do có 2 góc nhìn; và tương tự:  a(v(x(t))) hoặc  a(t) hoặc a(x(t)), và **HÀM HỢP KHÔNG PHẢI HÀM ĐA BIẾN** hãy quan tâm đến quy tắc chuỗi.
+F_2(F_1(x(t))) hoặc đơn giản hơn là a(v(x(t))) là hàm hợp. Bởi vì: dx(t)/dt = v(t) = v(x(t)) do có 2 góc nhìn, tuy nhiên v(t) không phải v(x(t)) nên khi đạo hàm nhớ để ý; và tương tự:  a(v(x(t))) hoặc  a(t) hoặc a(x(t)), và **HÀM HỢP KHÔNG PHẢI HÀM ĐA BIẾN** hãy quan tâm đến quy tắc chuỗi.
 
 F(x(t), t) thực ra chính là hàm đa biến, và nó không phải F(x(t)), thử minh họa nhé: ∂F(x(t),t)/∂x(t) khác với ∂F(x(t),t)/∂t, có thể hiểu là F(x(t), t) mặc dù có x(t) nhưng t không nằm trọn hoàn toàn trong x(t) mà bị "thừa" ra ngoài.
 
