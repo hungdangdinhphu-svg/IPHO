@@ -110,4 +110,6 @@ mà $\frac{dx(t)}{dt} = v(x(t))$,
 
 suy ra: $$a(t) = v(x(t)) \frac{dv(x)}{dx}$$
 
-**Đa biến không có nghĩa là "chỉ dùng đạo hàm riêng":** Nếu các biến bên trong lại phụ thuộc vào một tham số chung (ví dụ $f(u(t), v(t))$), ta vẫn dùng quy tắc chuỗi đa biến:$$\frac{df}{dt} = \frac{\partial f}{\partial u}\frac{du}{dt} + \frac{\partial f}{\partial v}\frac{dv}{dt}$$
+**Đa biến không có nghĩa là "chỉ dùng đạo hàm riêng":** Nếu các biến bên trong lại phụ thuộc vào một tham số chung (ví dụ $f(u(t), v(t))$), ta vẫn dùng quy tắc chuỗi đa biến:
+
+$$\frac{df}{dt} = \frac{\partial f}{\partial u}\frac{du}{dt} + \frac{\partial f}{\partial v}\frac{dv}{dt}$$
