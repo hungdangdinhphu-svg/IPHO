@@ -100,5 +100,13 @@ F(x(t), t) thực ra chính là hàm đa biến, và nó không phải F(x(t)), 
 
 Hàm đa biến buộc phải dùng đạo hàm riêng (∂)!
 
+**Quy tắc chuỗi (Chain Rule) giải quyết**
 
+$$\frac{da(v(x(t)))}{dt} = \frac{da(v)}{dv} \cdot \frac{dv(x)}{dx} \cdot \frac{dx(t)}{dt}$$
+
+$$a(t) = \frac{dv(x(t))}{dt} = \frac{dv(x)}{dx} \cdot \frac{dx(t)}{dt}$$
+
+mà $\frac{dx(t)}{dt} = v(x(t))$,
+
+suy ra: $$a(t) = v(x(t)) \frac{dv(x)}{dx}$$
 
