@@ -13,6 +13,8 @@ Bạn có thể thấy rất nhiều kiến thức và thông tin không phải 
 
 Thậm chí, từ lúc tôi bắt đầu viết tài liệu này, tôi còn chưa được vào Đại Học (do tôi còn nhỏ tuổi), nên có thể thấy tài liệu này tôi viết nó trong nhiều năm (từ tài khoản cũ sang mới), tức là tài liệu này không phải của chuyên gia đâu nhé.
 
+Mặc dù các file chủ yếu là .md (markdown), tuy nhiên github thường xuyên xuất hiện nhiều lỗi hiển thị (chứ bản thân file đó không có lỗi), hãy đổi sang ứng dụng/phần mềm/web hiển thị khác khi phát hiện lỗi.
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
