@@ -113,3 +113,7 @@ suy ra: $$a(t) = v(x(t)) \frac{dv(x)}{dx}$$
 **Đa biến không có nghĩa là "chỉ dùng đạo hàm riêng":** Nếu các biến bên trong lại phụ thuộc vào một tham số chung (ví dụ $f(u(t), v(t))$), ta vẫn dùng quy tắc chuỗi đa biến:
 
 $$\frac{df}{dt} = \frac{\partial f}{\partial u}\frac{du}{dt} + \frac{\partial f}{\partial v}\frac{dv}{dt}$$
+
+**Mở rộng:**
+
+Dù $F$ là hàm 2 biến $F(x, t)$, nhưng vì $x$ lại là hàm theo $t$ ($x = x(t)$), nên khi thay $x(t)$ vào, $F$ thực chất trở thành một hàm hợp một biến phụ thuộc duy nhất vào $t$. Vì vậy, việc lấy đạo hàm toàn phần $\frac{dF}{dt}$ hoàn toàn hợp lệ.Công thức tổng quát của nó là:$$\frac{dF}{dt} = \frac{\partial F}{\partial x} \cdot \frac{dx}{dt} + \frac{\partial F}{\partial t}$$
