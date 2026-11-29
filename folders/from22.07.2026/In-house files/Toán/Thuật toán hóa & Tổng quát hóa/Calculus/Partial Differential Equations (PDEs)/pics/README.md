@@ -6,4 +6,8 @@ Câu chuyện:
 
 "Lúc tôi giảng cho em lớp 10 này là ODEs mô tả kiểu 1 "quỹ đạo" còn PDEs thì là mô tả 1 trường, thì em ấy tỏ ra khá nhức đầu và gửi tôi cái này"
 
+Có thể thấy em ấy đang cố gắng hiểu rằng hàm f(x_1,...x_n) với việc ta coi x_1,...x_n là không bị "đứt gãy" và chúng liên tục thì tồn tại mọi giá trị x_1,...,x_n trong khi f thì hiếm khi mới tồn tại mọi giá trị f, có thể thấy là do x_1,...,x_n là liên tục và là các biến độc lập thực sự, còn f là biến phụ thuộc (hàm);
+
+
+
 +) 
