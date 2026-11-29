@@ -74,7 +74,7 @@ Họ đôi khi bị "hallucination" như 1 con AI vậy, đưa ra những câu n
 Họ trông như cố gắng "lợi dụng" một cái "bảo hiểm duy nhất" là câu : "Dĩ nhiên, tôi có sai sót.", và dùng nó để bao biện cho mọi thứ dù họ sai hay đúng.
 Lý do tôi viết ra những thứ trên, thật ra mục đích chính của tôi không phải nói rằng mọi người không nên yêu đương. Mà là, tôi nhận ra sự tương đồng giữa vụ việc yêu đương này với nhiều vấn đề quan trọng trong cuộc sống, rằng con người nhiều khi rất "buồn cười".
 Và tôi nghĩ thứ đáng quan tâm nhất mà tôi đã đề cập nãy giờ, đó chính là thứ nhìn như "an toàn nhất" : "Dĩ nhiên, tôi có sai sót.". Tôi đánh giá nó có thể được xem là "cực kỳ nguy hiểm và tinh vi trong nhiều thứ". 
-À còn lý do có kha khá lỗi sai đáng kể, là vì AI hỗ trợ tôi viết =))
+À còn lý do có kha khá lỗi sai đáng kể, là vì AI hỗ trợ tôi viết =)), kiểu tôi xài kết hợp vài cái gemini, claude, deepseek chứ cx ko dùng riêng con nào nên đừng hỏi, tôi thấy lúc nào cái nào ok thì xài th
 
 Cơ mà công nhận rằng t tin rằng việc bất kỳ ai thật sự "vô cảm" có vẻ như không khả thi, vì họ vẫn là người:p, trừ khi não của họ nó bị cái gì đó giống kiểu dị tật hoặc bị đập đầu hay j đó idk, hoặc do gen, mà mấy cái này khó
 
