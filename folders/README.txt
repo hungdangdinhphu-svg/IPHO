@@ -4,7 +4,7 @@ Cấu trúc: "fromDD/MM/YYYY" như cách đọc thôi, folder đó được tạ
 
 Document map (as of now):
 
-"from22.07.2026" folder : Nơi chứa tài liệu cho chuẩn bị kỳ thi IPHO, VPHO, "KỲ THI CHỌN ĐỘI TUYỂN HỌC SINH GIỎI THPT NĂM HỌC 2027-2028 (TP.HCM, Môn Vật Lý)"
+"from22.07.2026" folder : Nơi chứa tài liệu cho chuẩn bị kỳ thi IPHO, VPHO, "KỲ THI CHỌN ĐỘI TUYỂN HỌC SINH GIỎI THPT NĂM HỌC 2027-2028 (TP.HCM, Môn Vật Lý)", Giải Tích, Đại Số, Lý Thuyết Thông Tin, Triết Học, Vật Lý,...
 
 "from13.08.2026" folder : Nơi chứa tài liệu cho chuẩn bị kỳ thi Olympic Vật Lý TP.HCM — Khối 10
 
