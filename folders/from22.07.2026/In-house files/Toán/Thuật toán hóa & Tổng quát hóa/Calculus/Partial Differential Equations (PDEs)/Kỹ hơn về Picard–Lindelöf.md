@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/1z54u7083oc9zn6u4r
+
 # Giảng đầy đủ: Định lý tồn tại–duy nhất Picard–Lindelöf
 
 ## 0. Câu định nghĩa mở đầu (theo đúng quy ước của bạn)
