@@ -15,6 +15,10 @@ Thậm chí, từ lúc tôi bắt đầu viết tài liệu này, tôi còn chư
 
 Mặc dù các file chủ yếu là .md (markdown), tuy nhiên github thường xuyên xuất hiện nhiều lỗi hiển thị (chứ bản thân file đó không có lỗi), hãy đổi sang ứng dụng/phần mềm/web hiển thị khác khi phát hiện lỗi.
 
+# Bắt đầu xem
+
+Vào đây để xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
