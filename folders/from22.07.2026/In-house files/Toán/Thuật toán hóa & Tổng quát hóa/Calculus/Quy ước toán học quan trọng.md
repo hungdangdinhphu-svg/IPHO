@@ -80,7 +80,7 @@ Tin tôi đi =)), thật sự là ngày xưa, tôi thực sự vì nhận ra có
 
 ---
 
-Giải thích kỹ:
+# Giải thích kỹ:
 
 **Thế nào là biến độc lập?** Tức là biến để điền đầu vào (input) vào, đảm bảo rằng nó thật sự là input gốc, không phải phụ thuộc vào 1 input nào khác.
 
