@@ -118,7 +118,7 @@ $$\frac{df}{dt} = \frac{\partial f}{\partial u}\frac{du}{dt} + \frac{\partial f}
 
 Dù $F$ là hàm 2 biến $F(x, t)$, nhưng vì $x$ lại là hàm theo $t$ ($x = x(t)$), nên khi thay $x(t)$ vào, $F$ thực chất trở thành một hàm hợp một biến phụ thuộc duy nhất vào $t$. Vì vậy, việc lấy đạo hàm toàn phần $\frac{dF}{dt}$ hoàn toàn hợp lệ.Công thức tổng quát của nó là: $$\frac{dF}{dt} = \frac{\partial F}{\partial x} \cdot \frac{dx}{dt} + \frac{\partial F}{\partial t}$$
 
-
+thế f(z(x), m(x)) thì sao, đạo hàm f theo x? : $$\frac{df}{dx} = \frac{\partial f}{\partial z} \cdot \frac{dz}{dx} + \frac{\partial f}{\partial m} \cdot \frac{dm}{dx}$$
 
 
 
