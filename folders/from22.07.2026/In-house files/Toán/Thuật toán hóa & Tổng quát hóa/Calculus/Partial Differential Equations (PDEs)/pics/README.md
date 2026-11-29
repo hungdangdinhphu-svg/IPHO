@@ -8,6 +8,6 @@ Câu chuyện:
 
 Có thể thấy em ấy đang cố gắng hiểu rằng hàm f(x_1,...x_n) với việc ta coi x_1,...x_n là không bị "đứt gãy" và chúng liên tục thì tồn tại mọi giá trị x_1,...,x_n trong khi f thì hiếm khi mới tồn tại mọi giá trị f, có thể thấy là do x_1,...,x_n là liên tục và là các biến độc lập thực sự, còn f là biến phụ thuộc (hàm);
 
-Còn nếu kiểu ta có mấy cái như f(x(t), y(t), z(t)) thì thường điều này rất phổ biến trong các bài vật lý thông thường, rằng thực tế khi 1 chất điểm di chuyển khi thời gian trôi sẽ có cấu trúc rất phổ biến như vậy; nhưng có những bài vật lý mà hàm f(x,y,z,t) tức x,y,z ngang hàng với t đều là biến độc lập chứ ko còn là hàm của t nữa
+Còn nếu kiểu ta có mấy cái như f(x(t), y(t), z(t)) thì thường điều này rất phổ biến trong các bài vật lý thông thường, rằng thực tế khi 1 chất điểm di chuyển khi thời gian trôi sẽ có cấu trúc rất phổ biến như vậy; nhưng có những bài vật lý mà hàm f(x,y,z,t) tức x,y,z ngang hàng với t đều là biến độc lập chứ ko còn là hàm của t nữa, kiểu như T(x,y,z,t) là hàm nhiệt độ trong phòng bạn chẳng hạn
 
 +) 
