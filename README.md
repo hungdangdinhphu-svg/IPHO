@@ -9,6 +9,8 @@ Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế t
 
 Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
 
+Bạn có thể thấy rất nhiều kiến thức và thông tin không phải trọng tâm nằm trong thư mục liên quan đến kỳ thi VPHO/IPHO, bởi vì lúc còn ở THCS (tôi thật sự rảnh rỗi) tôi đã có góc nhìn như thế với toán và lý (kiểu như nhìn chúng thông qua Triết và Information Theory chẳng hạn), nên tôi mới quăng vào, vì đó là cách tôi hiểu thế giới, dù nó không phổ biến, nhưng tôi tin nó rất đáng quan tâm.
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
