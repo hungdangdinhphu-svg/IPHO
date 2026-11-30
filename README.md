@@ -459,6 +459,18 @@ Lưu ý: x_1 x_2 x_3 ... x_n y_1 y_2 y_3 .... y_m là biểu diễn các số, k
 
 "
 
+" kiểu vầy nè: $$\frac{\overline{x_1 x_2 \dots x_n y_1 y_2 \dots y_m}}{10^m} = \overline{x_1 x_2 \dots x_n},\overline{y_1 y_2 \dots y_m}$$ "
+
+" T có bổ sung cho khứa đó vài ý tưởng: 
+
+$$\sum_{i=1}^{n} x_i 10^{n - i + m} + \sum_{j=1}^{m} y_j 10^{m - j}$$
+
+Khi chia cả biểu thức này cho $10^m$ phần nguyên tách ra thành $\sum_{i=1}^{n} x_i 10^{n-i}$ còn phần thập phân thành $\sum_{j=1}^{m} y_j 10^{-j}$
+
+
+
+"
+
 Farewell.
 
 
