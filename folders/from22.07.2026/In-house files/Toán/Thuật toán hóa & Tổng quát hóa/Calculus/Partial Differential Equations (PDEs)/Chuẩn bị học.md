@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/2duq053cclq764ua7b
+
 # Nền tảng cần có trước khi đọc "PDEs từ A→Z"
 
 > **Đối tượng:** người đã học xong ODE (phương trình vi phân thường) năm 1–2 đại học — tức đã biết: đạo hàm, tích phân một biến, nghiệm ODE tuyến tính cấp 1–2 hệ số hằng, hệ ODE tuyến tính, định lý tồn tại–duy nhất Picard–Lindelöf.
