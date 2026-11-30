@@ -447,6 +447,8 @@ idk, trong lớp học, nếu t nhớ không sai thì nó trông như vầy, có
 
 "Ta biết rằng, khi tên lửa (trên lý thuyết, đã qua modeling rất nhiều) đi lên với gia tốc = vector0, thì F = ma, và vậy thì làm sao để ta biết cần làm gì để tên lửa vẫn đi lên, chứ không đứng im tại chỗ, ý tôi là công thức II Newton cho ta tận 2 trường hợp?": Trả lời : "Khi gia tốc bằng \(\vec{0}\) (\(\vec{F}_{\text{hợp}} = m\vec{0} = \vec{0}\)), định luật II Newton không tự phân biệt giữa đứng yên và chuyển động thẳng đều đi lên; để tên lửa đi lên và duy trì chuyển động đó, ta phải tạo ra vận tốc hướng lên trước rồi mới cân bằng lực."
 
+"thật ra =)), ngày xưa tôi tự tái phát minh na ná One-Time Pad trong lúc nghịch máy tính cầm tay đó ní, trc đó tôi có check RSA 2048, nhưng tôi thấy nản lòng khi xài RSA hay SHA trên máy tính cầm tay rách casio fx580vnx, thế là tôi tự nghĩ ra xor cho bất khả thi giải ngược =)), kiểu lấy mật khẩu dài ngang ngửa tín hiệu, rồi xor 2 cái đó vào với nhau, là về cơ bản không phải do không có đủ thời gian để giải ngược, mà là không mang đủ thông tin để giải ngược, tức chỉ có người biết mật khẩu mới giải ngược được, và thậm chí có cả tỷ tỷ năm cũng vậy, điểm yếu là đòi hỏi mật khẩu rất dài thôi"
+
 Farewell.
 
 
