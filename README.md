@@ -449,6 +449,16 @@ idk, trong lớp học, nếu t nhớ không sai thì nó trông như vầy, có
 
 "thật ra =)), ngày xưa tôi tự tái phát minh na ná One-Time Pad trong lúc nghịch máy tính cầm tay đó ní, trc đó tôi có check RSA 2048, nhưng tôi thấy nản lòng khi xài RSA hay SHA trên máy tính cầm tay rách casio fx580vnx, thế là tôi tự nghĩ ra xor cho bất khả thi giải ngược =)), kiểu lấy mật khẩu dài ngang ngửa tín hiệu, rồi xor 2 cái đó vào với nhau, là về cơ bản không phải do không có đủ thời gian để giải ngược, mà là không mang đủ thông tin để giải ngược, tức chỉ có người biết mật khẩu mới giải ngược được, và thậm chí có cả tỷ tỷ năm cũng vậy, điểm yếu là đòi hỏi mật khẩu rất dài thôi"
 
+"
+
+t thấy 1 khứa lớp 10 vốn ko hiểu cách tính toán với số thực mà máy tính nhả về, kiểu 123,456789 =)), thành ra nó bắt đầu hôm nay nó tự suy nghĩ ra bài toán thử thách bản thân kiểu như (0,003)^2 và (0,003)*36 thì ra đáp án như nào, sau đó nó thấy rất nhiều số thực có thể chuyển về phân số, sau đó nó tự đẻ ra công thức tổng quát mục đích của nó như này:
+
+( x_1 x_2 x_3 ... x_n y_1 y_2 y_3 .... y_m ) / 10^m = x_1 x_2 x_3 ... x_n , y_1 y_2 y_3 ... y_m
+
+Lưu ý: x_1 x_2 x_3 ... x_n y_1 y_2 y_3 .... y_m là biểu diễn các số, không phải các phép nhân, tích.
+
+"
+
 Farewell.
 
 
