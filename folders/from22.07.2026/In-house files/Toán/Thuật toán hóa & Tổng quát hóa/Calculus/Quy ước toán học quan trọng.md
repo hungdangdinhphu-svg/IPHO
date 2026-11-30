@@ -94,7 +94,7 @@ Và chúng ta chỉ coi các input gốc là các tham số, ngoài ra, tất c�
 
 F(x_1,...x_n) thì hàm F này là hàm đa biến;
 
-F(x_1(t), x_2(t),...,x_n(t)) thì hàm F này là hàm là hàm 1 biến nếu như ta nhìn **theo biến t**, nếu ta nhìn theo biến x_1,...,x_n thì nó là hàm đa biến, tuy nhiên điểm đặc biệt của loại hàm này là thực tế nó có nhiều góc nhìn, phụ thuộc vào cách ta xét **theo biến nào.**
+F(x_1(t), x_2(t),...,x_n(t)) thì hàm F này là hàm là hàm 1 biến nếu như ta nhìn **theo biến t**, nếu ta nhìn theo biến x_1,...,x_n thì nó là hàm đa biến, tuy nhiên điểm đặc biệt của loại hàm này là thực tế nó có nhiều góc nhìn, phụ thuộc vào cách ta xét **theo biến nào.** ; Lý do khi giải ODEs, ta vẫn cho F là hàm đa biến là vì ta thậm chí còn chẳng có hàm x(t), vì hàm x(t) là ẩn đang cần tìm =)), sau khi có hàm x(t) tường minh đầy đủ rồi thì mới tính tiếp nhé.
 
 F_2(F_1(x(t))) hoặc đơn giản hơn là a(v(x(t))) là hàm hợp. Bởi vì: dx(t)/dt = v(t) = v(x(t)) do có 2 góc nhìn, tuy nhiên v(t) không phải v(x(t)) nên khi đạo hàm nhớ để ý; và tương tự:  a(v(x(t))) hoặc  a(t) hoặc a(x(t)), và **HÀM HỢP KHÔNG PHẢI HÀM ĐA BIẾN** hãy quan tâm đến quy tắc chuỗi.
 
