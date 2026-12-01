@@ -1,5 +1,5 @@
 # IPHO+ (and More)
-IPHO
+IPHO.
 
 **Tổng hợp các tài liệu (từ Internet), và Tôi cũng viết ra nhiều tài liệu để phục vụ cho việc học IPHO, VPHO,..v.v**
 
