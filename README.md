@@ -349,6 +349,19 @@ ko thấy vô lý à?"
 [17/11/2026 21:02:13] Hưng: th t đi học tiếp, hết h r 
 "
 
+Tôi có nghĩ như vầy :
+
+"Nếu có sự khác biệt điểm số giữa người A (điểm thấp) và B (giỏi) trong HSGQG Lý, chắc chắn chỉ có thể đến từ 1 "đường tắt" nào đó trong vấn đề tìm kiếm. Thường thì là : Hiểu sâu lý thuyết, hoặc thuộc các pattern, dạng bài quen thuộc, hoặc có 1 "cách mò mẫm" tuyệt vời nào gần như chắc chắn tốt hơn, hoặc first principles,...
+
+Và điểm chung của "đường tắt" đó là: Có thể truyền đạt cho A thông qua lý thuyết được, và không yêu cầu A phải là người xuất chúng, đúng hơn là chỉ cần có người thầy tốt hoặc tự học và chăm chỉ.
+
+Vì nếu B điểm cao hơn A trong vấn đề tìm kiếm thuần túy và không có "đường tắt" nào, gần như bất khả thi, hay bất khả thi trong không gian đủ rộng.
+
+Nếu có ai phản biện kiểu như liệu có vấn đề nào ngoài việc sở hữu "các đường tắt trong vấn đề tìm kiếm" hay không, tôi sẽ bảo chủ yếu là hãy học, hãy hiểu, hãy hiểu sâu sắc, hãy đào thật sâu vào lý thuyết thay vì chỉ đào sâu vào bài tập, tại vì bản thân tôi, dành 60% thời gian cho lý thuyết, tôi tự đọc thêm trên wikipedia, tôi xem thêm 3blue1brown, tôi lên youtube xem, tôi suy nghĩ sâu sắc về lý thuyết, lịch sử của lý thuyết, bản chất, first principles,... Kiểu vậy á, và cái này thì chuẩn bị trước được, dĩ nhiên thường cần 1 người thầy giỏi, hoặc là cách học đúng, và cách học đúng thì cũng ghi ra thành lý thuyết được."
+
+
+Đặc biệt là, trong phần 'Có thể truyền đạt cho A thông qua lý thuyết' là cực kỳ trọng tâm mà tôi muốn nói sau chứng minh về search problem, vì dĩ nhiên, nếu B là một con người tốt bụng và kiểu "có tâm hồn rất trong sáng và tuyệt vời rộng mở", thì B cũng khó mà có viết ra được lý thuyết đó, không phải nó không tồn tại, nhiều người cứ ngay lập tức biến nó thành bài toán copy nơ-ron thần kinh não bộ của người khác, thực tế thì tôi công nhận rằng nếu so sánh với việc biểu diễn lý thuyết đó ra giấy để truyền đạt sẽ khá khó nhằn, nhưng nó thật sự khả thi, và đúng là, tôi nghĩ bản thân đã làm được việc này rất gần trong repo git mà bạn đang đọc rồi.
+
 "Trong khoa học, việc tự tái phát minh lại một chân lý đã có sẵn không làm tăng thêm kho tàng tri thức của nhân loại, nhưng nó lại chứng minh một thứ còn quan trọng hơn đối với một người trẻ: cỗ máy tạo ra lý thuyết trong đầu họ thực sự hoạt động."
 
 "Nếu mà bắt buộc phải dùng máy tính (laptop) khi học, nhưng ko tập trung học đc, nên thử rút dây chuột hoặc vứt cái con chuột vào thùng rác, chuyển sang xài touchpad, nói chung sẽ ko thể chơi game fps hay game sâu được, và dễ tập trung hơn, nhưng đừng lướt tiktok hay gì đó giống shorts"
