@@ -13,3 +13,6 @@ Document map (as of now):
 (DD/MM/YYYY)
 
 "from18.10.2026" folder : Chemistry
+
+Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
+
