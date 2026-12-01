@@ -133,6 +133,8 @@ Có 1 số ví dụ như việc tôi học Lý Thuyết Thông Tin và câu chuy
 
 Tôi nhận ra nhiều thứ đáng kinh ngạc, đó là những lý thuyết rất trừu tượng hoặc có vẻ không liên quan có thể là ngôn ngữ chính để mô tả thứ bạn đang tiếp xúc. Kiểu như lý thuyết thông tin & Triết học & Abstract Algebra mô tả gần hết Vật Lý và Toán chẳng hạn?
 
+https://youtu.be/H3dXXNfZecI?t=897
+
 Tôi có nhiều lần cố gắng tìm kiếm xem bản thân là bẩm sinh hay là do đi đúng cách, nhìn chung thì nếu bạn đọc phần không gian tìm kiếm bên dưới thì bạn sẽ thấy rằng chủ lực là do đi đúng cách, có điều, đúng là tôi có 1 khả năng tôi nghĩ hơi ít người quan tâm, kiểu như tôi sẽ lâu lâu hơi chán mà "tự tái phát minh" lại một khái niệm nào đó, giống kiểu lúc tôi muốn tự chế ra 1 con AI, tôi tự nhiên nghĩ đến phần khái niệm meta-learning, và đó cũng là lý do tôi tôi có thể đa ngành đến vậy, tôi thấy đây là thứ duy nhất đặc biệt với tôi.
 
 chiến tranh nó liên quan đến Turing và https://vi.wikipedia.org/wiki/Blitzkrieg, dầu mỏ:3; https://vi.wikipedia.org/wiki/Ch%E1%BB%A7_ngh%C4%A9a_Stalin; https://vi.wikipedia.org/wiki/Ch%E1%BB%A7_ngh%C4%A9a_Marx%E2%80%93Lenin
