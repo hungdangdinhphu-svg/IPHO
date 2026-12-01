@@ -70,6 +70,8 @@ Nếu có vấn đề gì muốn giải quyết, có thể bao gồm cả vấn 
 
 (Cảnh báo tôi đang yapping, đừng đọc vì nó cringe)
 
+**Tôi không khuyến cáo đọc phần bên dưới, tôi giữ lại vì theo nguyên tắc không xóa những sai lầm, tuy nhiên đúng là phần bên dưới ngày trước (từ rất lâu) tôi viết có nhiều thứ thật sự tôi thấy rất quan trọng.**
+
 
 Sau khi đọc câu "Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn." chắc nhiều người vẫn sẽ nhận xét và góp ý với tâm trạng mà tôi đánh giá là "toxic". Có điều, tôi có 1 thứ muốn kể:
 
