@@ -1,7 +1,7 @@
 # IPHO+ (and More)
 IPHO
 
-**Tổng hợp các tài liệu (từ Internet), và Tôi cũng viết ra nhiều tài liệu để phục vụ cho việc học IPHO, VPHO,..v.v**
+**Tổng hợp các tài liệu (từ Internet), và Tôi cũng viết ra nhiều tài liệu để phục vụ cho việc học IPHO, VPHO,..v.v và Mở rộng lên Đại học và Sau đại học (Nghiên cứu sinh) về Toán và Vật Lý**
 
 Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế thì có cả nhiều kỳ thi khác. Nhưng thực tế, từ mức IPHO cho tới thậm chí nghiên cứu (sau đại học) hay đại học, tôi đều gộp vào IPHO hết =)), do tôi thấy những người thật sự giỏi như vậy (vào được IPHO) thì họ hiển nhiên có đủ năng lực và tiềm năng để học thêm. Thực tế thì tôi còn gom gần như hết Giải Tích (kể cả nghiên cứu sinh Toán ở PDEs Ewans) lẫn Vật Lý.
 
