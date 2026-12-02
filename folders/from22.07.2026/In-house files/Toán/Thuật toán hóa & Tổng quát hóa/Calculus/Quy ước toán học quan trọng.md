@@ -88,7 +88,7 @@ Ví dụ: Nếu như x(t), y(t), z(t) là hàm cho thấy vị trí tức thời
 
 Tuy nhiên, giả sử ta có T(x,y,z,t), nó không phải T(x(t), y(t), z(t), t) và khác hoàn toàn. Nó coi x,y,z,t đều là các biến độc lập thật sự (tức các input gốc), và T chính là hàm trả về giá trị nhiệt độ của một điểm trong căn phòng trong 1 thời điểm t.
 
-Và chúng ta chỉ coi các input gốc là các tham số, ngoài ra, tất cả còn lại đều dùng hàm phụ thuộc vào các tham số gốc hết.
+Và chúng ta chỉ coi các input gốc là các tham số, ngoài ra, tất cả còn lại đều dùng hàm phụ thuộc vào các tham số gốc hết. (Có thể thấy rằng biến độc lập t tỏ ra thường xuyên chính là tham số)
 
 **Các biểu diễn của các hàm:**
 
