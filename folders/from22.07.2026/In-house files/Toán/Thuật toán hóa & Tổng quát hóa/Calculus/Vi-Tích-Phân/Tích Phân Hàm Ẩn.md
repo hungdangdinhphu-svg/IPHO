@@ -1,6 +1,8 @@
 "Tích phân hàm ẩn là một dạng toán vận dụng cao (VDC, nâng cao, khó …) thường gặp trong các đề thi thử THPT Quốc gia 2020 môn Toán, nhưng dạng toán này lại ít được đề cập đến trong sách giáo khoa Giải tích 12, điều này đã gây không ít khó khăn cho học sinh trong quá trình định hướng và tìm lời giải." -Đặng Việt Đông
 
 
+https://toanmath.com/2020/03/cac-dang-tich-phan-ham-an-dien-hinh-dang-viet-dong.html
+
 
 
 
