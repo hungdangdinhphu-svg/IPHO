@@ -498,7 +498,7 @@ Khi chia cả biểu thức này cho $10^m$ phần nguyên tách ra thành $\sum
 
 "em nghĩ vì toán đẹp, em nghĩ có thể ai cũng thấy toán tồn tại vẻ đẹp nhưng họ gặp khó khăn với việc tiếp cận đúng cách với vẻ đẹp đó, đôi khi việc được hướng dẫn hoặc tự tìm tòi những thứ thú vị của vũ trụ lại dẫn đến toán, và đôi khi có thể trong 1 ngày đẹp nào đó trong đời ta lại không thấy ghét toán nữa, chỉ ác cảm với toán trên trường, em học nó từ sớm chỉ với lý do tìm niềm vui" 
 
-
+hm... tôi có hỏi thận trọng rằng liệu có phải do tiếp cận sớm nên không dính định kiến xã hội làm cho bản thân tệ đi hơn hay ko, em ấy có bảo rằng, "ngay từ cấp hai thì ai cũng được ba mẹ kỳ vọng điểm cao rồi anh ạ ^^"
 
 Farewell.
 
