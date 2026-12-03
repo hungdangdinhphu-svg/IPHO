@@ -6,7 +6,9 @@
 
 Phần hệ cơ số n (Binary, Decimal, Hex,...), ta có thể dùng cấu trúc: (Mật khẩu-dạng số) xor (Tín hiệu, dữ liệu đã số hóa) = (Dữ liệu sau mã hóa) ; Và áp dụng xor ngược kèm với Mật khẩu để thu được tín hiệu ban đầu; Đây là cách mã hóa rất đáng quan tâm trên dòng máy tính này nhờ tốc độ (dễ thực hiện) và không thể bẻ ngược được do vấn đề về thông tin chứ không chỉ dựa vào việc bùng nổ tính toán do computation. Nhưng nó có trade-off là mật khẩu cần có độ dài ngang ngửa tín hiệu truyền đi.
 
+Nhìn chung, cần đảm bảo rằng bạn không làm sai quy trình, thường thì vấn đề là bạn sẽ không tuân thủ quy trình mã hóa đúng cách mà tự ý chỉnh sửa cách thực hiện, dẫn đến lỗi phổ biến:
 
+Nếu dùng cùng một mật khẩu $K$ để mã hóa hai tin nhắn $P_1$ và $P_2$, kẻ nghe lén chỉ cần lấy hai bản mã XOR với nhau: $$(P_1 \oplus K) \oplus (P_2 \oplus K) = P_1 \oplus P_2$$
 
 
 
