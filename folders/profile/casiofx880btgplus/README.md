@@ -2,4 +2,4 @@
 
  7.475 bit (hay 0,934375 KB).
 
- 
+ Còn phần Ma Trận (Matrix) của Casio fx-880BTG có thể chứa 10*4*4*4 = 640 chữ số. Khoảng ~0,26 KB.
