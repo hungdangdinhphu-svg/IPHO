@@ -3,3 +3,5 @@
  7.475 bit (hay 0,934375 KB).
 
  Còn phần Ma Trận (Matrix) của Casio fx-880BTG có thể chứa 10*4*4*4 = 640 chữ số. Khoảng ~0,26 KB.
+
+Phần hệ cơ số n (Binary, Decimal, Hex,...), ta có thể dùng cấu trúc: (Mật khẩu-dạng số) xor (Tín hiệu, dữ liệu đã số hóa) = (Dữ liệu sau mã hóa) ; Và áp dụng xor ngược kèm với Mật khẩu để thu được tín hiệu ban đầu; Đây là cách mã hóa rất đáng quan tâm trên dòng máy tính này nhờ tốc độ (dễ thực hiện) và không thể bẻ ngược được do lý thuyết thông tin.
