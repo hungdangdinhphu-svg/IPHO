@@ -10,7 +10,7 @@ Nhìn chung, cần đảm bảo rằng bạn không làm sai quy trình, thườ
 
 Nếu dùng cùng một mật khẩu $K$ để mã hóa hai tin nhắn $P_1$ và $P_2$, kẻ nghe lén chỉ cần lấy hai bản mã XOR với nhau: $$(P_1 \oplus K) \oplus (P_2 \oplus K) = P_1 \oplus P_2$$
 
-
+Lúc này mật khẩu $K$ bị triệt tiêu hoàn toàn và dữ liệu gốc có thể bị phân tích tần suất để giải mã.
 
 
 
