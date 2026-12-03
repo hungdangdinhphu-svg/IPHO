@@ -37,7 +37,13 @@ Yếu tố ngẫu nhiên $K$ đã biến mất. $D$ bây giờ là sự chồng 
 Màn hình chính của Casio fx-880BTG Plus chỉ hiển thị tối đa 10 chữ số (hoặc 12 chữ số ở chế độ chữ nhỏ), nhưng bộ nhớ ngầm bên trong sẽ lưu tới 23 chữ số cho mỗi kết quả để tính toán chính xác.
 Để xem được các chữ số ẩn phía sau, bạn dùng phương pháp trừ đi phần đầu đã hiển thị.
 
+Ví dụ: 
 
+B1: Tính pi xấp xỉ ra 3,141592654; Hãy bỏ chữ số cuối cùng vì Casio tự làm tròn; Vậy ta có 3,14159265
+
+B2: Lấy pi - 3,14159265 = 3.589793238
+
+Vậy ta có: 3,141592653589793238
 
 
 
