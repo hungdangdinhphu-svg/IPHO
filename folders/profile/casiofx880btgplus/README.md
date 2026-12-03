@@ -14,6 +14,22 @@ Lúc này mật khẩu $K$ bị triệt tiêu hoàn toàn và dữ liệu gốc 
 
 Một số thứ hay ho:
 
+$$C_1 = P_1 \oplus K$$
+
+$$C_2 = P_2 \oplus K$$
+
+$$C_1 \oplus C_2 = (P_1 \oplus K) \oplus (P_2 \oplus K)$$
+
+Tính kết hợp (Associativity): $(A \oplus B) \oplus C = A \oplus (B \oplus C)$
+
+Tính giao hoán (Commutativity): $A \oplus B = B \oplus A$
+
+Tính tự nghịch đảo (Self-inverse): $X \oplus X = 0$ (vì $0 \oplus 0 = 0$ và $1 \oplus 1 = 0$)
+
+Phần tử đơn vị (Identity): $X \oplus 0 = X$ (vì $0 \oplus 0 = 0$ và $1 \oplus 0 = 1$)
+
+$$\begin{aligned} C_1 \oplus C_2 &= (P_1 \oplus K) \oplus (P_2 \oplus K) \\ &= P_1 \oplus (K \oplus P_2) \oplus K && \text{(Tính kết hợp)} \\ &= P_1 \oplus (P_2 \oplus K) \oplus K && \text{(Tính giao hoán)} \\ &= (P_1 \oplus P_2) \oplus (K \oplus K) && \text{(Tính kết hợp)} \\ &= (P_1 \oplus P_2) \oplus \mathbf{0} && \text{(Tính tự nghịch đảo: } K \oplus K = \mathbf{0}\text{)} \\ &= P_1 \oplus P_2 && \text{(Phần tử đơn vị)} \end{aligned}$$
+
 
 
 Màn hình chính của Casio fx-880BTG Plus chỉ hiển thị tối đa 10 chữ số (hoặc 12 chữ số ở chế độ chữ nhỏ), nhưng bộ nhớ ngầm bên trong sẽ lưu tới 23 chữ số cho mỗi kết quả để tính toán chính xác.
