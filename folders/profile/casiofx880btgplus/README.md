@@ -39,11 +39,13 @@ Màn hình chính của Casio fx-880BTG Plus chỉ hiển thị tối đa 10 ch�
 
 Ví dụ: 
 
-B1: Tính pi xấp xỉ ra 3,141592654; Hãy bỏ chữ số cuối cùng vì Casio tự làm tròn; Vậy ta có 3,14159265
+Trường hợp A: Số thập phân dài (VD: $\sqrt{2}$, $\pi$, nghiệm phương trình)Giả sử màn hình đang hiện 10 chữ số cho $\sqrt{2}$ là 1.414213562:
 
-B2: Lấy pi - 3,14159265 = 3.589793238
+Bước 1 (Chốt phần đầu): Ghi lại 9 chữ số đầu tiên là 1.41421356 (bỏ qua chữ số cuối cùng trên màn hình để tránh bẫy làm tròn).
 
-Vậy ta có: 3,141592653589793238
+Bước 2 (Trừ để đẩy số): Bấm Ans - 1.41421356 rồi nhấn EXE. Màn hình sẽ nhảy ra dạng mũ: 2.373095049 × 10^-9. Lúc này ông đã moi thêm đc 9 chữ số tiếp theo là 237309504!
+
+Bước 3 (Moi nốt phần cuối): Tiếp tục lấy kết quả mới trừ đi phần đầu vừa lộ: Ans - 2.37309504 × 10^-9. Máy sẽ nhả nốt các chữ số còn lại cho tới chạm ngưỡng 23 chữ số.
 
 
 
