@@ -28,7 +28,7 @@ Tính tự nghịch đảo (Self-inverse): $X \oplus X = 0$ (vì $0 \oplus 0 = 0
 
 Phần tử đơn vị (Identity): $X \oplus 0 = X$ (vì $0 \oplus 0 = 0$ và $1 \oplus 0 = 1$)
 
-
+=> P_1 \oplus P_2$$ = $$C_1 \oplus C_2 
 
 Màn hình chính của Casio fx-880BTG Plus chỉ hiển thị tối đa 10 chữ số (hoặc 12 chữ số ở chế độ chữ nhỏ), nhưng bộ nhớ ngầm bên trong sẽ lưu tới 23 chữ số cho mỗi kết quả để tính toán chính xác.
 Để xem được các chữ số ẩn phía sau, bạn dùng phương pháp trừ đi phần đầu đã hiển thị.
