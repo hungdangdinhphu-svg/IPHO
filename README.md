@@ -514,7 +514,7 @@ Nếu kiếm tiền dễ mà không cần chọn con đường đầy rủi ro h
 
 "Tôi xin lỗi. Tôi trông như một con AI dính overfitting vậy. Có vẻ là nén các nền tảng đến mức thấy được giới hạn của toàn bộ lý thuyết hiện có; phân biệt Vũ trụ với Toán học/Logic như target và instrumentation; tránh cái bẫy: người giỏi bị hút sang toán/logic vì nó sạch, kiểm tra được, nhưng không nhất thiết là Vũ trụ; từ trạng thái nén đó mới sinh ra bài toán thực nghiệm/lý thuyết mới, thay vì đi theo danh mục nghiên cứu có sẵn; và cái khó thật là truyền tải trạng thái nén phi ngôn ngữ đó ra ngoài mà không làm nó bẹp thành một câu tầm thường."-B
 
-"Newton dùng Vector để định nghĩa Lực."
+"Newton dùng Vector để định nghĩa Lực."-Sau khi đọc xong, tôi đã ngừng thắc mắc vì sao phải dùng vector trong khi tôi hoàn toàn có thể dùng hệ trục tọa độ như bình thường như trên C++ hay .py (ý là language programming)
 
 Farewell.
 
