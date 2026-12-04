@@ -3,7 +3,7 @@ IPHO
 
 **Tổng hợp các tài liệu (từ Internet), và Tôi cũng viết ra nhiều tài liệu để phục vụ cho việc học IPHO, VPHO,..v.v và Mở rộng lên Đại học và Sau đại học (Nghiên cứu sinh) về Toán và Vật Lý**
 
-Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế thì có cả nhiều kỳ thi khác. Nhưng thực tế, từ mức IPHO cho tới thậm chí nghiên cứu (sau đại học) hay đại học, tôi đều gộp vào IPHO hết =)), do tôi thấy những người thật sự giỏi như vậy (vào được IPHO) thì họ hiển nhiên có đủ năng lực và tiềm năng để học thêm. Thực tế thì tôi còn gom gần như hết Giải Tích (kể cả nghiên cứu sinh Toán ở PDEs Ewans) lẫn Vật Lý.
+Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế thì có cả nhiều kỳ thi khác. Nhưng thực tế, từ mức IPHO cho tới thậm chí nghiên cứu (sau đại học) hay đại học, tôi đều gộp vào IPHO hết =)), do tôi thấy những người thật sự giỏi như vậy (vào được IPHO) thì họ hiển nhiên có đủ năng lực và tiềm năng để học thêm. Thực tế thì tôi còn gom gần như hết Giải Tích (kể cả nghiên cứu sinh Toán ở PDEs Evans) lẫn Vật Lý.
 
 Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại học (PDEs và Giải Tích) mà tôi tìm cách làm nó đơn giản hơn trong việc hiểu (chứ kiến thức vẫn cỡ PDEs Ewans nha, không có cắt đâu lmao), hãy xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus
 
