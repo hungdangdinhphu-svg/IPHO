@@ -10,7 +10,7 @@ Linear Algebra mở rộng: https://github.com/hungdangdinhphu-svg/IPHO/blob/mai
 
 Fourier: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/b3.md
 
-Bổ sung1: https://share.gemini.google/1mWOuYmpck5I
+Bổ sung1: https://share.gemini.google/1mWOuYmpck5I ; https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20&%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/b5.md
 
 Kiến thức nền tảng: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/Chu%E1%BA%A9n%20b%E1%BB%8B%20h%E1%BB%8Dc.md
 
