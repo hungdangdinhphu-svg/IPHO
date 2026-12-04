@@ -214,7 +214,20 @@ Nói ngắn gọn nhất có thể: **bạn đã xây được lý thuyết này
 ---
 
 
+### Một số thứ chủ chốt tôi làm để học điều mới:
 
+1. Biết rõ và hiểu rõ những đại lượng, biến (vô hướng/vector,..) có ý nghĩa và định nghĩa như thế nào trong công cụ vật lý & toán; Hiểu toàn bộ ý nghĩa, first principles,...
+
+
+2. Visual: Lên mạng tìm hình ảnh/video trực quan hoặc tự dùng python để tạo  (Kiểu như nhờ AI hỗ trợ, vì bạn còn không biết hình ảnh nó như nào mà) (code), https://phet.colorado.edu/,...
+
+2.5. Hiểu độ khó của vấn đề nằm ở những đâu, và tìm cách đối phó, chiến lược,..
+
+3. Dùng .md (git) để học lý thuyết sâu, wikipedia (if any), đọc bài tập ví dụ cơ bản trước rồi tăng độ khó lên cao nhất (nếu giải được bài có độ khó cao nhất hoặc tiệm cận cao nhất, giải thêm 2-3 bài ở độ khó tầm trung, hết), còn nếu không giải được độ khó cao nhất thì giảm độ khó xuống rồi tăng dần lên.
+
+4. Ngắm trời, ngắm đất, ngắm những thiết bị liên quan nếu có, hoặc thường mô phỏng chúng (kiểu như https://phet.colorado.edu/), mày mò ra một đống biến thể kỳ dị, dị hợm của những thứ ta đã biết, cố gắng làm cho "completeness", rồi suy nghĩ nó với thực tế, suy tư như 1 triết gia?
+
+---
 
 
 
@@ -264,18 +277,7 @@ Nếu ta chia đoạn $[a, b]$ thành $n$ khoảng bằng nhau, mỗi khoảng c
 
 
 
-Một số thứ chủ chốt tôi làm để học điều mới:
 
-1. Biết rõ và hiểu rõ những đại lượng, biến (vô hướng/vector,..) có ý nghĩa và định nghĩa như thế nào trong công cụ vật lý & toán; Hiểu toàn bộ ý nghĩa, first principles,...
-
-
-2. Visual: Lên mạng tìm hình ảnh/video trực quan hoặc tự dùng python để tạo  (Kiểu như nhờ AI hỗ trợ, vì bạn còn không biết hình ảnh nó như nào mà) (code), https://phet.colorado.edu/,...
-
-2.5. Hiểu độ khó của vấn đề nằm ở những đâu, và tìm cách đối phó, chiến lược,..
-
-3. Dùng .md (git) để học lý thuyết sâu, wikipedia (if any), đọc bài tập ví dụ cơ bản trước rồi tăng độ khó lên cao nhất (nếu giải được bài có độ khó cao nhất hoặc tiệm cận cao nhất, giải thêm 2-3 bài ở độ khó tầm trung, hết), còn nếu không giải được độ khó cao nhất thì giảm độ khó xuống rồi tăng dần lên.
-
-4. Ngắm trời, ngắm đất, ngắm những thiết bị liên quan nếu có, hoặc thường mô phỏng chúng (kiểu như https://phet.colorado.edu/), mày mò ra một đống biến thể kỳ dị, dị hợm của những thứ ta đã biết, cố gắng làm cho "completeness", rồi suy nghĩ nó với thực tế, suy tư như 1 triết gia?
 
 
 Nhắc lại từ .md cũ:
