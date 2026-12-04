@@ -266,9 +266,12 @@ Nếu ta chia đoạn $[a, b]$ thành $n$ khoảng bằng nhau, mỗi khoảng c
 
 Một số thứ chủ chốt tôi làm để học điều mới:
 
-1. Biết rõ và hiểu rõ những đại lượng (vô hướng/vector,..) có ý nghĩa và định nghĩa như thế nào trong công cụ vật lý & toán; Hiểu toàn bộ ý nghĩa, first principles,...
+1. Biết rõ và hiểu rõ những đại lượng, biến (vô hướng/vector,..) có ý nghĩa và định nghĩa như thế nào trong công cụ vật lý & toán; Hiểu toàn bộ ý nghĩa, first principles,...
 
-2. Visual: Lên mạng tìm hình ảnh/video trực quan hoặc python (code), https://phet.colorado.edu/,...
+
+2. Visual: Lên mạng tìm hình ảnh/video trực quan hoặc tự dùng python để tạo  (Kiểu như nhờ AI hỗ trợ, vì bạn còn không biết hình ảnh nó như nào mà) (code), https://phet.colorado.edu/,...
+
+2.5. Hiểu độ khó của vấn đề nằm ở những đâu, và tìm cách đối phó, chiến lược,..
 
 3. Dùng .md (git) để học lý thuyết sâu, wikipedia (if any), đọc bài tập ví dụ cơ bản trước rồi tăng độ khó lên cao nhất (nếu giải được bài có độ khó cao nhất hoặc tiệm cận cao nhất, giải thêm 2-3 bài ở độ khó tầm trung, hết), còn nếu không giải được độ khó cao nhất thì giảm độ khó xuống rồi tăng dần lên.
 
