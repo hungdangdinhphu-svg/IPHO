@@ -17,3 +17,5 @@ Kiến thức nền tảng: https://github.com/hungdangdinhphu-svg/IPHO/blob/mai
 Sau khi đảm bảo hiểu hết nền tảng, thì mọi file còn lại tự xem hết đi =)), gud luck. À nhưng tôi recommend cho xem tiếp cái này nhé : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/a2.md
 
 Nếu hỏi tôi tinh thần đúng đắn để học là gì, ừ cứ vui vẻ như khi xem 3b1b thôi :p, cứ nghĩ trong đầu là bản thân chỉ đang đơn giản là đi khám phá vui vẻ lại những gì toán học đã tìm ra từ lâu, và chúng ta đang trên hành trình tự sáng tạo ra những thứ mới mẻ trong cuộc sống này cho vật lý và toán, vui mà :p, có thể đây là chuyến hành trình cuối cùng giữa tôi và bạn, vì sau hành trình này bạn đã tự đi rồi. (đừng có tự suy diễn rằng đây là kiểu bad ending =)), cơ mà ý tưởng đó nghe thú vị, nhưng thực tế ý tôi là từ nay về sau các vấn đề bạn đối mặt sẽ đòi hỏi sáng tạo nặng, gud luck:p)
+
+https://youtu.be/Z6Af-fXm3vk
