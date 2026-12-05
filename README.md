@@ -355,7 +355,7 @@ Tôi có nghĩ như vầy :
 
 "Nếu có sự khác biệt điểm số giữa người A (điểm thấp) và B (giỏi) trong HSGQG Lý, chắc chắn chỉ có thể đến từ 1 "đường tắt" nào đó trong vấn đề tìm kiếm. Thường thì là : Hiểu sâu lý thuyết, hoặc thuộc các pattern, dạng bài quen thuộc, hoặc có 1 "cách mò mẫm" tuyệt vời nào gần như chắc chắn tốt hơn, hoặc first principles,...
 
-Và điểm chung của "đường tắt" đó là: Có thể truyền đạt cho A thông qua lý thuyết được, và không yêu cầu A phải là người xuất chúng, đúng hơn là chỉ cần có người thầy tốt hoặc tự học và chăm chỉ.
+Và điểm chung của "đường tắt" đó là: Có thể truyền đạt cho A thông qua lý thuyết được, và không yêu cầu A phải là người xuất chúng, đúng hơn là chỉ cần có người thầy tốt hoặc tự học và chăm chỉ. Và điểm chung khiến A (không bẩm sinh) không học được thường đến từ cách giảng dạy sai cách, A gặp thuật ngữ nhưng không biết nó là thuật ngữ, A gặp những thứ cần hình ảnh và video trực quan như 3b1b nhưng không biết mà chỉ cố tự tưởng tượng thay vì lên youtube xem 3b1b, rất nhiều thứ, yea đúng thật là như vậy, không chối cãi nổi.
 
 Vì nếu B điểm cao hơn A trong vấn đề tìm kiếm thuần túy và không có "đường tắt" nào, gần như bất khả thi, hay bất khả thi trong không gian đủ rộng.
 
