@@ -1,5 +1,376 @@
 https://chat.deepseek.com/share/u2s34wosozw0f0x2pb
 
+
+# Giảng chi tiết: Giải tích Vector & Hệ tọa độ cong (nền tảng cho Điện từ học IPhO)
+
+Dưới đây mình sẽ giảng **từ số 0** đến **đầy đủ** theo đúng mạch của file bạn đưa: trước hết là "ba phép toán vi phân" (gradient – divergence – curl), rồi "ba loại tích phân + bốn định lý", cuối cùng là hệ tọa độ trụ/cầu. Mỗi phần đều có: **định nghĩa → ý nghĩa vật lý → cách tính → ví dụ kiểm chứng → lỗi thường gặp**.
+
+---
+
+## PHẦN 0. Nền tảng cần có trước
+
+### 0.1. Trường vô hướng và trường vector
+
+- **Trường vô hướng** $f(x,y,z)$: mỗi điểm trong không gian gán một **con số**. Ví dụ: nhiệt độ $T(x,y,z)$, điện thế $V(x,y,z)$, mật độ $\rho(x,y,z)$.
+- **Trường vector** $\vec F(x,y,z) = (F_x, F_y, F_z)$: mỗi điểm gán một **vector**. Ví dụ: điện trường $\vec E$, từ trường $\vec B$, vận tốc dòng chảy $\vec v$.
+
+> Trong điện từ học: $V$ là trường vô hướng; $\vec E,\vec B$ là trường vector. Mọi phép toán dưới đây là công cụ "đọc" hai loại trường này.
+
+### 0.2. Đạo hàm riêng
+
+$\dfrac{\partial f}{\partial x}$ = đạo hàm theo $x$ **trong khi giữ $y,z$ cố định**. Tương tự cho $y,z$.
+
+### 0.3. Mẹo nhớ "toán tử nabla" $\nabla$
+
+Định nghĩa hình thức:
+
+$$\nabla = \left(\frac{\partial}{\partial x},\ \frac{\partial}{\partial y},\ \frac{\partial}{\partial z}\right) = \vec i\,\partial_x + \vec j\,\partial_y + \vec k\,\partial_z$$
+
+Coi $\nabla$ như một **vector ký hiệu**. Khi đó:
+
+| Phép toán | Ký hiệu | Giống như | Kết quả |
+|---|---|---|---|
+| Gradient | $\nabla f$ | nhân vector với vô hướng | **vector** |
+| Divergence | $\nabla\cdot\vec F$ | tích vô hướng | **vô hướng** |
+| Curl | $\nabla\times\vec F$ | tích có hướng | **vector** |
+
+Đây chính là lý do ba công thức Cartesian trong file trông "tự nhiên": gradient là "$\nabla$ nhân $f$", divergence là "$\nabla$ chấm $\vec F$", curl là "$\nabla$ nhân chéo $\vec F$".
+
+---
+
+## PHẦN 1. GRADIENT — "hướng tăng nhanh nhất"
+
+### 1.1. Định nghĩa (Cartesian)
+
+$$\boxed{\ \nabla f = \left(\frac{\partial f}{\partial x},\ \frac{\partial f}{\partial y},\ \frac{\partial f}{\partial z}\right)\ }$$
+
+Kết quả là **một vector** tại mỗi điểm.
+
+### 1.2. Ý nghĩa hình học – vật lý
+
+Xét dịch chuyển nhỏ $d\vec r = (dx,dy,dz)$. Vi phân toàn phần:
+
+$$df = \frac{\partial f}{\partial x}dx + \frac{\partial f}{\partial y}dy + \frac{\partial f}{\partial z}dz = \nabla f \cdot d\vec r.$$
+
+Nếu đi theo hướng đơn vị $\hat u$ với quãng đường $ds$, thì tốc độ biến thiên:
+
+$$\frac{df}{ds} = \nabla f \cdot \hat u = |\nabla f|\cos\alpha.$$
+
+- **Lớn nhất** khi $\hat u \parallel \nabla f$ → $\nabla f$ chỉ **hướng $f$ tăng nhanh nhất**.
+- **Độ lớn** $|\nabla f|$ = tốc độ tăng cực đại đó.
+- Nếu $f$ không đổi ($df=0$) thì $\nabla f \perp d\vec r$ → **$\nabla f$ vuông góc với mặt đẳng trị** $f=\text{const}$.
+
+### 1.3. Ví dụ tính
+
+$f = x^2y + \sin z$:
+
+$$\nabla f = (2xy,\ x^2,\ \cos z).$$
+
+Tại điểm $(1,2,0)$: $\nabla f = (4,1,1)$ — đi theo hướng này thì $f$ tăng nhanh nhất với tốc độ $\sqrt{18}$.
+
+### 1.4. Liên hệ điện từ học
+
+$$\vec E = -\nabla V.$$
+
+Dấu trừ: điện trường hướng **từ thế cao xuống thế thấp** (ngược chiều tăng của $V$). Đây là lý do đường sức điện vuông góc mặt đẳng thế.
+
+> **Nhận diện khi nào dùng gradient:** đề cho một **hàm vô hướng** ($V$, $T$, áp suất…) và hỏi "trường vector tương ứng" / "hướng biến thiên mạnh nhất".
+
+---
+
+## PHẦN 2. DIVERGENCE — "mật độ nguồn phát"
+
+### 2.1. Định nghĩa
+
+$$\boxed{\ \nabla\cdot\vec F = \frac{\partial F_x}{\partial x}+\frac{\partial F_y}{\partial y}+\frac{\partial F_z}{\partial z}\ }$$
+
+Kết quả là **một số (vô hướng)** tại mỗi điểm.
+
+### 2.2. Vì sao gọi là "nguồn phát"? — chứng minh trực giác
+
+Lấy hộp nhỏ kích thước $\Delta x\,\Delta y\,\Delta z$. Xét thông lượng ra khỏi hộp theo phương $x$:
+
+- Mặt phải ($x+\Delta x$): thông lượng ra $\approx F_x(x+\Delta x)\,\Delta y\,\Delta z$.
+- Mặt trái ($x$): thông lượng vào $\approx F_x(x)\,\Delta y\,\Delta z$ → ra là $-F_x(x)\Delta y\Delta z$.
+
+Hiệu:
+
+$$\big[F_x(x+\Delta x)-F_x(x)\big]\Delta y\Delta z \approx \frac{\partial F_x}{\partial x}\,\Delta x\,\Delta y\,\Delta z = \frac{\partial F_x}{\partial x}\,\Delta V.$$
+
+Cộng cả 3 phương, **thông lượng ròng ra ngoài / thể tích**:
+
+$$\frac{\Phi}{\Delta V} \to \frac{\partial F_x}{\partial x}+\frac{\partial F_y}{\partial y}+\frac{\partial F_z}{\partial z} = \nabla\cdot\vec F.$$
+
+Vậy:
+
+$$\boxed{\ \nabla\cdot\vec F = \lim_{V\to 0}\frac{\oiint_S \vec F\cdot d\vec S}{V}\ }$$
+
+- $\nabla\cdot\vec F>0$: điểm đó là **nguồn** (có "vòi phun").
+- $\nabla\cdot\vec F<0$: là **giếng/hút** (sink).
+- $\nabla\cdot\vec F=0$: **không nén được / solenoidal** — đường sức không sinh ra hay mất đi, chảy khép kín (ví dụ $\vec B$).
+
+### 2.3. Ví dụ
+
+- $\vec F=(x,y,z)$: $\nabla\cdot\vec F = 1+1+1=3$ (nguồn đều khắp nơi).
+- $\vec F=(x^2,0,0)$: $\nabla\cdot\vec F = 2x$ (nguồn ở $x>0$, giếng ở $x<0$).
+- Trường xuyên tâm $\vec E = \dfrac{q}{4\pi\varepsilon_0 r^2}\hat r$: với $r\neq0$ thì $\nabla\cdot\vec E=0$; nhưng tại gốc có điện tích nên theo nghĩa phân bố (delta Dirac) $\nabla\cdot\vec E = \dfrac{q}{\varepsilon_0}\delta^3(\vec r)$.
+
+### 2.4. Liên hệ điện từ học
+
+$$\nabla\cdot\vec E = \frac{\rho}{\varepsilon_0}\quad\text{(Gauss vi phân)},\qquad \nabla\cdot\vec B = 0.$$
+
+> **Nhận diện:** đề hỏi "nguồn của trường", "mật độ điện tích sinh ra điện trường", hoặc cần đổi giữa dạng tích phân–vi phân của định luật Gauss.
+
+---
+
+## PHẦN 3. CURL — "mật độ xoáy"
+
+### 3.1. Định nghĩa (determinant hình thức)
+
+$$\boxed{\ \nabla\times\vec F = \begin{vmatrix}\vec i&\vec j&\vec k\\ \partial_x&\partial_y&\partial_z\\F_x&F_y&F_z\end{vmatrix} = \left(\frac{\partial F_z}{\partial y}-\frac{\partial F_y}{\partial z},\ \frac{\partial F_x}{\partial z}-\frac{\partial F_z}{\partial x},\ \frac{\partial F_y}{\partial x}-\frac{\partial F_x}{\partial y}\right)\ }$$
+
+Kết quả là **một vector**.
+
+### 3.2. Ý nghĩa: lưu số trên đơn vị diện tích
+
+Xét vòng nhỏ trong mặt phẳng $xy$, diện tích $\Delta A$. Lưu số quanh vòng:
+
+$$\oint_C \vec F\cdot d\vec r \approx \left(\frac{\partial F_y}{\partial x}-\frac{\partial F_x}{\partial y}\right)\Delta A.$$
+
+Do đó **thành phần $z$ của curl** chính là "lưu số trên đơn vị diện tích" quanh trục $z$:
+
+$$(\nabla\times\vec F)_z = \lim_{\Delta A\to0}\frac{\oint_C\vec F\cdot d\vec r}{\Delta A}.$$
+
+Tổng quát: $(\nabla\times\vec F)\cdot\hat n$ = mật độ lưu số quanh trục $\hat n$. Vector curl chỉ **trục quay** của "xoáy", độ lớn = cường độ xoáy.
+
+### 3.3. Ví dụ kinh điển
+
+$\vec F=(-y,x,0)$ (trường quay quanh trục $z$):
+
+$$\nabla\times\vec F = \Big(0-0,\ 0-0,\ \frac{\partial x}{\partial x}-\frac{\partial(-y)}{\partial y}\Big) = (0,0,2).$$
+
+Curl hằng $=2$ — tương ứng chuyển động quay đều với "vận tốc góc" $2\omega$ (thực ra $\vec F=\vec\omega\times\vec r$ cho $\nabla\times\vec F=2\vec\omega$).
+
+### 3.4. Hai tính chất vàng
+
+1. **Curl của gradient luôn bằng 0:** $\nabla\times(\nabla f)=\vec 0$ → trường thế **không xoáy**.
+2. **Divergence của curl luôn bằng 0:** $\nabla\cdot(\nabla\times\vec F)=0$ → trường xoáy **không có nguồn** (đúng với $\vec B$).
+
+Chiều ngược lại: nếu $\nabla\times\vec F=\vec 0$ **trên miền đơn liên** (không có lỗ), thì tồn tại $f$ sao cho $\vec F=\nabla f$ (trường thế).
+
+### 3.5. Liên hệ điện từ học
+
+$$\nabla\times\vec E = -\frac{\partial\vec B}{\partial t}\quad\text{(Faraday)},\qquad \nabla\times\vec B = \mu_0\vec J + \mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}\quad\text{(Ampère–Maxwell)}.$$
+
+> **Nhận diện:** đề nói "trường xoáy", "cảm ứng điện từ", "lưu số khác 0 quanh vòng kín", hoặc kiểm tra một trường có phải trường thế không.
+
+---
+
+## PHẦN 4. Ba loại tích phân — ngôn ngữ của các định lý
+
+| Loại | Ký hiệu | Vi phân | Ý nghĩa |
+|---|---|---|---|
+| **Đường** | $\displaystyle\int_C \vec F\cdot d\vec r$ | $d\vec r=(dx,dy,dz)$ | Công của lực dọc đường |
+| **Mặt** | $\displaystyle\iint_S \vec F\cdot d\vec S$ | $d\vec S=\hat n\,dS$ | Thông lượng qua mặt |
+| **Khối** | $\displaystyle\iiint_V f\,dV$ | $dV=dx\,dy\,dz$ | Tổng đại lượng trong thể tích |
+
+**Cách tính tích phân đường:** tham số hóa $C:\ \vec r(t)$, $t\in[a,b]$:
+
+$$\int_C\vec F\cdot d\vec r = \int_a^b \vec F(\vec r(t))\cdot\vec r'(t)\,dt.$$
+
+**Cách tính tích phân mặt:** tham số hóa $S:\ \vec r(u,v)$ thì $d\vec S = (\vec r_u\times\vec r_v)\,du\,dv$ (hướng theo quy tắc bàn tay phải; với mặt kín thì $\hat n$ hướng **ra ngoài**).
+
+---
+
+## PHẦN 5. BỐN ĐỊNH LÝ CƠ BẢN — "dùng cái nào khi nào"
+
+Đây là **trái tim** của phần này. Bảng quyết định (như trong file):
+
+| Tình huống | Định lý | Công thức |
+|---|---|---|
+| Tích phân $\int_C\nabla f\cdot d\vec r$ | **Gradient** | $=f(B)-f(A)$ |
+| Đường kín trong **mặt phẳng** | **Green** | $\oint_C(Pdx+Qdy)=\iint_D(Q_x-P_y)\,dA$ |
+| Đường kín trong **không gian** (biên của mặt $S$) | **Stokes** | $\oint_C\vec F\cdot d\vec r=\iint_S(\nabla\times\vec F)\cdot d\vec S$ |
+| Mặt **kín** | **Divergence (Gauss)** | $\oiint_S\vec F\cdot d\vec S=\iiint_V\nabla\cdot\vec F\,dV$ |
+
+### 5.1. Định lý Gradient (Fundamental theorem for line integrals)
+
+$$\boxed{\int_C\nabla f\cdot d\vec r = f(B)-f(A)}$$
+
+**Chứng minh 1 dòng:** $\nabla f\cdot d\vec r = df$ (vi phân toàn phần) nên tích phân chỉ còn $\int_A^B df = f(B)-f(A)$. Đường đi $C$ **không quan trọng**.
+
+**Hệ quả:** $\oint_C\nabla f\cdot d\vec r = 0$ với mọi vòng kín — đây là cơ sở khái niệm "thế năng" trong vật lý (công của lực thế không phụ thuộc đường đi).
+
+**Kiểm chứng số trong file:** $f=x^2y+\sin z$, từ $A(0,0,0)$ đến $B(1,2,\pi/2)$:
+
+- $f(B)=1^2\cdot 2+\sin(\pi/2)=2+1=3$, $f(A)=0$ → kết quả $3$.
+- Kiểm tra độc lập bằng tham số hóa đường thẳng $\vec r(t)=(t,2t,\pi t/2)$:
+  $\nabla f=(4t^2,\,t^2,\,\cos(\pi t/2))$, $\vec r'(t)=(1,2,\pi/2)$,
+  tích vô hướng $=6t^2+\frac{\pi}{2}\cos\frac{\pi t}{2}$.
+  $\int_0^1 = 2+1=3$ ✓.
+
+### 5.2. Định lý Green
+
+$$\boxed{\oint_C(P\,dx+Q\,dy) = \iint_D\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)dA}$$
+
+$C$ là biên của miền phẳng $D$ (hướng dương = ngược chiều kim đồng hồ). Đây chính là **Stokes trong 2D**: vế phải là tích phân của thành phần $z$ của curl.
+
+**Kiểm chứng số:** $\vec F=(-y,x)$ (tức $P=-y,Q=x$), $C$ là đường tròn bán kính $a$:
+
+- Vế trái: tham số $x=a\cos t,y=a\sin t$ → $Pdx+Qdy = a^2dt$ → tích phân $=2\pi a^2$.
+- Vế phải: $Q_x-P_y = 1-(-1)=2$, diện tích $\pi a^2$ → $2\pi a^2$ ✓.
+
+### 5.3. Định lý Stokes
+
+$$\boxed{\oint_C\vec F\cdot d\vec r = \iint_S(\nabla\times\vec F)\cdot d\vec S}$$
+
+$C=\partial S$ là biên của mặt $S$, hướng $C$ và pháp tuyến $\hat n$ theo **quy tắc bàn tay phải**.
+
+**Trực giác:** "tổng các xoáy nhỏ trên mặt" = "lưu số dọc biên". Giống như Green nhưng mặt có thể cong trong không gian.
+
+**Kiểm chứng số:** $\vec F=(-y,x,0)$, $\nabla\times\vec F=(0,0,2)$. Mặt là đĩa phẳng $z=0$ bán kính $a$, $d\vec S=(0,0,dA)$:
+$\iint 2\,dA = 2\pi a^2$, khớp lưu số $2\pi a^2$ ở trên ✓.
+
+### 5.4. Định lý Divergence (Gauss)
+
+$$\boxed{\oiint_S\vec F\cdot d\vec S = \iiint_V(\nabla\cdot\vec F)\,dV}$$
+
+$S=\partial V$ là mặt kín bao thể tích $V$, $\hat n$ hướng ra ngoài.
+
+**Trực giác:** "tổng nguồn trong thể tích" = "thông lượng ròng thoát ra qua biên". Nếu bên trong không có nguồn ($\nabla\cdot\vec F=0$) thì bao nhiêu chảy vào bằng bấy nhiêu chảy ra.
+
+**Kiểm chứng số:** $\vec F=(x,y,z)$, $\nabla\cdot\vec F=3$, cầu bán kính $R$:
+
+- Vế phải: $3\cdot\frac{4}{3}\pi R^3 = 4\pi R^3$.
+- Vế trái trực tiếp: trên mặt cầu $\hat n=\hat r$, $\vec F=R\hat r$ → $\vec F\cdot\hat n=R$, diện tích $4\pi R^2$ → $4\pi R^3$ ✓.
+
+### 5.5. Quy tắc thực dụng khi làm bài Vật lý (rất quan trọng cho IPhO)
+
+> Nếu đề hỏi thông lượng qua mặt **không kín** nhưng có **đối xứng cao** (cầu, trụ, phẳng), hãy **"đóng kín" mặt đó** bằng cách thêm mặt phụ (thường thông lượng qua mặt phụ = 0 hoặc dễ tính), rồi áp dụng Divergence. Tích phân khối của $\nabla\cdot\vec F$ thường là hằng số hoặc rất đơn giản với các trường vật lý cơ bản → luôn dễ hơn tích phân mặt trực tiếp.
+
+---
+
+## PHẦN 6. HỆ TỌA ĐỘ CONG — Trụ & Cầu
+
+### 6.1. Tọa độ trụ $(\rho,\varphi,z)$
+
+**Định nghĩa:** $\rho$ = khoảng cách tới trục $z$, $\varphi$ = góc phương vị trong mặt $xy$, $z$ giữ nguyên.
+
+**Chuyển đổi:**
+
+$$\rho=\sqrt{x^2+y^2},\quad \varphi=\operatorname{atan2}(y,x),\quad z=z;$$
+$$x=\rho\cos\varphi,\quad y=\rho\sin\varphi,\quad z=z.$$
+
+**Vector đơn vị:** $\hat\rho,\hat\varphi,\hat z$ — **phụ thuộc vị trí** (khác $\vec i,\vec j,\vec k$ cố định!). Quan hệ: $\hat\rho=(\cos\varphi,\sin\varphi,0)$, $\hat\varphi=(-\sin\varphi,\cos\varphi,0)$.
+
+**Hệ số scale (scale factors):** $h_\rho=1,\ h_\varphi=\rho,\ h_z=1$. Giải thích: dịch $d\rho$ → độ dài $d\rho$; dịch $d\varphi$ → độ dài $\rho\,d\varphi$ (**đây là nguồn gốc mọi hệ số $1/\rho$**); dịch $dz$ → $dz$.
+
+**Các phép toán:**
+
+$$\nabla f = \frac{\partial f}{\partial\rho}\hat\rho+\frac1\rho\frac{\partial f}{\partial\varphi}\hat\varphi+\frac{\partial f}{\partial z}\hat z$$
+
+$$\nabla\cdot\vec F = \frac1\rho\frac{\partial(\rho F_\rho)}{\partial\rho}+\frac1\rho\frac{\partial F_\varphi}{\partial\varphi}+\frac{\partial F_z}{\partial z}$$
+
+$$\nabla\times\vec F = \left(\frac1\rho\frac{\partial F_z}{\partial\varphi}-\frac{\partial F_\varphi}{\partial z}\right)\hat\rho+\left(\frac{\partial F_\rho}{\partial z}-\frac{\partial F_z}{\partial\rho}\right)\hat\varphi+\frac1\rho\left(\frac{\partial(\rho F_\varphi)}{\partial\rho}-\frac{\partial F_\rho}{\partial\varphi}\right)\hat z$$
+
+> Lưu ý cấu trúc: mỗi khi đạo hàm theo $\varphi$ thì kèm $1/\rho$; trong divergence có $\frac1\rho\partial_\rho(\rho F_\rho)$ thay vì $\partial_\rho F_\rho$ — vì "diện tích mặt trụ" tỉ lệ $\rho$.
+
+### 6.2. Tọa độ cầu $(r,\theta,\varphi)$
+
+**Định nghĩa:** $r$ = khoảng cách tới gốc, $\theta$ = góc cực (từ trục $z$, $0\le\theta\le\pi$), $\varphi$ = góc phương vị.
+
+**Chuyển đổi:**
+
+$$r=\sqrt{x^2+y^2+z^2},\quad \theta=\arccos(z/r),\quad \varphi=\operatorname{atan2}(y,x);$$
+$$x=r\sin\theta\cos\varphi,\quad y=r\sin\theta\sin\varphi,\quad z=r\cos\theta.$$
+
+**Hệ số scale:** $h_r=1,\ h_\theta=r,\ h_\varphi=r\sin\theta$ (dịch $d\theta$ → cung $r\,d\theta$; dịch $d\varphi$ → cung $r\sin\theta\,d\varphi$).
+
+**Các phép toán:**
+
+$$\nabla f = \frac{\partial f}{\partial r}\hat r+\frac1r\frac{\partial f}{\partial\theta}\hat\theta+\frac1{r\sin\theta}\frac{\partial f}{\partial\varphi}\hat\varphi$$
+
+$$\nabla\cdot\vec F = \frac1{r^2}\frac{\partial(r^2F_r)}{\partial r}+\frac1{r\sin\theta}\frac{\partial(\sin\theta\,F_\theta)}{\partial\theta}+\frac1{r\sin\theta}\frac{\partial F_\varphi}{\partial\varphi}$$
+
+$$\nabla\times\vec F = \frac1{r\sin\theta}\left(\frac{\partial(\sin\theta F_\varphi)}{\partial\theta}-\frac{\partial F_\theta}{\partial\varphi}\right)\hat r+\frac1r\left(\frac1{\sin\theta}\frac{\partial F_r}{\partial\varphi}-\frac{\partial(rF_\varphi)}{\partial r}\right)\hat\theta+\frac1r\left(\frac{\partial(rF_\theta)}{\partial r}-\frac{\partial F_r}{\partial\theta}\right)\hat\varphi$$
+
+> **Vì sao $r^2$ trong divergence cầu?** Vì diện tích mặt cầu $\propto r^2$; viết $\frac1{r^2}\partial_r(r^2F_r)$ chính là "thông lượng ròng qua hai mặt cầu / thể tích".
+
+### 6.3. Kiểm chứng số (đúng như file nêu)
+
+**(a) Trường xuyên tâm $F_r=r^2$** (tức $\vec F=r^2\hat r = r(x,y,z)$ trong Cartesian):
+
+- Cartesian: $\nabla\cdot(rx,ry,rz) = 3r+\frac{x^2+y^2+z^2}{r}=3r+r=4r$.
+- Công thức cầu: $\frac1{r^2}\partial_r(r^2\cdot r^2)=\frac1{r^2}\cdot4r^3=4r$ ✓.
+
+**(b) Trường xoáy $F_\varphi=\rho$ trong trụ** (tức $\vec F=\rho\hat\varphi=(-y,x,0)$):
+
+- Công thức trụ, thành phần $z$: $\frac1\rho\partial_\rho(\rho\cdot\rho)=\frac1\rho\cdot2\rho=2$ ✓ (khớp curl Cartesian $=2$).
+
+### 6.4. Mẹo chọn hệ tọa độ (cơ học, khỏi suy nghĩ)
+
+| Đối xứng | Hệ | Ví dụ điện từ |
+|---|---|---|
+| Quanh **một trục** | Trụ $(\rho,\varphi,z)$ | dây dẫn thẳng dài, ống dây solenoid, tụ trụ |
+| Quanh **một điểm** | Cầu $(r,\theta,\varphi)$ | điện tích điểm, quả cầu tích điện đều, nguyên tử |
+| **Mặt phẳng** vô hạn | Cartesian | bản tụ phẳng, mặt phẳng tích điện |
+
+Quy tắc: **đối xứng gì → chọn hệ có tọa độ "đi theo" đối xứng đó → trường chỉ phụ thuộc 1 biến → tích phân 1 lớp.**
+
+---
+
+## PHẦN 7. Tổng hợp — bảng "tra cứu nhanh" cho bài thi
+
+### 7.1. Ba phép toán vi phân
+
+| | Kết quả | Ý nghĩa | Điện từ |
+|---|---|---|---|
+| $\nabla f$ | vector | hướng tăng nhanh nhất | $\vec E=-\nabla V$ |
+| $\nabla\cdot\vec F$ | vô hướng | mật độ nguồn | $\nabla\cdot\vec E=\rho/\varepsilon_0$; $\nabla\cdot\vec B=0$ |
+| $\nabla\times\vec F$ | vector | mật độ xoáy | $\nabla\times\vec E=-\partial_t\vec B$; $\nabla\times\vec B=\mu_0\vec J+\mu_0\varepsilon_0\partial_t\vec E$ |
+
+### 7.2. Bốn định lý
+
+| Định lý | "Tổng trong" = "trên biên" |
+|---|---|
+| Gradient | $f(B)-f(A)$ = tích phân $\nabla f$ dọc $C$ |
+| Green | $\iint_D(Q_x-P_y)$ = $\oint_C(Pdx+Qdy)$ |
+| Stokes | $\iint_S(\nabla\times\vec F)\cdot d\vec S$ = $\oint_C\vec F\cdot d\vec r$ |
+| Divergence | $\iiint_V\nabla\cdot\vec F\,dV$ = $\oiint_S\vec F\cdot d\vec S$ |
+
+### 7.3. Lỗi thường gặp (tránh mất điểm)
+
+1. **Nhầm $\nabla\cdot$ và $\nabla\times$**: divergence ra số, curl ra vector.
+2. **Quên hệ số $1/\rho$, $1/r$, $1/(r\sin\theta)$** khi làm trong tọa độ cong — đây là lỗi phổ biến nhất.
+3. **Quên $\frac1\rho\partial_\rho(\rho F_\rho)$** — không được viết $\partial_\rho F_\rho$.
+4. **Chiều pháp tuyến $d\vec S$**: mặt kín phải hướng **ra ngoài**; Stokes phải theo quy tắc bàn tay phải với hướng $C$.
+5. **$\nabla\times\vec F=0$ chưa đủ kết luận trường thế** nếu miền có "lỗ" (không đơn liên) — ví dụ trường của dây dẫn thẳng quanh trục có curl $=0$ nhưng lưu số quanh dây $\neq0$.
+6. **Vector đơn vị cong phụ thuộc vị trí** — không được đạo hàm như hằng số khi đổi sang Cartesian.
+
+---
+
+## PHẦN 8. Bài tập tự kiểm tra (để khắc sâu)
+
+1. Cho $V(x,y,z)=x^2+y^2-2z^2$. Tính $\vec E=-\nabla V$ và kiểm tra $\nabla\times\vec E=\vec 0$.
+2. Cho $\vec F=(x^2,xy,z)$. Tính $\nabla\cdot\vec F$ và $\nabla\times\vec F$.
+3. Dùng định lý Divergence tính thông lượng của $\vec F=(x^3,y^3,z^3)$ qua mặt cầu đơn vị.
+4. Chứng minh $\oint_C \vec r\cdot d\vec r=0$ bằng định lý Gradient (gợi ý: $\vec r=\nabla(r^2/2)$).
+5. Trong tọa độ cầu, tính $\nabla\cdot(\hat r/r^2)$ với $r\neq0$ và giải thích kết quả $0$ (liên hệ định luật Gauss cho điện tích điểm).
+
+---
+
+## Kết luận — "bộ não" của phần này
+
+Toàn bộ Giải tích Vector cho Điện từ học gói trong **một câu**:
+
+> **Gradient** sinh ra trường thế (và $\vec E$ là trừ gradient của $V$); **Divergence** đếm nguồn (điện tích là nguồn của $\vec E$, không có nguồn từ cho $\vec B$); **Curl** đếm xoáy (biến thiên $\vec B$ sinh xoáy $\vec E$); và **bốn định lý** chỉ là bốn cách nói "tổng đạo hàm trong miền = giá trị trên biên" — giúp đổi bài toán khó (tích phân mặt/đường) thành bài toán dễ (tích phân khối/đạo hàm), đặc biệt khi có đối xứng trụ/cầu.
+
+Nếu bạn muốn, mình có thể đi tiếp: **giải chi tiết 5 bài tập trên**, hoặc **áp dụng cụ thể vào các bài IPhO điện từ** (tụ trụ, solenoid, quả cầu tích điện, từ trường của dây dài) để thấy các công thức này "chạy" như thế nào trong đề thi thật.
+
+
+---
+
+
 # TÍCH PHÂN BỘI (MULTIPLE INTEGRALS) TRONG VẬT LÝ HSGQG
 
 > Tài liệu này được viết theo đúng tinh thần triết lý trong "Thảo luận lớn về Cách giải Đề thi HSGQG Vật Lý": không dạy "dạng bài", mà dạy **First Principles + Điều kiện Cần/Đủ + Thuật toán xử lý CHỖ**. Tích phân bội ở đây được xem như một **CÔNG CỤ (ℓ)** trong thư viện công cụ của bạn, với `Dom(ℓ)`, `Pre(ℓ)`, `Post(ℓ)` được định nghĩa rõ ràng.
