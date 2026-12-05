@@ -131,6 +131,8 @@ Sau đó đến năm lớp 5-6, tôi có tham gia 1 cuộc thi thi đấu lập 
 
 Khi đến lớp 7 thì tôi có quay lại để nghiêm túc với nó, và điều điên rồ là nhờ cái cảm giác và nhận thức hiểu ở mức khái niệm và logic, tôi có động lực bền vững để học nó. Và đến năm lớp 8 thì tôi hiểu hết, tôi có quen 1 người bạn mà tôi có chia sẻ điều này, có điều tôi không thích chia sẻ kiến thức của mình cho ai, tôi thích họ tự tìm hiểu hơn, giống như tôi, idk.
 
+Tôi về cơ bản lớp 7-8 đã tái phát minh ra phần khái niệm của Meta-learning bằng trực giác sau đó ghi lại thành chữ, và nó cũng là nền tảng của việc sau này tôi dần chuyển sang quan tâm đến những thứ như vấn đề tìm kiếm & "đường tắt" hay quy trình cố định để xử lý vấn đề.
+
 Đúc kết lại thì bây giờ tôi vẫn học như thế, cách học vẫn vậy, đó là đi trước 5-10 năm hoặc 20-30 năm, rồi hiểu ở mức khái niệm nhưng tốc độ học tăng dần hơn nhiều do có nền tảng bây giờ của tôi lớn hơn trước rất nhiều rồi:3
 
 Có 1 số ví dụ như việc tôi học Lý Thuyết Thông Tin và câu chuyện tôi kể ở trên cũng như tôi đã thử thách bản thân học wavelet transform khi còn ở lớp 8-9, và lợi ích để lại là khủng khiếp, vì nó rèn cho tôi khả năng có thể nhìn 1 thứ cực kỳ dị hợm (do tôi lúc đó quá nhỏ) và tách nó ra, first principles để học được. À mà Wavelet có liên quan đến giải Abel và những cuộc cách mạng hay lắm, nên học.
