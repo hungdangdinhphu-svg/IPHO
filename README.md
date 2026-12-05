@@ -516,6 +516,8 @@ Nếu kiếm tiền dễ mà không cần chọn con đường đầy rủi ro h
 
 "Newton dùng Vector để định nghĩa Lực."-Sau khi đọc xong, tôi đã ngừng thắc mắc vì sao phải dùng vector trong khi tôi hoàn toàn có thể dùng hệ trục tọa độ như bình thường như trên C++ hay .py (ý là language programming); À mà vector cứ như kiểu command ấy, nó không phụ thuộc vào vị trí, đó là lý do nó có thể có tính chất "tương đương".
 
+https://hauowo.itch.io/granny-citlali
+
 Farewell.
 
 
