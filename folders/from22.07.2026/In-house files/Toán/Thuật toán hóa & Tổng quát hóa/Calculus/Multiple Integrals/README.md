@@ -1,6 +1,126 @@
 https://chat.deepseek.com/share/u2s34wosozw0f0x2pb
 
 
+
+---
+
+
+Bản chất của cả 3 loại này đều là **ép tích phân nhiều chiều về tích phân 1 biến bình thường** bằng cách chọn hệ tọa độ / tham số phù hợp rồi tính tích phân lặp. Dưới đây là quy trình full từ A-Z cho từng thằng (t viết lại theo chuẩn ký hiệu Leibniz cho đỡ bị ngộ nhận biến nhé):
+
+## 1. Tích phân đường: $\int_C \vec{F} \cdot d\vec{r}$
+
+* **Ý nghĩa:** Tính công của trường lực $\vec{F}(x,y,z) = (P, Q, R)$ đẩy vật chạy dọc theo quỹ đạo cong $C$.
+
+
+* **Công thức:**
+
+$$\int_C \vec{F} \cdot d\vec{r} = \int_C \left(P\,dx + Q\,dy + R\,dz\right) = \int_a^b \vec{F}(\vec{r}(t)) \cdot \frac{d\vec{r}(t)}{dt}\,dt$$
+
+
+* **Quy trình 3 bước:**
+1. **Tham số hóa đường cong $C$:** Biểu diễn toàn bộ tọa độ theo 1 biến độc lập $t \in [a,b]$: $\vec{r}(t) = (x(t), y(t), z(t))$.
+* *Mẹo:* Đoạn thẳng từ $A \to B$ thì đặt $\vec{r}(t) = (1-t)\vec{r}_A + t\vec{r}_B$ ($t \in [0,1]$). Đường tròn bán kính $R$ thì $x(t) = R\cos t,\ y(t) = R\sin t$.
+
+
+2. **Tính vector vận tốc:** $\frac{d\vec{r}(t)}{dt} = \left(\frac{dx(t)}{dt},\ \frac{dy(t)}{dt},\ \frac{dz(t)}{dt}\right)$.
+3. **Thế vào và tích phân:** Thay $x(t), y(t), z(t)$ vào $\vec{F}$, nhân vô hướng với $\frac{d\vec{r}(t)}{dt}$, rồi bấm tích phân từ $a \to b$ (nhớ đi **đúng chiều** từ điểm đầu tới điểm cuối, đi ngược chiều là kết quả bị đổi dấu).
+
+
+
+**Ví dụ:** Tính công của $\vec{F}(x,y) = (y, x^2)$ dọc cung parabol $y = x^2$ từ $(0,0)$ đến $(1,1)$.
+
+* Đặt $x(t) = t \implies y(t) = t^2$ với $t \in [0,1]$.
+* Ta có $\frac{d\vec{r}(t)}{dt} = (1, 2t)$ và $\vec{F}(\vec{r}(t)) = (t^2, t^2)$.
+* Tích phân: $\int_0^1 (t^2 \cdot 1 + t^2 \cdot 2t)\,dt = \int_0^1 (t^2 + 2t^3)\,dt = \left[\frac{t^3}{3} + \frac{t^4}{2}\right]_0^1 = \frac{5}{6}$.
+
+---
+
+## 2. Tích phân mặt (Thông lượng): $\iint_S \vec{F} \cdot d\vec{S}$
+
+* **Ý nghĩa:** Đo lượng chất lỏng hoặc số đường sức trường $\vec{F}$ đâm xuyên qua mặt cong $S$.
+
+
+
+**Cách 1: Tham số hóa tổng quát $\vec{r}(u,v)$** *(dùng cho mặt cầu, mặt trụ, mặt xuyến...)*
+
+1. Biểu diễn mặt $S$ theo 2 biến $(u,v) \in D$: $\vec{r}(u,v) = (x(u,v), y(u,v), z(u,v))$.
+2. Tính 2 vector tiếp tuyến riêng phần $\frac{\partial \vec{r}}{\partial u}$ và $\frac{\partial \vec{r}}{\partial v}$, rồi nhân có hướng để ra vector pháp tuyến diện tích:
+
+$$d\vec{S} = \left(\frac{\partial \vec{r}}{\partial u} \times \frac{\partial \vec{r}}{\partial v}\right) du\,dv$$
+
+
+
+*(Check chiều $\hat{n}$: nếu đề yêu cầu hướng ra ngoài / lên trên mà tích có hướng bị ngược chiều thì nhân thêm dấu `-` vào).*
+3. Đưa về tích phân bội hai trên miền phẳng $D$: $\iint_D \vec{F}(\vec{r}(u,v)) \cdot \left(\frac{\partial \vec{r}}{\partial u} \times \frac{\partial \vec{r}}{\partial v}\right) du\,dv$.
+
+**Cách 2: Shortcut khi mặt $S$ viết được dưới dạng hàm $z = g(x,y)$** *(gặp cực nhiều)*
+
+* Chọn luôn $(x,y)$ làm tham số: $\vec{r}(x,y) = (x, y, g(x,y))$. Khi đó công thức rút gọn thành:
+
+$$d\vec{S} = \pm \left(-\frac{\partial g}{\partial x},\ -\frac{\partial g}{\partial y},\ 1\right) dx\,dy$$
+
+
+
+*(Lấy dấu `+` nếu pháp tuyến hướng lên trục $+z$, dấu `-` nếu hướng xuống dưới).*
+
+**Ví dụ:** Tính thông lượng $\vec{F}(x,y,z) = (0, 0, z)$ qua phần mặt paraboloid $z = 4 - x^2 - y^2$ nằm trên mặt phẳng $z = 0$, pháp tuyến hướng lên.
+
+* Dùng shortcut $g(x,y) = 4 - x^2 - y^2$, hướng lên nên lấy dấu `+`: $d\vec{S} = (2x, 2y, 1)\,dx\,dy$.
+* $\vec{F} \cdot d\vec{S} = 0\cdot 2x + 0\cdot 2y + (4 - x^2 - y^2)\cdot 1 = 4 - x^2 - y^2$.
+* Chiếu $S$ xuống $Oxy$ đc hình tròn $D: x^2 + y^2 \le 4$. Đổi sang tọa độ cực ($x = r\cos\theta,\ y = r\sin\theta,\ dx\,dy = r\,dr\,d\theta$):
+
+$$\int_0^{2\pi} d\theta \int_0^2 (4 - r^2)r\,dr = 2\pi \left[2r^2 - \frac{r^4}{4}\right]_0^2 = 8\pi$$
+
+
+
+---
+
+## 3. Tích phân khối (Bội ba): $\iiint_V f(x,y,z)\,dV$
+
+* **Ý nghĩa:** Cộng dồn mật độ $f$ (khối lượng riêng, điện tích riêng...) trên toàn bộ thể tích $V$.
+
+
+* **3 hệ tọa độ bắt buộc phải nhớ** *(chọn sai hệ là cận tích phân biến thành ác mộng ngay)*:
+1. **Tọa độ Descartes** *(khối hộp, tứ diện, giới hạn bởi mặt phẳng)*:
+
+$$dV = dz\,dy\,dx$$
+
+
+
+Chiếu $V$ xuống $Oxy$ tìm miền $D$, chặn trần trên $z_2(x,y)$ và đáy dưới $z_1(x,y)$, rồi tính tích phân lặp từ trong ra ngoài (định lý Fubini):
+
+$$\iint_D \left( \int_{z_1(x,y)}^{z_2(x,y)} f(x,y,z)\,dz \right) dy\,dx$$
+
+
+2. **Tọa độ Trụ** *(khối trụ, nón, paraboloid tròn xoay)*:
+Đặt $x = r\cos\theta,\ y = r\sin\theta,\ z = z$. Định thức Jacobi cho thêm nhân tử $r$:
+
+$$dV = r\,dz\,dr\,d\theta$$
+
+
+3. **Tọa độ Cầu** *(khối cầu, chỏm cầu)*:
+Đặt $x = \rho\sin\phi\cos\theta,\ y = \rho\sin\phi\sin\theta,\ z = \rho\cos\phi$ ($\phi \in [0,\pi]$ là góc cực tính từ trục $+z$, $\theta \in [0,2\pi]$ là góc phương vị). Định thức Jacobi cho nhân tử $\rho^2\sin\phi$:
+
+$$dV = \rho^2\sin\phi\,d\rho\,d\phi\,d\theta$$
+
+
+
+
+
+**Ví dụ:** Tính khối lượng quả cầu đặc bán kính $R$ có mật độ khối lượng $f(x,y,z) = x^2 + y^2 + z^2$.
+
+* Bê sang tọa độ cầu thì $x^2 + y^2 + z^2 = \rho^2$:
+
+$$M = \int_0^{2\pi} d\theta \int_0^\pi \sin\phi\,d\phi \int_0^R \rho^2 \cdot \rho^2\,d\rho = (2\pi) \cdot (2) \cdot \left(\frac{R^5}{5}\right) = \frac{4\pi R^5}{5}$$
+
+
+
+Ông có muốn t làm tiếp phần nối 3 thằng này lại bằng bộ ba định lý Green – Stokes – Gauss (Divergence) ngay bên dưới slide đó ko?
+
+
+---
+
+
 # Giảng chi tiết: Giải tích Vector & Hệ tọa độ cong (nền tảng cho Điện từ học IPhO)
 
 Dưới đây mình sẽ giảng **từ số 0** đến **đầy đủ** theo đúng mạch của file bạn đưa: trước hết là "ba phép toán vi phân" (gradient – divergence – curl), rồi "ba loại tích phân + bốn định lý", cuối cùng là hệ tọa độ trụ/cầu. Mỗi phần đều có: **định nghĩa → ý nghĩa vật lý → cách tính → ví dụ kiểm chứng → lỗi thường gặp**.
