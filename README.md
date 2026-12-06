@@ -520,6 +520,11 @@ Nếu kiếm tiền dễ mà không cần chọn con đường đầy rủi ro h
 
 https://hauowo.itch.io/granny-citlali
 
+
+---
+
+"Bài toán tìm kiếm nếu có thể giải quyết bằng một sự 'sáng suốt' trong việc tìm ra 'đường tắt' xác định. Vậy thì, nếu có thể giải được lớp bài toán tìm kiếm đó một cách ổn định, thì đòi hỏi người giải phải có một 'quy trình cố định' (kiểu thuật toán giải quyết) để giải bài toán có độ phức tạp thấp hơn việc mò mẫm tìm 'đường tắt' một cách rất đáng kể."
+
 "Ê cu hưng"
 
 "?"
