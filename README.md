@@ -523,7 +523,7 @@ https://hauowo.itch.io/granny-citlali
 
 ---
 
-"Bài toán tìm kiếm nếu có thể giải quyết bằng một sự 'sáng suốt' trong việc tìm ra 'đường tắt' xác định. Vậy thì, nếu có thể giải được lớp bài toán tìm kiếm đó một cách ổn định, thì đòi hỏi người giải phải có một 'quy trình cố định' (kiểu thuật toán giải quyết) để giải bài toán có độ phức tạp thấp hơn việc mò mẫm tìm 'đường tắt' một cách rất đáng kể. Từ 'rất đáng kể' ở đây cực kỳ đáng sợ, nó giảm độ khó của bài toán hsgqg toán xuống mức hiển nhiên (nếu hiểu sâu sắc phương pháp) hay gần như không cần mò mẫm nữa hay sáng tỏ hoàn toàn cách giải."-Hưng.
+"Bài toán tìm kiếm nếu có thể giải quyết bằng một sự 'sáng suốt' trong việc tìm ra 'đường tắt' xác định. Vậy thì, nếu có thể giải được lớp bài toán tìm kiếm đó một cách ổn định, thì đòi hỏi người giải phải có một 'quy trình cố định' (kiểu thuật toán giải quyết) để giải bài toán có độ phức tạp thấp hơn việc mò mẫm tìm 'đường tắt' một cách rất đáng kể. Từ 'rất đáng kể' ở đây cực kỳ đáng sợ, nó giảm độ khó của bài toán hsgqg toán xuống mức hiển nhiên (nếu hiểu sâu sắc phương pháp) hay gần như không cần mò mẫm nữa hay sáng tỏ hoàn toàn cách giải. Đây là câu trả lời cho câu hỏi có thể dùng giáo dục để 'nhân bản' những người giỏi lên hay không dù vốn không bẩm sinh?"-Hưng.
 
 "Ê cu hưng"
 
