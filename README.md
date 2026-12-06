@@ -520,6 +520,47 @@ Nếu kiếm tiền dễ mà không cần chọn con đường đầy rủi ro h
 
 https://hauowo.itch.io/granny-citlali
 
+"Ê cu hưng"
+
+"?"
+
+"M nghĩ m còn cách giải thích nào khác không?"
+
+"ughh... ok, chắc vầy:
+
+Bây giờ, mặc dù cơ tay của mình đang ngang cỡ hsg toán nhưng mà chỉ ở mức cấp trường-thành phố thôi, thì bây giờ hãy chuyển góc nhìn lên target là học sinh giỏi toán cấp quốc gia. Sau đó m sẽ nhận ra rằng, hsgqg toán họ về cơ bản là có lượng kiến thức nền tảng được phép dùng trong phòng thi ngang ngửa m (hiển nhiên).
+
+Nhưng thực tế đó thường là bẫy về sự hiểu biết của m, nghĩa là họ hiểu bản chất, có vẻ là hiểu sâu sắc, né được mấy cái bẫy hiểu nhầm bản chất kiến thức gốc rễ hơn m ở nhiều thứ, vậy nên hãy tự lấp đầy khoảng cách không đáng có này, kiểu như check wikipedia nhiều lên.
+
+Sau đó, m nhận ra rằng, vậy thì sau khi học cực chắc lý thuyết, vậy thì khoảng cách giữa m và thằng hsgqg toán nó nằm ở vấn đề tìm kiếm, lý do dùng từ "search problem" là vì trong mọi nhánh mà không giải được chỉ bằng pattern recognition ở mức cơ bản-khá và hiểu chắc lý thuyết mà vẫn có người giải được (hsgqg toán) thì chỉ có thể là nó tìm được manh mối, ý là dữ kiện ẩn, ừ kiểu vậy, nhìn chung "search problem" là kiểu một từ ngữ trừu tượng thôi và dùng từ này để mô tả tổng quát hơn nhiều, vì nó bao quát cả Vật Lý lẫn Toán.
+
+Bây giờ đổi góc nhìn, giả sử, m và thằng hsgqg toán gặp phải cùng 1 vấn đề, đó là 2 đứa m, phải tìm được 1 cái hộp chứa kim cương trong khoảng $\approx 1,58 \times 10^{12.041.199}$ hộp (nếu muốn hiểu ngữ nghĩa sâu hơn vì sao thì cứ tìm hiểu về mb, bit, byte, information theory, informatics cơ bản), yea, việc tìm 1 cái hộp đặc biệt trong số lượng khổng lồ cái hộp đó với KHÔNG CÓ BẤT KỲ GỢI Ý NÀO (đường tắt) ngoại trừ việc tìm kiếm từng cái một (bruteforce). Điều này có nghĩa là không gian tìm kiếm đó không tồn tại "đường tắt" hay một dạng "cấu trúc" đặc biệt. 
+
+Vậy, thế, nếu giả sử m không tìm được kim cương, NHƯNG THẰNG HSGQG TOÁN TÌM ĐƯỢC THÌ SAO? Yea, nếu nó có thể tìm được mà không dựa vào xác suất thấp đến đáng thương, mà tìm được theo cái kiểu là hiển nhiên ấy, thì chắc chắn không gian đó có "đường tắt", hiểu ý t chứ. Ý t là, trong các bài toán thông thường, kiểu như euclid đi, nó chắc chắn không tệ đến mức không thể có "đường tắt", và một khi có "đường tắt", thì tức là chắc chắn không gian đó có đường tắt.
+
+Một khi có đường tắt, mà thằng hsgqg toán kia tìm ra được, thì hiển nhiên PHƯƠNG PHÁP để tìm ra đường tắt đó cho một lớp bài toán/vấn đề nhất định bắt buộc không được nảy sinh một vấn đề tìm kiếm phụ có độ lớn khổng lồ tương đương, tức nó phải có không gian tìm kiếm nhỏ hơn cực kỳ đáng kể, có lẽ chỉ vài cái.
+
+Tức là, nó có thể là đòi hỏi một tập các phương pháp quan trọng (có thể ghi ra thành lý thuyết để truyền đạt cho m, dù m mới chỉ hsg cỡ thành phố) để tìm ra đường tắt trong bài toán ban đầu, và nếu các phương pháp quan trọng đó vẫn đòi hỏi một không gian tìm kiếm thật sự lớn vượt sức bruteforce, thì chắc chắn còn tồn tại một phương pháp quan trọng khác để giảm không gian tìm kiếm xuống.
+
+Và tập hợp đầy đủ các phương pháp giải quyết vấn đề đó, hoàn toàn có thể viết ra thành lý thuyết rất chi tiết, chi tiết đến mức m hiểu hết toàn bộ, và giải được bài toán mà hsgqg toán giải được.
+
+Khi m cố tình phỏng vấn hsgqg toán rằng tập phương pháp tuyệt vời đó là gì, nó sẽ không trả lời, lý do chủ yếu xoay quanh việc nó lười, nó không muốn chia sẻ, nó không biết cách trình bày ra, nhưng, chủ yếu nếu như nó thật sự là người tốt mà vẫn không chỉ, thì thường là nó không biết trình bày. 
+
+Nhiều người nghe đến đây sẽ tự khẳng định rằng chỉ có hsgqg toán mới giải được do nó có "tri thức ẩn ngầm" trong não của nó và tri thức ngầm đó không thể viết ra thành lý thuyết truyền đạt hiệu quả cho người khác được. Đừng vội như vậy!
+
+Ta phối hợp các bài toán mà thằng hsgqg toán đó từng giải, và tập các phương pháp giải quyết vấn đề đó là sẽ được, chăm chỉ học và học đúng cách là được!
+
+
+Điều này dù tao nói mơ hồ, nhưng nó rất chặt chẽ dù t có trình bày chặt chẽ hay ko, bản thân nó luôn chặt chẽ và hiển nhiên.
+
+Và nếu bạn hỏi tôi, thế cái "tập các phương pháp giải quyết vấn đề" đó ở đâu, tôi sẽ bảo bạn rằng gần như chắc chắn thầy cô và bạn sẽ không có, nó thường xuất hiện dưới dạng tri thức ngầm ẩn của hsg toán hoặc của thầy cô trường chuyên, và hỏi thầy cô thì thầy cô cũng bó tay thôi. Vì thế nên, trong repo git này, nỗ lực của tôi là trình bày nó, thông qua chính cách giải của tôi, và tin tôi đi, học đúng cách và chăm chỉ là gần như sẽ được.
+
+Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên đến mức, họ chỉ cười khẩy =))
+
+"
+
+
+
 Farewell.
 
 
