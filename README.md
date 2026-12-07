@@ -570,6 +570,10 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "Yea, t cũng nghĩ v, và đúng là nó là nguyên nhân cốt lõi."
 
+"Thế nếu đang học hay tiếp thu một thứ gì đó, mà bản thân đọc còn không hiểu thì sao?"
+
+"Gần như chắc chắn là do thuật ngữ, có thể là từ hán-việt mà chúng ta không thể hiểu nếu không tra từ điển hoặc xem cách giải thích từ đó. Điều này rất phổ biến, trong lúc ta đang học một thứ gì đó, có thể là hóa học  hay toán học, người ta gần như chắc chắn trong 1 đoạn văn dài giải thích thì sẽ sử dụng rất nhiều thuật ngữ chuyên ngành, dẫn đến ta đọc và thấy ngợp, đúng kiểu không hiểu kỹ hoặc tệ hơn là không hiểu gì cả, mọi người hay mắc bẫy là thấy thuật ngữ nhưng không nhận ra đó là thuật ngữ, mà cứ đọc vì cứ nghĩ nó giống "tiếng việt cơ bản thông thường" thành ra tốn cả tiếng nhìn chằm chằm vào sách giáo khoa hoặc bài giảng mà chả hiểu gì. Vậy nên, khi gặp bất kỳ đoạn văn bản nào mà thấy kỳ lạ, thì cứ hỏi cực kỳ kỹ từng thuật ngữ, giải thích từng thuật ngữ trong đoạn văn đó ra, dùng AI hoặc wikipedia gì đó =)), và nếu tệ hơn thì trong 1 đoạn văn bản A, sẽ tồn tại kiểu như x cái thuật ngữ, mà x cái thuật ngữ đó muốn hiểu x thuật ngữ thì lại cần hiểu y thuật ngữ khác =)), và cứ lặp lại như thế từ đỉnh kim tự tháp xuống nền tảng gốc là ok! Kiên trì và đừng làm sai, vì làm sai sẽ dễ rơi vào bẫy thời gian và mệt mỏi:p."
+
 Farewell.
 
 
