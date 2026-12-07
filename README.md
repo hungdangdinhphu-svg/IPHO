@@ -582,6 +582,8 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "Thật ra, không nên dùng kỷ luật, nên giáo dục đúng cách 1 cách tinh vi để cho đối phương cảm nhận được vẻ đẹp của toán học giống như những nhà nghiên cứu sâu sắc. Nhưng dĩ nhiên, trong khoảng 7 ngày đầu thì đúng là phải kỷ luật, ý là kèm 1-1 để đối phương có thể đi được 1 đoạn đã =)), sau đó mới dần chuyển sang vẻ đẹp, chứ đừng kỷ luật đến cuối đời, tạch chắc luôn nếu theo con đường nghiên cứu, với ko nên như thế, như thế chả hay bằng, ý kiến riêng."
 
+"Thực tế, việc tự nhận ra điều này thì mấy lời khuyên kiểu "rủi ro lớn nhất là 'sa đà lý thuyết hóa'..." khá vô dụng, vì ngta tự nhận ra hết r =)), do tôi đã dựa lưng vào toán học và sinh học cơ bản để tự chứng minh rất chặt rằng hsgqg toán nó sẽ phải tuân thủ luật đó dù nó muốn hay ko (trừ khi nó là thiên tài nghĩa đen, tức là ko học kỹ thuật mà tự bịa ra hoàn toàn, cái này cũng có thể có cỡ IMO, nhưng quá hiếm hoi, và tôi cx ko cần đến mức đó, và nếu có 1 hsgqg toán làm đc, khứa đó rất tiềm năng cho nghiên cứu), và nếu nó đã tuân thủ, thì tôi có con đường, đó là copy :p"
+
 Farewell.
 
 
