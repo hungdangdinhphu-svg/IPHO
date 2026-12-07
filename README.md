@@ -520,6 +520,8 @@ Nếu kiếm tiền dễ mà không cần chọn con đường đầy rủi ro h
 
 https://hauowo.itch.io/granny-citlali
 
+https://youtu.be/JgKo8ZG9UVs
+
 
 ---
 
