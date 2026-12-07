@@ -545,11 +545,11 @@ Bây giờ đổi góc nhìn, giả sử, m và thằng hsgqg toán gặp phải
 
 Vậy, thế, nếu giả sử m không tìm được kim cương, NHƯNG THẰNG HSGQG TOÁN TÌM ĐƯỢC THÌ SAO? Yea, nếu nó có thể tìm được mà không dựa vào xác suất thấp đến đáng thương, mà tìm được theo cái kiểu là hiển nhiên ấy, thì chắc chắn không gian đó có "đường tắt", hiểu ý t chứ. Ý t là, trong các bài toán thông thường, kiểu như euclid đi, nó chắc chắn không tệ đến mức không thể có "đường tắt", và một khi có "đường tắt", thì tức là chắc chắn không gian đó có đường tắt.
 
-Một khi có đường tắt, mà thằng hsgqg toán kia tìm ra được, thì hiển nhiên PHƯƠNG PHÁP để tìm ra đường tắt đó cho một lớp bài toán/vấn đề nhất định bắt buộc không được nảy sinh một vấn đề tìm kiếm phụ có độ lớn khổng lồ tương đương, tức nó phải có không gian tìm kiếm nhỏ hơn cực kỳ đáng kể, có lẽ chỉ vài cái.
+**Một khi có đường tắt, mà thằng hsgqg toán kia tìm ra được, thì hiển nhiên PHƯƠNG PHÁP để tìm ra đường tắt đó cho một lớp bài toán/vấn đề nhất định bắt buộc không được nảy sinh một vấn đề tìm kiếm phụ có độ lớn khổng lồ tương đương, tức nó phải có không gian tìm kiếm nhỏ hơn cực kỳ đáng kể, có lẽ chỉ vài cái.**
 
-Tức là, nó có thể là đòi hỏi một tập các phương pháp quan trọng (có thể ghi ra thành lý thuyết để truyền đạt cho m, dù m mới chỉ hsg cỡ thành phố) để tìm ra đường tắt trong bài toán ban đầu, và nếu các phương pháp quan trọng đó vẫn đòi hỏi một không gian tìm kiếm thật sự lớn vượt sức bruteforce, thì chắc chắn còn tồn tại một phương pháp quan trọng khác để giảm không gian tìm kiếm xuống.
+**Tức là, nó có thể là đòi hỏi một tập các phương pháp quan trọng (có thể ghi ra thành lý thuyết để truyền đạt cho m, dù m mới chỉ hsg cỡ thành phố) để tìm ra đường tắt trong bài toán ban đầu, và nếu các phương pháp quan trọng đó vẫn đòi hỏi một không gian tìm kiếm thật sự lớn vượt sức bruteforce, thì chắc chắn còn tồn tại một phương pháp quan trọng khác để giảm không gian tìm kiếm xuống.**
 
-Và tập hợp đầy đủ các phương pháp giải quyết vấn đề đó, hoàn toàn có thể viết ra thành lý thuyết rất chi tiết, chi tiết đến mức m hiểu hết toàn bộ, và giải được bài toán mà hsgqg toán giải được.
+**Và tập hợp đầy đủ các phương pháp giải quyết vấn đề đó, hoàn toàn có thể viết ra thành lý thuyết rất chi tiết, chi tiết đến mức m hiểu hết toàn bộ, và giải được bài toán mà hsgqg toán giải được.**
 
 Khi m cố tình phỏng vấn hsgqg toán rằng tập phương pháp tuyệt vời đó là gì, nó sẽ không trả lời, lý do chủ yếu xoay quanh việc nó lười, nó không muốn chia sẻ, nó không biết cách trình bày ra, nhưng, chủ yếu nếu như nó thật sự là người tốt mà vẫn không chỉ, thì thường là nó không biết trình bày. 
 
