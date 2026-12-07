@@ -574,6 +574,14 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "Gần như chắc chắn là do thuật ngữ, có thể là từ hán-việt mà chúng ta không thể hiểu nếu không tra từ điển hoặc xem cách giải thích từ đó. Điều này rất phổ biến, trong lúc ta đang học một thứ gì đó, có thể là hóa học  hay toán học, người ta gần như chắc chắn trong 1 đoạn văn dài giải thích thì sẽ sử dụng rất nhiều thuật ngữ chuyên ngành, dẫn đến ta đọc và thấy ngợp, đúng kiểu không hiểu kỹ hoặc tệ hơn là không hiểu gì cả, mọi người hay mắc bẫy là thấy thuật ngữ nhưng không nhận ra đó là thuật ngữ, mà cứ đọc vì cứ nghĩ nó giống "tiếng việt cơ bản thông thường" thành ra tốn cả tiếng nhìn chằm chằm vào sách giáo khoa hoặc bài giảng mà chả hiểu gì. Vậy nên, khi gặp bất kỳ đoạn văn bản nào mà thấy kỳ lạ, thì cứ hỏi cực kỳ kỹ từng thuật ngữ, giải thích từng thuật ngữ trong đoạn văn đó ra, dùng AI hoặc wikipedia gì đó =)), và nếu tệ hơn thì trong 1 đoạn văn bản A, sẽ tồn tại kiểu như x cái thuật ngữ, mà x cái thuật ngữ đó muốn hiểu x thuật ngữ thì lại cần hiểu y thuật ngữ khác =)), và cứ lặp lại như thế từ đỉnh kim tự tháp xuống nền tảng gốc là ok! Kiên trì và đừng làm sai, vì làm sai sẽ dễ rơi vào bẫy thời gian và mệt mỏi:p."
 
+"Vậy là self-help thật sự rất bổ ích, nhưng do ngày nay toàn video giảng sai cách?"
+
+"ừm. do chúng ta ko chỉ nói suông kiểu như "chăm chỉ lên" hay "hãy tìm thấy ánh sáng trong bài giải", vì nói như thế chả khác gì lời khuyên thông thường, vốn gần như vô dụng, nó chỉ truyền được động lực và hưng phấn xong rồi lại về quỹ đạo cũ, chả cải thiện gì =)). mà chúng ta phải gỡ bỏ thiên kiến về việc học của đối phương, cho đối phương hiểu rằng thế nào mới là làm đúng cách :p"
+
+"Thế còn sự kỷ luật khi học, rèn luyện như nào?"
+
+"Thật ra, không nên dùng kỷ luật, nên giáo dục đúng cách 1 cách tinh vi để cho đối phương cảm nhận được vẻ đẹp của toán học giống như những nhà nghiên cứu sâu sắc. Nhưng dĩ nhiên, trong khoảng 7 ngày đầu thì đúng là phải kỷ luật, ý là kèm 1-1 để đối phương có thể đi được 1 đoạn đã =)), sau đó mới dần chuyển sang vẻ đẹp, chứ đừng kỷ luật đến cuối đời, tạch chắc luôn nếu theo con đường nghiên cứu, với ko nên như thế, như thế chả hay bằng, ý kiến riêng."
+
 Farewell.
 
 
