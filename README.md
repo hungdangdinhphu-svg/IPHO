@@ -566,7 +566,9 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "
 
+"Sau khi nghe m nói, t lại nhớ đến việc rằng nếu không bị dị tật hay gì đó nặng nề, não của mọi người tuy khác biệt nhưng vốn chúng đều rất tiên tiến, cảm giác không thật sự một trời một vực, vậy mà điểm số vẫn có thể, có vẻ là hệ quả chủ lực do câu chuyện này?"
 
+"Yea, t cũng nghĩ v, và đúng là nó là nguyên nhân cốt lõi."
 
 Farewell.
 
