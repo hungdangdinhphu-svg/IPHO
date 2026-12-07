@@ -7,7 +7,9 @@ Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế t
 
 Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại học (PDEs và Giải Tích) mà tôi tìm cách làm nó đơn giản hơn trong việc hiểu (chứ kiến thức vẫn cỡ PDEs Ewans nha, không có cắt đâu lmao), hãy xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus
 
-**Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn.**
+**Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn. Và mọi nội dung trong đây tôi đều không đảm bảo tính chính xác và chặt chẽ của chúng, và tôi sẽ không chịu trách nhiệm về tính chính xác của nhiều thông tin, nên biết cách lọc thông tin hoặc có thể đọc hết toàn bộ để hiểu tôi đang làm gì và lúc đó có lẽ bạn sẽ không thấy khó hiểu nữa, hoặc bạn có thể chọn cách khác, tùy bạn.**
+
+**Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.**
 
 Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
 
