@@ -8,7 +8,7 @@ Tích phân Bội : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folder
 
 Pullback of Differential Forms (Phép kéo lùi dạng vi phân) & Định lý Fubini : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20&%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/b7.md
 
-k-form, Total Differential, Wedge Product : 
+k-form, Total Differential, Wedge Product : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/b8.md
 
 Định lý Picard–Lindelöf: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20&%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus/Partial%20Differential%20Equations%20(PDEs)/K%E1%BB%B9%20h%C6%A1n%20v%E1%BB%81%20Picard%E2%80%93Lindel%C3%B6f.md
 
