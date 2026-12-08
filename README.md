@@ -586,6 +586,12 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "Thực tế, việc tự nhận ra điều này thì mấy lời khuyên kiểu "rủi ro lớn nhất là 'sa đà lý thuyết hóa'..." khá vô dụng, vì ngta tự nhận ra hết r =)), do tôi đã dựa lưng vào toán học và sinh học cơ bản để tự chứng minh rất chặt rằng hsgqg toán nó sẽ phải tuân thủ luật đó dù nó muốn hay ko (trừ khi nó là thiên tài nghĩa đen, tức là ko học kỹ thuật mà tự bịa ra hoàn toàn, cái này cũng có thể có cỡ IMO, nhưng quá hiếm hoi, và tôi cx ko cần đến mức đó, và nếu có 1 hsgqg toán làm đc, khứa đó rất tiềm năng cho nghiên cứu), và nếu nó đã tuân thủ, thì tôi có con đường, đó là copy :p"
 
+"Tại sao những thứ chúng ta thảo luận ở trên, vốn cực kỳ mạnh nếu được giáo dục. Nhưng ta lại chứng kiến quá ít (hay cả đời tôi thậm chí chưa thấy bất kỳ ai ngoài đời) người có thể hiểu sâu sắc như chúng ta, ý tôi là, mặc dù những người chuyên ngành có formalization, nhưng họ lại chỉ làm được formalization, nhưng lại chẳng có ấn tượng?"
+
+"Có lẽ là do bản thân tôi tái phát minh, và bản thân tôi thật sự là một hsg đối mặt với các vấn đề hsg quốc gia."
+
+"Hm..."
+
 Farewell.
 
 
