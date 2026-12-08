@@ -9,6 +9,8 @@ Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại
 
 **Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn. Và mọi nội dung trong đây tôi đều không đảm bảo tính chính xác và chặt chẽ của chúng, và tôi sẽ không chịu trách nhiệm về tính chính xác của nhiều thông tin, nên biết cách lọc thông tin hoặc có thể đọc hết toàn bộ để hiểu tôi đang làm gì và lúc đó có lẽ bạn sẽ không thấy khó hiểu nữa, hoặc bạn có thể chọn cách khác, tùy bạn.**
 
+Vì tôi biết có rất nhiều vấn đề xoay quanh tính chặt chẽ, sự khiêm tốn trong tài liệu chưa được khắc phục, và việc "ghi đè" thay vì "xóa", nên tôi xin thông báo trước và xin thông cảm!
+
 **Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.**
 
 Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
