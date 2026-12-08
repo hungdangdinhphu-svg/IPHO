@@ -23,7 +23,7 @@ Mặc dù các file chủ yếu là .md (markdown), tuy nhiên github thường 
 
 # Bắt đầu xem
 
-Vào đây để xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders ; https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/README.md
+Vào đây để xem: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/README.md
 
 Backup: https://github.com/nahhididwin/IPHOupdate/tree/main
 
