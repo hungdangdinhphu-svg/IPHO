@@ -592,7 +592,11 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "Có lẽ là do bản thân tôi tái phát minh, và bản thân tôi thật sự là một hsg đối mặt với các vấn đề hsg quốc gia."
 
-"Hm..."
+"Hm... Thế có khả thi để formal hóa mấy cái vụ việc này của chúng ta không?"
+
+"Tớ nghĩ là có, gần như chắc chắn là có, nhưng tớ nghĩ nên thêm thật nhiều ví dụ =)), và ví dụ vẫn chặt chẽ, nhưng nó chi tiết và rất nhiều ví dụ, hiểu ý tớ chứ?"
+
+"Wow!"
 
 Farewell.
 
