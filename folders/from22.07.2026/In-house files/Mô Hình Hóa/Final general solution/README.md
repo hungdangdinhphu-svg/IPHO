@@ -2,6 +2,9 @@
 
 Cơ mà, thực tế thì, tôi có vẻ thường cập nhật nó thường xuyên, và thường thì chỉ ghi đè lên bằng cách Bổ sung, nên chưa qua kiểm duyệt chặt toàn bộ đâu.
 
+Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
+
+**Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn. Và mọi nội dung trong đây tôi đều không đảm bảo tính chính xác và chặt chẽ của chúng, và tôi sẽ không chịu trách nhiệm về tính chính xác của nhiều thông tin, nên biết cách lọc thông tin hoặc có thể đọc hết toàn bộ để hiểu tôi đang làm gì và lúc đó có lẽ bạn sẽ không thấy khó hiểu nữa, hoặc bạn có thể chọn cách khác, tùy bạn.**
 
 Hãy đọc cả 2 bản new version và old version. 2 Bài viết có thể tồn tại các mâu thuẫn nội tại, nhưng tôi đã cố gắng hết sức. Hãy đọc kỹ và tự suy nghĩ thêm thật nhiều nhé!
 
