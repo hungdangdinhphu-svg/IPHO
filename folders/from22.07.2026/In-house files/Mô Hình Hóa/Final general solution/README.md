@@ -454,6 +454,79 @@ Yea, nhưng để công bằng mà nói thì, tôi thấy việc bảo rằng n�
 
 Và cũng có câu hỏi rằng thế tôi là thể loại nào, bản thân tôi ấy, tôi có trả lời ở trên rồi, đó là vô tình tái phát minh quá nhiều khái niệm và logic của quá nhiều thứ, sau đó tôi ghi chú lại những ý tưởng đơn sơ của bản thân, sau đó chờ 1 thời gian sau rồi học nó, học nghiêm túc ấy, vì thế nên tôi học không chán, dẫn đến cách tiếp cận rất độc đáo, và tôi học rất nhanh, ngay cả những phát biểu ở trên của tôi cũng giải thích lý do rồi đó =)). Quan trọng hơn, tôi thừa sức nhận biết thế nào là đúng đắn, thế nào là Model Theory, thế nào là Godel Incompleteness Theorem, nên đây là nỗ lực biểu diễn thông tin của tôi, chứ không phải là bằng chứng rằng tôi không biết phân biệt đúng sai, tôi phân biệt được mơ hồ chúng trong chính nơ-ron của mình với vấn đề này.
 
+### BỔ SUNG
+
+
+"Bài toán tìm kiếm nếu có thể giải quyết bằng một sự 'sáng suốt' trong việc tìm ra 'đường tắt' xác định. Vậy thì, nếu có thể giải được lớp bài toán tìm kiếm đó một cách ổn định, thì đòi hỏi người giải phải có một 'quy trình cố định' (kiểu thuật toán giải quyết) để giải bài toán có độ phức tạp thấp hơn việc mò mẫm tìm 'đường tắt' một cách rất đáng kể. Từ 'rất đáng kể' ở đây cực kỳ đáng sợ, nó giảm độ khó của bài toán hsgqg toán xuống mức hiển nhiên (nếu hiểu sâu sắc phương pháp) hay gần như không cần mò mẫm nữa hay sáng tỏ hoàn toàn cách giải. Đây là câu trả lời cho câu hỏi có thể dùng giáo dục để 'nhân bản' những người giỏi lên hay không dù vốn không bẩm sinh?"-Hưng.
+
+"Ê cu hưng"
+
+"?"
+
+"M nghĩ m còn cách giải thích nào khác không?"
+
+"ughh... ok, chắc vầy:
+
+Bây giờ, mặc dù cơ tay của mình đang ngang cỡ hsg toán nhưng mà chỉ ở mức cấp trường-thành phố thôi, thì bây giờ hãy chuyển góc nhìn lên target là học sinh giỏi toán cấp quốc gia. Sau đó m sẽ nhận ra rằng, hsgqg toán họ về cơ bản là có lượng kiến thức nền tảng được phép dùng trong phòng thi ngang ngửa m (hiển nhiên).
+
+Nhưng thực tế đó thường là bẫy về sự hiểu biết của m, nghĩa là họ hiểu bản chất, có vẻ là hiểu sâu sắc, né được mấy cái bẫy hiểu nhầm bản chất kiến thức gốc rễ hơn m ở nhiều thứ, vậy nên hãy tự lấp đầy khoảng cách không đáng có này, kiểu như check wikipedia nhiều lên.
+
+Sau đó, m nhận ra rằng, vậy thì sau khi học cực chắc lý thuyết, vậy thì khoảng cách giữa m và thằng hsgqg toán nó nằm ở vấn đề tìm kiếm, lý do dùng từ "search problem" là vì trong mọi nhánh mà không giải được chỉ bằng pattern recognition ở mức cơ bản-khá và hiểu chắc lý thuyết mà vẫn có người giải được (hsgqg toán) thì chỉ có thể là nó tìm được manh mối, ý là dữ kiện ẩn, ừ kiểu vậy, nhìn chung "search problem" là kiểu một từ ngữ trừu tượng thôi và dùng từ này để mô tả tổng quát hơn nhiều, vì nó bao quát cả Vật Lý lẫn Toán.
+
+Bây giờ đổi góc nhìn, giả sử, m và thằng hsgqg toán gặp phải cùng 1 vấn đề, đó là 2 đứa m, phải tìm được 1 cái hộp chứa kim cương trong khoảng $\approx 1,58 \times 10^{12.041.199}$ hộp (nếu muốn hiểu ngữ nghĩa sâu hơn vì sao thì cứ tìm hiểu về mb, bit, byte, information theory, informatics cơ bản) trong thời gian cỡ 180 phút chẳng hạn =))?, yea, việc tìm 1 cái hộp đặc biệt trong số lượng khổng lồ cái hộp đó với KHÔNG CÓ BẤT KỲ GỢI Ý NÀO (đường tắt) ngoại trừ việc tìm kiếm từng cái một (bruteforce). Điều này có nghĩa là không gian tìm kiếm đó không tồn tại "đường tắt" hay một dạng "cấu trúc" đặc biệt. 
+
+Vậy, thế, nếu giả sử m không tìm được kim cương, NHƯNG THẰNG HSGQG TOÁN TÌM ĐƯỢC THÌ SAO? Yea, nếu nó có thể tìm được mà không dựa vào xác suất thấp đến đáng thương, mà tìm được theo cái kiểu là hiển nhiên ấy, thì chắc chắn không gian đó có "đường tắt", hiểu ý t chứ. Ý t là, trong các bài toán thông thường, kiểu như euclid đi, nó chắc chắn không tệ đến mức không thể có "đường tắt", và một khi có "đường tắt", thì tức là chắc chắn không gian đó có đường tắt.
+
+**Một khi có đường tắt, mà thằng hsgqg toán kia tìm ra được, thì hiển nhiên PHƯƠNG PHÁP để tìm ra đường tắt đó cho một lớp bài toán/vấn đề nhất định bắt buộc không được nảy sinh một vấn đề tìm kiếm phụ có độ lớn khổng lồ tương đương, tức nó phải có không gian tìm kiếm nhỏ hơn cực kỳ đáng kể, có lẽ chỉ vài cái.**
+
+**Tức là, nó có thể là đòi hỏi một tập các phương pháp quan trọng (có thể ghi ra thành lý thuyết để truyền đạt cho m, dù m mới chỉ hsg cỡ thành phố) để tìm ra đường tắt trong bài toán ban đầu, và nếu các phương pháp quan trọng đó vẫn đòi hỏi một không gian tìm kiếm thật sự lớn vượt sức bruteforce, thì chắc chắn còn tồn tại một phương pháp quan trọng khác để giảm không gian tìm kiếm xuống.**
+
+**Và tập hợp đầy đủ các phương pháp giải quyết vấn đề đó, hoàn toàn có thể viết ra thành lý thuyết rất chi tiết, chi tiết đến mức m hiểu hết toàn bộ, và giải được bài toán mà hsgqg toán giải được.**
+
+Khi m cố tình phỏng vấn hsgqg toán rằng tập phương pháp tuyệt vời đó là gì, nó sẽ không trả lời, lý do chủ yếu xoay quanh việc nó lười, nó không muốn chia sẻ, nó không biết cách trình bày ra, nhưng, chủ yếu nếu như nó thật sự là người tốt mà vẫn không chỉ, thì thường là nó không biết trình bày. 
+
+Nhiều người nghe đến đây sẽ tự khẳng định rằng chỉ có hsgqg toán mới giải được do nó có "tri thức ẩn ngầm" trong não của nó và tri thức ngầm đó không thể viết ra thành lý thuyết truyền đạt hiệu quả cho người khác được. Đừng vội như vậy!
+
+Ta phối hợp các bài toán mà thằng hsgqg toán đó từng giải, và tập các phương pháp giải quyết vấn đề đó là sẽ được, chăm chỉ học và học đúng cách là được!
+
+
+Điều này dù tao nói mơ hồ, nhưng nó rất chặt chẽ dù t có trình bày chặt chẽ hay ko, bản thân nó luôn chặt chẽ và hiển nhiên.
+
+Và nếu bạn hỏi tôi, thế cái "tập các phương pháp giải quyết vấn đề" đó ở đâu, tôi sẽ bảo bạn rằng gần như chắc chắn thầy cô và bạn sẽ không có, nó thường xuất hiện dưới dạng tri thức ngầm ẩn của hsg toán hoặc của thầy cô trường chuyên, và hỏi thầy cô thì thầy cô cũng bó tay thôi. Vì thế nên, trong repo git này, nỗ lực của tôi là trình bày nó, thông qua chính cách giải của tôi, và tin tôi đi, học đúng cách và chăm chỉ là gần như sẽ được.
+
+Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên đến mức, họ chỉ cười khẩy =))
+
+"
+
+"Sau khi nghe m nói, t lại nhớ đến việc rằng nếu không bị dị tật hay gì đó nặng nề, não của mọi người tuy khác biệt nhưng vốn chúng đều rất tiên tiến, cảm giác không thật sự một trời một vực, vậy mà điểm số vẫn có thể, có vẻ là hệ quả chủ lực do câu chuyện này?"
+
+"Yea, t cũng nghĩ v, và đúng là nó là nguyên nhân cốt lõi."
+
+"Thế nếu đang học hay tiếp thu một thứ gì đó, mà bản thân đọc còn không hiểu thì sao?"
+
+"Gần như chắc chắn là do thuật ngữ, có thể là từ hán-việt mà chúng ta không thể hiểu nếu không tra từ điển hoặc xem cách giải thích từ đó. Điều này rất phổ biến, trong lúc ta đang học một thứ gì đó, có thể là hóa học  hay toán học, người ta gần như chắc chắn trong 1 đoạn văn dài giải thích thì sẽ sử dụng rất nhiều thuật ngữ chuyên ngành, dẫn đến ta đọc và thấy ngợp, đúng kiểu không hiểu kỹ hoặc tệ hơn là không hiểu gì cả, mọi người hay mắc bẫy là thấy thuật ngữ nhưng không nhận ra đó là thuật ngữ, mà cứ đọc vì cứ nghĩ nó giống "tiếng việt cơ bản thông thường" thành ra tốn cả tiếng nhìn chằm chằm vào sách giáo khoa hoặc bài giảng mà chả hiểu gì. Vậy nên, khi gặp bất kỳ đoạn văn bản nào mà thấy kỳ lạ, thì cứ hỏi cực kỳ kỹ từng thuật ngữ, giải thích từng thuật ngữ trong đoạn văn đó ra, dùng AI hoặc wikipedia gì đó =)), và nếu tệ hơn thì trong 1 đoạn văn bản A, sẽ tồn tại kiểu như x cái thuật ngữ, mà x cái thuật ngữ đó muốn hiểu x thuật ngữ thì lại cần hiểu y thuật ngữ khác =)), và cứ lặp lại như thế từ đỉnh kim tự tháp xuống nền tảng gốc là ok! Kiên trì và đừng làm sai, vì làm sai sẽ dễ rơi vào bẫy thời gian và mệt mỏi:p."
+
+"Vậy là self-help thật sự rất bổ ích, nhưng do ngày nay toàn video giảng sai cách?"
+
+"ừm. do chúng ta ko chỉ nói suông kiểu như "chăm chỉ lên" hay "hãy tìm thấy ánh sáng trong bài giải", vì nói như thế chả khác gì lời khuyên thông thường, vốn gần như vô dụng, nó chỉ truyền được động lực và hưng phấn xong rồi lại về quỹ đạo cũ, chả cải thiện gì =)). mà chúng ta phải gỡ bỏ thiên kiến về việc học của đối phương, cho đối phương hiểu rằng thế nào mới là làm đúng cách :p"
+
+"Thế còn sự kỷ luật khi học, rèn luyện như nào?"
+
+"Thật ra, không nên dùng kỷ luật, nên giáo dục đúng cách 1 cách tinh vi để cho đối phương cảm nhận được vẻ đẹp của toán học giống như những nhà nghiên cứu sâu sắc. Nhưng dĩ nhiên, trong khoảng 7 ngày đầu thì đúng là phải kỷ luật, ý là kèm 1-1 để đối phương có thể đi được 1 đoạn đã =)), sau đó mới dần chuyển sang vẻ đẹp, chứ đừng kỷ luật đến cuối đời, tạch chắc luôn nếu theo con đường nghiên cứu, với ko nên như thế, như thế chả hay bằng, ý kiến riêng."
+
+"Thực tế, việc tự nhận ra điều này thì mấy lời khuyên kiểu "rủi ro lớn nhất là 'sa đà lý thuyết hóa'..." khá vô dụng, vì ngta tự nhận ra hết r =)), do tôi đã dựa lưng vào toán học và sinh học cơ bản để tự chứng minh rất chặt rằng hsgqg toán nó sẽ phải tuân thủ luật đó dù nó muốn hay ko (trừ khi nó là thiên tài nghĩa đen, tức là ko học kỹ thuật mà tự bịa ra hoàn toàn, cái này cũng có thể có cỡ IMO, nhưng quá hiếm hoi, và tôi cx ko cần đến mức đó, và nếu có 1 hsgqg toán làm đc, khứa đó rất tiềm năng cho nghiên cứu), và nếu nó đã tuân thủ, thì tôi có con đường, đó là copy :p"
+
+"Tại sao những thứ chúng ta thảo luận ở trên, vốn cực kỳ mạnh nếu được giáo dục. Nhưng ta lại chứng kiến quá ít (hay cả đời tôi thậm chí chưa thấy bất kỳ ai ngoài đời) người có thể hiểu sâu sắc như chúng ta, ý tôi là, mặc dù những người chuyên ngành có formalization, nhưng họ lại chỉ làm được formalization, nhưng lại chẳng có ấn tượng?"
+
+"Có lẽ là do bản thân tôi tái phát minh, và bản thân tôi thật sự là một hsg đối mặt với các vấn đề hsg quốc gia."
+
+"Hm... Thế có khả thi để formal hóa mấy cái vụ việc này của chúng ta không?"
+
+"Tớ nghĩ là có, gần như chắc chắn là có, nhưng tớ nghĩ nên thêm thật nhiều ví dụ =)), và ví dụ vẫn chặt chẽ, nhưng nó chi tiết và rất nhiều ví dụ, hiểu ý tớ chứ?"
+
+"Wow!"
+
+
 ### PHẦN 1: TÂM THẾ VÀ NGUYÊN TẮC CỐT LÕI
 
 #### 1.1. Triệt tiêu "Ảo tưởng Hiểu biết" (Illusion of Competence)
