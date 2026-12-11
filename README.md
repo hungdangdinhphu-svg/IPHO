@@ -361,6 +361,8 @@ ko thấy vô lý à?"
 [17/11/2026 21:02:13] Hưng: th t đi học tiếp, hết h r 
 "
 
+Vì sao vật lý cơ bản là nền móng của công nghệ: https://www.youtube.com/watch?v=LOP8vY6fQlg&t=3356s&pp=ugUEEgJ2aQ%3D%3D
+
 Tôi có nghĩ như vầy :
 
 "Nếu có sự khác biệt điểm số giữa người A (điểm thấp) và B (giỏi) trong HSGQG Lý, chắc chắn chỉ có thể đến từ 1 "đường tắt" nào đó trong vấn đề tìm kiếm. Thường thì là : Hiểu sâu lý thuyết, hoặc thuộc các pattern, dạng bài quen thuộc, hoặc có 1 "cách mò mẫm" tuyệt vời nào gần như chắc chắn tốt hơn, hoặc first principles,...
