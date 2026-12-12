@@ -18,7 +18,9 @@ A biết rằng, thực tế Vũ Trụ (theo M-Theory & Standard Model & Thuyế
 
 A hiểu rằng, các lý thuyết và định luật nền tảng, dưới dạng được phát biểu tổng quát và chặt chẽ nhất, đều đã bao phủ khủng khiếp toàn vũ trụ đầy tính chặt chẽ và đầy đủ.
 
-Và A biết rằng, vũ trụ thực tế chính là các lý thuyết và cấu trúc toán học chặt chẽ từ Vật Lý, rất đẹp đẽ. Nhưng khi nhìn sang Hóa học, anh ấy biết rằng nó cũng chặt chẽ như Vật Lý, tuy nhiên, việc áp dụng Vật Lý để suy luận lại toàn bộ Hóa học là thảm họa và dĩ nhiên không thể tính toán hết được. Nhưng cũng cho thấy rằng Hóa học và Vật Lý không nên hiểu theo nghĩa chúng thật sự tách biệt nhau theo cách nghĩ phổ biến tại THPT trở xuống.
+Và A biết rằng, vũ trụ thực tế chính là các lý thuyết và cấu trúc toán học chặt chẽ từ Vật Lý, rất đẹp đẽ. Nhưng khi nhìn sang Hóa học, anh ấy biết rằng nó cũng chặt chẽ như Vật Lý, tuy nhiên, việc áp dụng Vật Lý để suy luận lại toàn bộ Hóa học là thảm họa và dĩ nhiên không thể tính toán hết được. Nhưng cũng cho thấy rằng Hóa học và Vật Lý không nên hiểu theo nghĩa chúng thật sự tách biệt nhau theo cách nghĩ phổ biến tại THPT trở xuống. Có thể thấy rằng, câu nói rằng "Bản chất hóa học là Vật Lý" thật sự đẹp đẽ.
+
+
 
 
 
