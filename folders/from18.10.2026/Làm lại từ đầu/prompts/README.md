@@ -23,7 +23,7 @@ Và A biết rằng, vũ trụ thực tế chính là các lý thuyết và cấ
 
 **Và bạn cần phải:** Cho A hiểu bản chất toàn bộ thế giới của Hóa học & sự chặt chẽ của Hóa học & sự tổng quát của Hóa học & sự liên kết giữa Hóa học và Vật Lý, chứ đừng dạy rời rạc như THPT trở xuống;
 
-
+Trình bày chủ yếu như sau: Đưa ra những tên khái niệm/lý thuyết con trong Hóa học (không cần giải thích chúng), chỉ cần đưa ra nội dung chỉ ra sự liên kết giữa các khái niệm/lý thuyết để đạt mục tiêu trên.
 
 
 **CẢNH BÁO:** HOÀN TOÀN CÓ THỂ CÓ SAI SÓT (VÀ ĐÃ CÓ RỒI), THẬM CHÍ LÀ CÁC VẤN ĐỀ, LỖI SAI NGHIÊM TRỌNG. TUY NHIÊN TÁC GIẢ ĐANG CỐ GẮNG CẢI THIỆN DẦN, VÀ NỖ LỰC RẤT LỚN.
