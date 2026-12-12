@@ -4,9 +4,9 @@ Hãy cung cấp đầy đủ các thông tin đảm bảo yêu cầu sau:
 
 2. Đảm bảo thông tin chất lượng cao-rất cao, dày, đầy đủ và chi tiết, lượng thông tin lớn nhưng chất lượng.
 
-3. Hãy đọc  file.md tôi đã gửi, các dữ liệu tôi đã gửi và biết cần làm gì.
+3. Hãy đọc những gì tôi đã gửi, các dữ liệu tôi đã gửi và biết cần làm gì.
 
-4. Nhiệm vụ của bạn là hoàn thành những thứ sau:
+4. Nhiệm vụ của bạn là Tạo một file .md chứa những thông tin tôi cần, hoàn thành những thứ sau:
 
 Gọi A chính là người mà tài liệu bạn viết ra nhắm đến.
 
