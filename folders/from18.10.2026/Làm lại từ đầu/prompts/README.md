@@ -8,5 +8,18 @@ Hãy cung cấp đầy đủ các thông tin đảm bảo yêu cầu sau:
 
 4. Nhiệm vụ của bạn là hoàn thành những thứ sau:
 
+Gọi A chính là người mà tài liệu bạn viết ra nhắm đến.
+
+Trước hết,
+
+A là người có hiểu biết hợp lý về Theoretical Physics, tức anh ta biết rằng các giới hạn của các lý thuyết trong Vật Lý (Lý thuyết) nằm ở đâu, anh ta hiểu Mô Hình Hóa (Modeling) quan trọng và là phương pháp mạnh mẽ và phổ biến sâu sắc đến như nào trong Vật Lý,
+
+A biết rằng, thực tế Vũ Trụ (theo M-Theory & Standard Model & Thuyết Tương Đối) đa phần những thứ ta có thể quan tâm tới đều được mô tả và định nghĩa chặt chẽ thông qua toán học, tức anh ta hiểu rằng Bộ Môn Vật Lý (Gồm rất nhiều nhánh con) thực tế mạnh đến mức nào, anh ấy sẽ không đưa ra những câu hỏi nói ngu ngốc kiểu như: "Vật Lý là một môn học nhảm, bởi vì chúng bỏ qua lực cản không khí" hay "Bảo toàn động lượng và I Newton là đúng tuyệt đối trong vũ trụ này tại mọi nơi!!!" (Vốn cho thấy những người đưa ra các câu nói trên đều là kẻ thiếu hiểu biết, chúng không hiểu về Noether, Nguyên Lý Tác Dụng Dừng/Tối thiểu hay Vũ Trụ Giãn Nở như nào)
+
+A hiểu rằng, các lý thuyết và định luật nền tảng, dưới dạng được phát biểu tổng quát và chặt chẽ nhất, đều đã bao phủ khủng khiếp toàn vũ trụ đầy tính chặt chẽ và đầy đủ.
+
+Và A biết rằng, vũ trụ thực tế chính là các lý thuyết và cấu trúc toán học chặt chẽ từ Vật Lý, rất đẹp đẽ. Nhưng khi nhìn sang Hóa học, anh ấy 
+
+
 
 **CẢNH BÁO:** HOÀN TOÀN CÓ THỂ CÓ SAI SÓT (VÀ ĐÃ CÓ RỒI), THẬM CHÍ LÀ CÁC VẤN ĐỀ, LỖI SAI NGHIÊM TRỌNG. TUY NHIÊN TÁC GIẢ ĐANG CỐ GẮNG CẢI THIỆN DẦN, VÀ NỖ LỰC RẤT LỚN.
