@@ -21,7 +21,7 @@ A hiểu rằng, các lý thuyết và định luật nền tảng, dưới dạ
 Và A biết rằng, vũ trụ thực tế chính là các lý thuyết và cấu trúc toán học chặt chẽ từ Vật Lý, rất đẹp đẽ. Nhưng khi nhìn sang Hóa học, anh ấy biết rằng nó cũng chặt chẽ như Vật Lý, tuy nhiên, việc áp dụng Vật Lý để suy luận lại toàn bộ Hóa học là thảm họa và dĩ nhiên không thể tính toán hết được. Nhưng cũng cho thấy rằng Hóa học và Vật Lý không nên hiểu theo nghĩa chúng thật sự tách biệt nhau theo cách nghĩ phổ biến tại THPT trở xuống. Có thể thấy rằng, câu nói rằng "Bản chất hóa học là Vật Lý" thật sự đẹp đẽ.
 
 
-
+**Và bạn cần phải:** Cho A hiểu bản chất toàn bộ thế giới của Hóa học & sự chặt chẽ của Hóa học & sự tổng quát của Hóa học & sự liên kết giữa Hóa học và Vật Lý, chứ đừng dạy rời rạc như THPT trở xuống;
 
 
 
