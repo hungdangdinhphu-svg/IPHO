@@ -11,6 +11,8 @@ Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại
 
 Vì tôi biết có rất nhiều vấn đề xoay quanh tính chặt chẽ, sự khiêm tốn trong tài liệu chưa được khắc phục, và việc "ghi đè" thay vì "xóa", nên tôi xin thông báo trước và xin thông cảm!
 
+"tự nhiên không hề có ranh giới—chỉ có một thực tại duy nhất đang vận hành"
+
 **Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.**
 
 Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
