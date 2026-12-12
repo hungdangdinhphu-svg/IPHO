@@ -11,7 +11,7 @@ Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại
 
 Vì tôi biết có rất nhiều vấn đề xoay quanh tính chặt chẽ, sự khiêm tốn trong tài liệu chưa được khắc phục, và việc "ghi đè" thay vì "xóa", nên tôi xin thông báo trước và xin thông cảm!
 
-"tự nhiên không hề có ranh giới—chỉ có một thực tại duy nhất đang vận hành"
+"tự nhiên không hề có 'ranh giới tựa các môn học riêng biệt'—chỉ có một thực tại duy nhất đang vận hành"
 
 **Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.**
 
