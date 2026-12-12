@@ -9,3 +9,4 @@ Hãy cung cấp đầy đủ các thông tin đảm bảo yêu cầu sau:
 4. Nhiệm vụ của bạn là hoàn thành những thứ sau:
 
 
+**CẢNH BÁO:** HOÀN TOÀN CÓ THỂ CÓ SAI SÓT (VÀ ĐÃ CÓ RỒI), THẬM CHÍ LÀ CÁC VẤN ĐỀ, LỖI SAI NGHIÊM TRỌNG. TUY NHIÊN TÁC GIẢ ĐANG CỐ GẮNG CẢI THIỆN DẦN, VÀ NỖ LỰC RẤT LỚN.
