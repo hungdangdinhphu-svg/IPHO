@@ -1,3 +1,113 @@
+```py
+
+
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+import numpy as np
+
+# Cài đặt font chữ để hiển thị tiếng Việt (nếu bị lỗi font, bạn có thể đổi sang 'Arial' hoặc 'Times New Roman')
+plt.rcParams['font.sans-serif'] = ['Arial', 'DejaVu Sans']
+plt.rcParams['axes.unicode_minus'] = False 
+
+# Tạo một khung hình gồm 2 biểu đồ (1 bên là hình vẽ phân tử, 1 bên là biểu đồ cột so sánh)
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15, 6))
+
+# ==========================================
+# PHẦN 1: VẼ CẤU TẠO PHÂN TỬ VÀ LIÊN KẾT HYDRO
+# ==========================================
+ax1.set_xlim(0, 10)
+ax1.set_ylim(0, 10)
+ax1.axis('off') # Tắt trục tọa độ đi cho đẹp
+ax1.set_title("Cận cảnh: 'Dây thun' Liên kết Hydro giữa 2 phân tử nước", fontsize=14, fontweight='bold')
+
+# --- Vẽ Phân tử nước thứ nhất (Bên trái) ---
+# Nguyên tử Oxy (O) - màu đỏ, to
+oxy1 = patches.Circle((3, 6), radius=0.8, color='red', alpha=0.7)
+ax1.add_patch(oxy1)
+ax1.text(3, 6, 'O', ha='center', va='center', color='white', fontweight='bold', fontsize=14)
+ax1.text(3, 7.2, 'Mang điện âm (δ-)', ha='center', color='red', fontweight='bold')
+
+# Nguyên tử Hydro (H) - màu xám, nhỏ
+hyd1 = patches.Circle((2, 4.5), radius=0.4, color='gray')
+ax1.add_patch(hyd1)
+ax1.text(2, 4.5, 'H', ha='center', va='center', color='white', fontweight='bold')
+
+hyd2 = patches.Circle((4, 4.5), radius=0.4, color='gray')
+ax1.add_patch(hyd2)
+ax1.text(4, 4.5, 'H', ha='center', va='center', color='white', fontweight='bold')
+ax1.text(4, 3.8, 'Mang điện dương (δ+)', ha='center', color='blue', fontweight='bold')
+
+# Vẽ "keo 502" (Liên kết cộng hóa trị) nối O và H
+ax1.plot([2.5, 2.8], [4.8, 5.3], color='black', linewidth=2)
+ax1.plot([3.5, 3.2], [4.8, 5.3], color='black', linewidth=2)
+
+
+# --- Vẽ Phân tử nước thứ hai (Bên phải) ---
+oxy2 = patches.Circle((7, 3), radius=0.8, color='red', alpha=0.7)
+ax1.add_patch(oxy2)
+ax1.text(7, 3, 'O', ha='center', va='center', color='white', fontweight='bold', fontsize=14)
+ax1.text(7, 4.2, 'Mang điện âm (δ-)', ha='center', color='red', fontweight='bold')
+
+hyd3 = patches.Circle((6, 1.5), radius=0.4, color='gray')
+ax1.add_patch(hyd3)
+ax1.text(6, 1.5, 'H', ha='center', va='center', color='white', fontweight='bold')
+
+hyd4 = patches.Circle((8, 1.5), radius=0.4, color='gray')
+ax1.add_patch(hyd4)
+ax1.text(8, 1.5, 'H', ha='center', va='center', color='white', fontweight='bold')
+
+# Keo 502 của phân tử thứ 2
+ax1.plot([6.5, 6.8], [1.8, 2.3], color='black', linewidth=2)
+ax1.plot([7.5, 7.2], [1.8, 2.3], color='black', linewidth=2)
+
+
+# --- VẼ LIÊN KẾT HYDRO (Sợi dây thun) ---
+# Nối từ H (điện dương) của phân tử 1 sang O (điện âm) của phân tử 2
+ax1.plot([4.2, 6.5], [4.5, 3.2], color='purple', linewidth=3, linestyle='--')
+
+# Thêm chú thích cho sợi dây thun
+ax1.annotate('LIÊN KẾT HYDRO\n(Sợi dây thun yếu ớt, nhưng dai)', 
+             xy=(5.35, 3.85), xytext=(5.35, 6),
+             arrowprops=dict(facecolor='purple', shrink=0.05),
+             ha='center', color='purple', fontweight='bold', fontsize=12)
+
+# Giải thích cơ chế "Trần truồi"
+ax1.text(5, 8.5, "H bị O kéo mất electron -> hạt nhân dương bị 'lột trần' (δ+)\n-> Bị O của phân tử bên cạnh hút chéo sang!", 
+         ha='center', fontsize=12, bbox=dict(facecolor='yellow', alpha=0.3))
+
+# ==========================================
+# PHẦN 2: BIỂU ĐỒ CỘT SO SÁNH NHIỆT ĐỘ SÔI
+# ==========================================
+chat = ['Nước (H₂O)', 'Khí Hydro Sunfua (H₂S)']
+nhiet_do_soi = [100, -60]
+mau_sac = ['#1f77b4', '#2ca02c'] # Xanh dương cho nước, xanh lá cho H2S
+
+bars = ax2.bar(chat, nhiet_do_soi, color=mau_sac, width=0.5)
+
+# Ghi số liệu lên đầu cột
+for bar in bars:
+    yval = bar.get_height()
+    ax2.text(bar.get_x() + bar.get_width()/2, yval + (5 if yval > 0 else -15), 
+             f'{yval}°C', ha='center', va='bottom', fontweight='bold', fontsize=14)
+
+ax2.set_ylim(-100, 120)
+ax2.set_ylabel('Nhiệt độ sôi (°C)', fontsize=12)
+ax2.set_title("Tại sao nước khó sôi hơn H₂S dù kích thước tương đương?", fontsize=14, fontweight='bold')
+ax2.axhline(0, color='black', linewidth=1) # Vạch mức 0 độ C
+
+# Chú thích nguyên nhân
+ax2.text(0.5, 40, "Phải tốn rất nhiều 'sức nóng'\nđể bẻ gãy vô số sợi dây thun\n(Liên kết Hydro) giữa các phân tử nước!", 
+         ha='center', fontsize=12, color='red', bbox=dict(facecolor='white', edgecolor='red', boxstyle='round,pad=0.5'))
+
+ax2.grid(axis='y', linestyle='--', alpha=0.7)
+
+plt.tight_layout()
+plt.show()
+
+
+```
+
+
 Rất thông cảm với sự bực bội của bạn! Đoạn văn trên đúng là được viết theo kiểu "sách giáo khoa", dùng nhiều từ chuyên ngành mà không giải thích, đọc rất ong thủ. 
 
 Yêu cầu của bạn là **đi từ dưới lên trên** và **cấm dùng từ nào không giải thích**. Mình sẽ "bóc tách" từng câu, từng chữ một, dùng ngôn ngữ đời thường nhất để bạn hiểu tường tận nhé. 
