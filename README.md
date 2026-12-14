@@ -5,7 +5,7 @@ IPHO
 
 Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế thì có cả nhiều kỳ thi khác. Nhưng thực tế, từ mức IPHO cho tới thậm chí nghiên cứu (sau đại học) hay đại học, tôi đều gộp vào IPHO hết =)), do tôi thấy những người thật sự giỏi như vậy (vào được IPHO) thì họ hiển nhiên có đủ năng lực và tiềm năng để học thêm. Thực tế thì tôi còn gom gần như hết Giải Tích (kể cả nghiên cứu sinh Toán ở PDEs Evans) lẫn Vật Lý.
 
-Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại học (PDEs và Giải Tích) mà tôi tìm cách làm nó đơn giản hơn trong việc hiểu (chứ kiến thức vẫn cỡ PDEs Ewans nha, không có cắt đâu lmao), hãy xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus
+Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại học (PDEs và Giải Tích) mà tôi tìm cách làm nó đơn giản hơn trong việc hiểu (chứ kiến thức vẫn cỡ PDEs Evans nha, không có cắt đâu lmao), hãy xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus
 
 **Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn. Và mọi nội dung trong đây tôi đều không đảm bảo tính chính xác và chặt chẽ của chúng, và tôi sẽ không chịu trách nhiệm về tính chính xác của nhiều thông tin, nên biết cách lọc thông tin hoặc có thể đọc hết toàn bộ để hiểu tôi đang làm gì và lúc đó có lẽ bạn sẽ không thấy khó hiểu nữa, hoặc bạn có thể chọn cách khác, tùy bạn.**
 
