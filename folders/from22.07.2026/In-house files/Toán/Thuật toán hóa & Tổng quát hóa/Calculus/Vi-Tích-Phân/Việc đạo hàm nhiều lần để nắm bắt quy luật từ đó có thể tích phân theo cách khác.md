@@ -15,3 +15,6 @@ Ta có hàm f'(x) tường minh đã biết, df(x) thì là f'(x)dx, còn f(x) t
 B1: Đạo hàm hàm số f'(x), trả về hàm f''(x)
 
 $$\frac{d}{dx}\bigl[f'(x)\bigr]$$
+
+Bây giờ, ta đã có hàm f''(x) là hàm đã biết và tường minh.
+
