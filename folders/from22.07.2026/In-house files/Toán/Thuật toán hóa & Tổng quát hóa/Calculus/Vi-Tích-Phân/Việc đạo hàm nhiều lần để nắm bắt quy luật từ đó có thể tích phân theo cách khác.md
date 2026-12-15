@@ -848,3 +848,5 @@ f(x)+C=\int g(x)\,dx
 **Đặc biệt hiệu quả với đa thức, mũ, sin/cos, đa thức nhân mũ/lượng giác.**
 
 **không phải mọi hàm đều nằm trong lớp đóng hữu hạn chiều; với log, arctan, arcsin, phân thức phức tạp, cần bảng quy luật đạo hàm hoặc kỹ thuật khác. Luôn kiểm tra đạo hàm để biến “đoán” thành “chứng minh”**
+
+https://chat.deepseek.com/share/wufpvxr0waha5ez986
