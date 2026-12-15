@@ -852,3 +852,729 @@ f(x)+C=\int g(x)\,dx
 **không phải mọi hàm đều nằm trong lớp đóng hữu hạn chiều; với log, arctan, arcsin, phân thức phức tạp, cần bảng quy luật đạo hàm hoặc kỹ thuật khác. Luôn kiểm tra đạo hàm để biến “đoán” thành “chứng minh”**
 
 https://chat.deepseek.com/share/wufpvxr0waha5ez986
+
+---
+
+# Phương pháp D-lặp — bản hoàn chỉnh
+
+## 0. Tinh thần
+
+Phương pháp này không phải là một mẹo tích phân. Nó là **một cỗ máy sinh công thức** dựa trên một bất đối xứng cơ bản:
+
+> Đạo hàm là bài toán thuận, có thể thuật toán hóa hoàn toàn.  
+> Tích phân là bài toán ngược, không thuật toán hóa được.  
+> Nhưng ta có thể **dùng bài toán thuận để giải bài toán ngược** bằng cách đoán ansatz rồi kiểm tra bằng đạo hàm.
+
+Vì vậy nó có hai chế độ:
+
+- **Chế độ A — nhận dạng:** gặp \(g(x)\) quen, đạo hàm lặp để nhận ra quy luật, tra ra \(F(x)\).
+- **Chế độ B — sinh mới:** gặp \(g(x)\) không có công thức sẵn, tự lập ansatz có tham số, giải hệ số, **tạo ra công thức mới** cho riêng bài toán đó.
+
+Chế độ B là điểm mạnh thật sự. Nó biến người học từ "người nhớ bảng tích phân" thành "người tự chế bảng tích phân cho lớp bài toán mình cần".
+
+---
+
+## 1. Cốt lõi
+
+\[
+f(x)+C=\int f'(x)\,dx=\int df(x).
+\]
+
+Đây là định lý cơ bản của giải tích, viết theo ký hiệu Leibniz.
+
+Cho \(g(x)=\dfrac{df(x)}{dx}\) tường minh. Cần tìm \(f(x)\).
+
+**Ba bước:**
+
+\[
+\text{B1:}\quad \frac{d}{dx}\bigl[g(x)\bigr]=g'(x).
+\]
+
+\[
+\text{B2:}\quad \text{Nhận xét quy luật biến đổi giữa } g(x) \text{ và } g'(x).
+\]
+
+\[
+\text{B3:}\quad \text{Từ quy luật, dựng } F(x) \text{ sao cho } \frac{dF(x)}{dx}=g(x).
+\]
+
+Bước kiểm tra \(\dfrac{dF(x)}{dx}=g(x)\) là bước chứng minh. Không kiểm tra thì chỉ là đoán.
+
+---
+
+## 2. Thuật toán tổng quát (7 bước)
+
+**Bước 0 — Định nghĩa.** Viết câu định nghĩa rõ ràng:
+
+> Gọi \(f=f(x)\) là hàm số cần tìm sao cho \(\dfrac{df(x)}{dx}=g(x)\) trên khoảng \(I\). Ta tìm \(F=F(x)\) thỏa \(\dfrac{dF(x)}{dx}=g(x)\). Khi đó \(f(x)=F(x)+C\).
+
+**Bước 1 — Viết rõ \(g(x)\).**
+
+**Bước 2 — Chọn không gian ansatz \(V\).**  
+\(V\) là một không gian hữu hạn chiều, đóng dưới đạo hàm:
+
+\[
+D V\subseteq V,\qquad D=\frac{d}{dx}.
+\]
+
+Nghĩa là nếu \(v\in V\) thì \(Dv\in V\).
+
+**Bước 3 — Viết \(F(x)=\sum_{i=1}^n c_i v_i(x)\), với \(v_i\) là cơ sở của \(V\).**
+
+**Bước 4 — Đạo hàm \(F\):**
+
+\[
+\frac{dF(x)}{dx}=\sum_{i=1}^n c_i\,Dv_i(x).
+\]
+
+Vì \(DV\subseteq V\), mỗi \(Dv_i\) biểu diễn được theo cơ sở \(v_j\):
+
+\[
+Dv_i=\sum_{j=1}^n M_{ji}\,v_j.
+\]
+
+Đây là một **ma trận hằng số** \(M\).
+
+**Bước 5 — So khớp hệ số.** Viết \(g(x)=\sum_j g_j v_j(x)\). Khi đó
+
+\[
+\sum_i c_i M_{ji}=g_j,\qquad j=1,\dots,n.
+\]
+
+Đây là một **hệ phương trình đại số tuyến tính** cho \(c_1,\dots,c_n\).
+
+**Bước 6 — Giải hệ, kiểm tra \(\dfrac{dF(x)}{dx}=g(x)\).**
+
+**Bước 7 — Kết luận \(f(x)=F(x)+C\).**
+
+Toàn bộ bài toán tích phân trong lớp \(V\) trở thành **một bài toán đại số tuyến tính**. Đây là lý do phương pháp có thể thuật toán hóa.
+
+---
+
+## 3. Bảng không gian ansatz chuẩn
+
+| Dạng \(g(x)\) | Không gian ansatz \(V\) | Cơ sở |
+|---|---|---|
+| Đa thức bậc \(\le n\) | Đa thức bậc \(\le n+1\) | \(1,x,\dots,x^{n+1}\) |
+| \(e^{ax}\) | \(\operatorname{span}\{e^{ax}\}\) | \(e^{ax}\) |
+| \(\sin(ax),\cos(ax)\) | \(\operatorname{span}\{\sin(ax),\cos(ax)\}\) | \(\sin(ax),\cos(ax)\) |
+| \(P(x)e^{ax}\), \(\deg P=n\) | \(\operatorname{span}\{x^k e^{ax}:0\le k\le n\}\) | \(e^{ax},xe^{ax},\dots,x^n e^{ax}\) |
+| \(P(x)\sin(ax)+R(x)\cos(ax)\) | \(\operatorname{span}\{x^k\sin(ax),x^k\cos(ax):0\le k\le \max(\deg P,\deg R)\}\) | \(2(n+1)\) hàm |
+| \(\dfrac{u'(x)}{u(x)}\) | \(\operatorname{span}\{\ln|u(x)|\}\) | \(\ln|u(x)|\) |
+| \(\dfrac{u'(x)}{1+u(x)^2}\) | \(\operatorname{span}\{\arctan u(x)\}\) | \(\arctan u(x)\) |
+| \(\dfrac{u'(x)}{\sqrt{1-u(x)^2}}\) | \(\operatorname{span}\{\arcsin u(x)\}\) | \(\arcsin u(x)\) |
+| \(u'(x)u(x)^n\), \(n\ne -1\) | \(\operatorname{span}\{u(x)^{n+1}\}\) | \(u(x)^{n+1}\) |
+| \(\dfrac{u'(x)}{u(x)^2}\) | \(\operatorname{span}\{1/u(x)\}\) | \(1/u(x)\) |
+| Hữu tỷ \(P/Q\), \(\deg P<\deg Q\) | phân tích thành phân thức đơn giản | xem §6 |
+
+**Nguyên tắc chọn \(V\):** \(V\) phải chứa \(g(x)\) và phải đóng dưới \(D\). Nếu \(g\) là đa thức bậc \(n\), \(V\) phải là đa thức bậc \(n+1\) (vì đạo hàm làm giảm bậc một). Nếu \(g\) có dạng \(P(x)e^{ax}\), \(V\) phải chứa đủ các bậc của \(P\) nhân \(e^{ax}\).
+
+---
+
+## 4. Sinh công thức có tham số
+
+Đây là chế độ B mạnh nhất: **một lần làm, dùng cho cả họ tham số**.
+
+### Ví dụ 4.1 — Sinh công thức \(\int e^{ax}\sin(bx)\,dx\)
+
+Gọi \(F=F(x)\) cần tìm với
+
+\[
+\frac{dF(x)}{dx}=e^{ax}\sin(bx),\qquad a,b\ne 0.
+\]
+
+**Ansatz:**
+
+\[
+F(x)=A\,e^{ax}\sin(bx)+B\,e^{ax}\cos(bx).
+\]
+
+**Đạo hàm:**
+
+\[
+\frac{dF(x)}{dx}
+=e^{ax}\bigl[(Aa-Bb)\sin(bx)+(Ab+Ba)\cos(bx)\bigr].
+\]
+
+**So khớp:**
+
+\[
+Aa-Bb=1,\qquad Ab+Ba=0.
+\]
+
+**Giải:**
+
+Từ phương trình hai: \(B=-Ab/a\). Thay vào phương trình một:
+
+\[
+Aa+\frac{Ab^2}{a}=1
+\quad\Longrightarrow\quad
+A=\frac{a}{a^2+b^2}.
+\]
+
+Suy ra
+
+\[
+B=-\frac{b}{a^2+b^2}.
+\]
+
+**Kiểm tra:** đạo hàm \(F\) đúng bằng \(e^{ax}\sin(bx)\).
+
+**Kết luận:**
+
+\[
+\int e^{ax}\sin(bx)\,dx
+=
+\frac{e^{ax}\bigl[a\sin(bx)-b\cos(bx)\bigr]}{a^2+b^2}+C.
+\]
+
+Một lần làm cho mọi \(a,b\). Đây là công thức chuẩn, nhưng điều quan trọng là **nó được sinh ra, không phải nhớ**.
+
+### Ví dụ 4.2 — Sinh công thức \(\int x^n e^{ax}\,dx\) cho từng \(n\)
+
+Với \(n\) cố định, ansatz
+
+\[
+F(x)=(A_n x^n+\dots+A_1 x+A_0)e^{ax}.
+\]
+
+Đạo hàm:
+
+\[
+\frac{dF(x)}{dx}
+=e^{ax}\left[\frac{dQ(x)}{dx}+aQ(x)\right],
+\qquad Q(x)=\sum_{k=0}^n A_k x^k.
+\]
+
+So khớp với \(x^n e^{ax}\):
+
+\[
+\frac{dQ(x)}{dx}+aQ(x)=x^n.
+\]
+
+Đây là một hệ tam giác, giải từ bậc cao xuống:
+
+\[
+aA_n=1\Rightarrow A_n=\frac{1}{a},
+\]
+
+\[
+aA_{n-1}+nA_n=0\Rightarrow A_{n-1}=-\frac{n}{a^2},
+\]
+
+\[
+aA_{n-2}+(n-1)A_{n-1}=0\Rightarrow A_{n-2}=\frac{n(n-1)}{a^3},
+\]
+
+và cứ thế. Công thức tổng quát:
+
+\[
+\int x^n e^{ax}\,dx
+=
+e^{ax}\sum_{k=0}^{n}\frac{(-1)^k\,n!}{(n-k)!\,a^{k+1}}\,x^{n-k}+C.
+\]
+
+Không cần nhớ. Chỉ cần biết quy trình.
+
+### Ví dụ 4.3 — Sinh công thức \(\int x\sin(ax)\,dx\)
+
+**Ansatz:**
+
+\[
+F(x)=(Ax+B)\sin(ax)+(Cx+D)\cos(ax).
+\]
+
+**Đạo hàm:**
+
+\[
+\frac{dF(x)}{dx}
+=\bigl[A-a(Cx+D)\bigr]\sin(ax)
++\bigl[a(Ax+B)+C\bigr]\cos(ax).
+\]
+
+**So khớp với \(x\sin(ax)\):**
+
+\[
+-aC=1,\quad A-aD=0,\quad aA=0,\quad aB+C=0.
+\]
+
+**Giải:**
+
+\[
+A=0,\quad D=0,\quad C=-\frac{1}{a},\quad B=\frac{1}{a^2}.
+\]
+
+**Kết luận:**
+
+\[
+\int x\sin(ax)\,dx
+=
+\frac{1}{a^2}\sin(ax)-\frac{x}{a}\cos(ax)+C.
+\]
+
+**Kiểm tra:**
+
+\[
+\frac{d}{dx}\left(\frac{\sin(ax)}{a^2}-\frac{x\cos(ax)}{a}\right)
+=\frac{\cos(ax)}{a}-\frac{\cos(ax)}{a}+x\sin(ax)
+=x\sin(ax).
+\]
+
+---
+
+## 5. Chế độ B — "công thức chưa với tới"
+
+Đây là phần bạn nhấn mạnh: khi bảng tích phân chuẩn không có, ta **tự lập công thức**.
+
+### Ví dụ 5.1 — \(\int x^2 e^x \sin(x)\,dx\)
+
+Không có trong bảng tích phân phổ thông. Nhưng D-lặp xử lý được.
+
+**Ansatz:**
+
+\[
+F(x)=P(x)e^x\sin(x)+Q(x)e^x\cos(x),
+\]
+
+với \(P(x)=Ax^2+Bx+C\), \(Q(x)=Dx^2+Ex+G\).
+
+**Đạo hàm:**
+
+\[
+\frac{dF(x)}{dx}
+=e^x\bigl[(P'+P-Q)\sin(x)+(P+Q'+Q)\cos(x)\bigr].
+\]
+
+**So khớp với \(x^2e^x\sin(x)\):**
+
+\[
+P'+P-Q=x^2,\qquad P+Q'+Q=0.
+\]
+
+Thay \(P,Q\):
+
+\[
+(A-D)x^2+(2A+B-E)x+(B+C-G)=x^2,
+\]
+
+\[
+(A+D)x^2+(B+2D+E)x+(C+E+G)=0.
+\]
+
+**Giải hệ:**
+
+\[
+A-D=1,\quad 2A+B-E=0,\quad B+C-G=0,
+\]
+
+\[
+A+D=0,\quad B+2D+E=0,\quad C+E+G=0.
+\]
+
+Từ \(A+D=0\) và \(A-D=1\): \(A=\tfrac12\), \(D=-\tfrac12\).
+
+Từ \(2A+B-E=0\) và \(B+2D+E=0\): \(B=0\), \(E=1\).
+
+Từ \(B+C-G=0\) và \(C+E+G=0\): \(C=-\tfrac12\), \(G=-\tfrac12\).
+
+**Kết quả:**
+
+\[
+P(x)=\frac{x^2-1}{2},\qquad Q(x)=\frac{-x^2+2x-1}{2}=-\frac{(x-1)^2}{2}.
+\]
+
+\[
+F(x)=\frac{e^x}{2}\Bigl[(x^2-1)\sin(x)-(x-1)^2\cos(x)\Bigr].
+\]
+
+**Kiểm tra** (bắt buộc):
+
+\[
+\frac{dF(x)}{dx}=x^2e^x\sin(x).
+\]
+
+**Kết luận:**
+
+\[
+\int x^2 e^x\sin(x)\,dx
+=
+\frac{e^x}{2}\Bigl[(x^2-1)\sin(x)-(x-1)^2\cos(x)\Bigr]+C.
+\]
+
+Đây là một công thức **không có sẵn trong bảng**, nhưng D-lặp sinh ra nó một cách có hệ thống. Và nếu cần \(\int x^3e^x\sin(x)\,dx\), ta chỉ việc tăng bậc ansatz — quy trình y hệt.
+
+### Ví dụ 5.2 — \(\int e^{2x}\sin(3x)\cos(5x)\,dx\)
+
+Bảng tích phân thường không có dạng tích ba hàm. Nhưng:
+
+\[
+\sin(3x)\cos(5x)=\frac12\bigl[\sin(8x)-\sin(2x)\bigr].
+\]
+
+Nên
+
+\[
+\int e^{2x}\sin(3x)\cos(5x)\,dx
+=
+\frac12\int e^{2x}\sin(8x)\,dx-\frac12\int e^{2x}\sin(2x)\,dx.
+\]
+
+Mỗi tích phân dùng công thức §4.1 với \(a=2\), \(b=8\) và \(b=2\):
+
+\[
+\int e^{2x}\sin(8x)\,dx
+=
+\frac{e^{2x}[2\sin(8x)-8\cos(8x)]}{4+64}
+=
+\frac{e^{2x}[\sin(8x)-4\cos(8x)]}{34}.
+\]
+
+\[
+\int e^{2x}\sin(2x)\,dx
+=
+\frac{e^{2x}[2\sin(2x)-2\cos(2x)]}{4+4}
+=
+\frac{e^{2x}[\sin(2x)-\cos(2x)]}{4}.
+\]
+
+**Kết quả:**
+
+\[
+\int e^{2x}\sin(3x)\cos(5x)\,dx
+=
+\frac{e^{2x}}{68}\bigl[\sin(8x)-4\cos(8x)\bigr]
+-\frac{e^{2x}}{8}\bigl[\sin(2x)-\cos(2x)\bigr]+C.
+\]
+
+Không cần nhớ công thức tích ba hàm. Chỉ cần biến đổi lượng giác + D-lặp cho từng mảnh.
+
+### Ví dụ 5.3 — \(\int \dfrac{x}{(x^2+1)^2}\,dx\)
+
+**Ansatz:**
+
+\[
+F(x)=\frac{A}{x^2+1}.
+\]
+
+**Đạo hàm:**
+
+\[
+\frac{dF(x)}{dx}=-\frac{2Ax}{(x^2+1)^2}.
+\]
+
+**So khớp với \(\dfrac{x}{(x^2+1)^2}\):**
+
+\[
+-2A=1\Rightarrow A=-\frac12.
+\]
+
+**Kết luận:**
+
+\[
+\int \frac{x}{(x^2+1)^2}\,dx=-\frac{1}{2(x^2+1)}+C.
+\]
+
+Đây là ví dụ cho thấy ansatz không nhất thiết phải là đa thức nhân hàm mũ; nó có thể là **phân thức có mẫu là lũy thừa của một đa thức**. Nguyên tắc: chọn \(V\) sao cho \(DV\subseteq V\). Ở đây \(V=\operatorname{span}\{1/(x^2+1)\}\) đóng dưới \(D\) **theo hướng** \(D(1/(x^2+1))=-2x/(x^2+1)^2\), tức là đạo hàm rơi vào lớp rộng hơn. Ta cần \(g\) nằm trong ảnh của \(D\) trên \(V\). Đó là điều kiện thực tế.
+
+---
+
+## 6. Quy trình phân thức hữu tỷ
+
+Đây là phần bạn nói "chủ yếu lười thôi". Đúng, nhưng cần quy trình rõ ràng để không lười sai chỗ.
+
+Cho \(\displaystyle\int \frac{P(x)}{Q(x)}\,dx\).
+
+### Bước 1 — Chia Euclid nếu \(\deg P\ge \deg Q\)
+
+\[
+\frac{P(x)}{Q(x)}=S(x)+\frac{R(x)}{Q(x)},\qquad \deg R<\deg Q.
+\]
+
+Phần \(S(x)\) là đa thức → D-lặp / quy tắc lũy thừa.
+
+### Bước 2 — Phân tích \(Q(x)\) trên \(\mathbb{R}\)
+
+\[
+Q(x)=\prod_i (x-a_i)^{m_i}\prod_j \bigl((x-p_j)^2+q_j^2\bigr)^{n_j},
+\qquad q_j>0.
+\]
+
+### Bước 3 — Phân thức đơn giản
+
+\[
+\frac{R(x)}{Q(x)}
+=
+\sum_i\sum_{k=1}^{m_i}\frac{A_{ik}}{(x-a_i)^k}
++
+\sum_j\sum_{k=1}^{n_j}\frac{B_{jk}x+C_{jk}}{\bigl((x-p_j)^2+q_j^2\bigr)^k}.
+\]
+
+### Bước 4 — Tích phân từng mảnh bằng D-lặp / nhận dạng
+
+| Mảnh | Nguyên hàm |
+|---|---|
+| \(\dfrac{1}{x-a}\) | \(\ln|x-a|\) |
+| \(\dfrac{1}{(x-a)^k}\), \(k\ge 2\) | \(-\dfrac{1}{(k-1)(x-a)^{k-1}}\) |
+| \(\dfrac{Bx+C}{(x-p)^2+q^2}\) | tách thành \(\dfrac{B}{2}\ln((x-p)^2+q^2)+\dfrac{C+Bp}{q}\arctan\dfrac{x-p}{q}\) |
+| \(\dfrac{Bx+C}{((x-p)^2+q^2)^k}\), \(k\ge 2\) | tách phần log + phần arctan + phần truy hồi bậc thấp hơn |
+
+### Ví dụ 6.1 — \(\int \dfrac{x^4+1}{x^2-1}\,dx\)
+
+**Chia Euclid:**
+
+\[
+x^4+1=(x^2-1)(x^2+1)+2.
+\]
+
+Nên
+
+\[
+\int \frac{x^4+1}{x^2-1}\,dx
+=
+\int (x^2+1)\,dx+2\int\frac{1}{x^2-1}\,dx.
+\]
+
+**Mảnh 1:** \(\int(x^2+1)\,dx=\dfrac{x^3}{3}+x\). (D-lặp: đạo hàm \(x^3/3+x\) là \(x^2+1\).)
+
+**Mảnh 2:** \(\dfrac{1}{x^2-1}=\dfrac12\left(\dfrac{1}{x-1}-\dfrac{1}{x+1}\right)\). Nên
+
+\[
+2\int\frac{1}{x^2-1}\,dx=\ln|x-1|-\ln|x+1|=\ln\left|\frac{x-1}{x+1}\right|.
+\]
+
+**Kết quả:**
+
+\[
+\int \frac{x^4+1}{x^2-1}\,dx
+=
+\frac{x^3}{3}+x+\ln\left|\frac{x-1}{x+1}\right|+C.
+\]
+
+### Ví dụ 6.2 — \(\int \dfrac{1}{x^4+1}\,dx\)
+
+Đây là ví dụ "công thức chưa với tới" nhưng D-lặp + phân thức đơn giản xử lý được.
+
+**Phân tích:**
+
+\[
+x^4+1=(x^2+\sqrt2 x+1)(x^2-\sqrt2 x+1).
+\]
+
+**Phân thức đơn giản:**
+
+\[
+\frac{1}{x^4+1}
+=
+\frac{Ax+B}{x^2+\sqrt2 x+1}
++
+\frac{Cx+D}{x^2-\sqrt2 x+1}.
+\]
+
+Giải hệ số (bạn có thể tự làm; kết quả):
+
+\[
+A=-C=\frac{1}{2\sqrt2},\qquad B=D=\frac12.
+\]
+
+**Từng mảnh:** mẫu là tam thức bậc hai vô nghiệm, tách thành phần log + arctan. Sau khi làm gọn:
+
+\[
+\int\frac{dx}{x^4+1}
+=
+\frac{1}{4\sqrt2}\ln\frac{x^2+\sqrt2 x+1}{x^2-\sqrt2 x+1}
++
+\frac{1}{2\sqrt2}\left[\arctan(\sqrt2 x+1)+\arctan(\sqrt2 x-1)\right]+C.
+\]
+
+Đây là công thức mà nhiều sinh viên chỉ nhớ máy móc. D-lặp cho thấy nó **không phải phép màu**: nó là kết quả của một quy trình tuyến tính.
+
+---
+
+## 7. Thu gọn về hàm đặc biệt (reduction)
+
+Khi \(g(x)\) không có nguyên hàm sơ cấp, D-lặp vẫn hữu ích: nó **thu gọn** tích phân khó về một tích phân chuẩn + các số hạng sơ cấp.
+
+### Ví dụ 7.1 — \(\int x^3 e^{-x^2}\,dx\)
+
+**Ansatz:**
+
+\[
+F(x)=(Ax^2+B)e^{-x^2}.
+\]
+
+**Đạo hàm:**
+
+\[
+\frac{dF(x)}{dx}
+=e^{-x^2}\bigl[2Ax-2x(Ax^2+B)\bigr]
+=e^{-x^2}\bigl[-2Ax^3+(2A-2B)x\bigr].
+\]
+
+**So khớp với \(x^3e^{-x^2}\):**
+
+\[
+-2A=1\Rightarrow A=-\frac12,\qquad 2A-2B=0\Rightarrow B=A=-\frac12.
+\]
+
+**Kết quả:**
+
+\[
+\int x^3e^{-x^2}\,dx=-\frac{x^2+1}{2}e^{-x^2}+C.
+\]
+
+### Ví dụ 7.2 — \(\int x^4 e^{-x^2}\,dx\)
+
+Ansatz \((Ax^3+Bx)e^{-x^2}\) không đủ (như đã tính: hệ mâu thuẫn). Điều đó có nghĩa là nguyên hàm **không thuần sơ cấp**; nó chứa \(\int e^{-x^2}\,dx\).
+
+**Ansatz mở rộng:**
+
+\[
+F(x)=(Ax^3+Bx)e^{-x^2}+c\int e^{-x^2}\,dx.
+\]
+
+Đạo hàm:
+
+\[
+\frac{dF(x)}{dx}
+=e^{-x^2}\bigl[-2Ax^4+(3A-2B)x^2+B\bigr]+c\,e^{-x^2}.
+\]
+
+**So khớp với \(x^4e^{-x^2}\):**
+
+\[
+-2A=1\Rightarrow A=-\frac12,
+\]
+
+\[
+3A-2B=0\Rightarrow B=-\frac34,
+\]
+
+\[
+B+c=0\Rightarrow c=\frac34.
+\]
+
+**Kết quả:**
+
+\[
+\int x^4e^{-x^2}\,dx
+=
+-\left(\frac{x^3}{2}+\frac{3x}{4}\right)e^{-x^2}
++\frac34\int e^{-x^2}\,dx+C.
+\]
+
+Đây là **công thức truy hồi**: tích phân bậc 4 thu gọn về tích phân bậc 0. Tương tự, \(\int x^6e^{-x^2}\,dx\) thu gọn về \(\int x^2e^{-x^2}\,dx\), rồi về \(\int e^{-x^2}\,dx\). Cứ thế, mọi \(\int x^{2n}e^{-x^2}\,dx\) thu gọn về một tích phân chuẩn duy nhất là \(\int e^{-x^2}\,dx\).
+
+**Ý nghĩa:** D-lặp không chỉ sinh công thức; nó còn **phân loại độ khó** của tích phân. Nếu ansatz đóng hoàn toàn → sơ cấp. Nếu ansatz buộc phải mở rộng mãi → không sơ cấp, và ta biết chính xác nó cần hàm đặc biệt nào.
+
+---
+
+## 8. Giới hạn thực sự
+
+Phương pháp D-lặp **không** giải được:
+
+1. **Hàm không sơ cấp:** \(e^{-x^2}\), \(\sin x/x\), \(1/\ln x\), \(\sqrt{1+x^3}\), v.v. — không có ansatz hữu hạn chiều nào đóng. Phải dùng hàm đặc biệt (erf, Si, Ci, Ei, elliptic) hoặc tính số.
+
+2. **Không gian ansatz vô hạn chiều:** ví dụ \(\int \tan(x)\,dx\) — thực ra vẫn làm được bằng nhận dạng \(\tan x=(\sin x)/\cos x = -(\cos x)'/\cos x\), nhưng nếu không nhận ra thì ansatz hữu hạn không đóng.
+
+3. **Tích phân không có dạng đóng ngay cả với hàm đặc biệt:** một số tích phân chỉ tính được bằng số.
+
+4. **Ansatz sai lớp:** nếu chọn \(V\) không chứa \(g\) hoặc không đóng dưới \(D\), hệ sẽ vô nghiệm hoặc nghiệm sai. Luôn kiểm tra đạo hàm.
+
+**Nhưng:** ngay cả trong các trường hợp trên, D-lặp vẫn cho **thu gọn** (reduction) hoặc **khai triển tiệm cận**, hữu ích cho Vật Lý và tính số.
+
+---
+
+## 9. Bảng "xưởng công thức"
+
+Các công thức có thể sinh ra bằng D-lặp (không cần nhớ):
+
+| Tích phân | Ansatz | Kết quả |
+|---|---|---|
+| \(\int e^{ax}\sin(bx)\,dx\) | \(Ae^{ax}\sin+B e^{ax}\cos\) | \(\dfrac{e^{ax}(a\sin bx-b\cos bx)}{a^2+b^2}\) |
+| \(\int e^{ax}\cos(bx)\,dx\) | \(Ae^{ax}\sin+B e^{ax}\cos\) | \(\dfrac{e^{ax}(a\cos bx+b\sin bx)}{a^2+b^2}\) |
+| \(\int x^n e^{ax}\,dx\) | \(Q(x)e^{ax}\), \(\deg Q=n\) | \(e^{ax}\sum_{k=0}^n\dfrac{(-1)^k n!}{(n-k)!a^{k+1}}x^{n-k}\) |
+| \(\int x\sin(ax)\,dx\) | \((Ax+B)\sin+(Cx+D)\cos\) | \(\dfrac{\sin ax}{a^2}-\dfrac{x\cos ax}{a}\) |
+| \(\int x^2\sin(ax)\,dx\) | bậc 2 | \(\dfrac{2x\sin ax}{a^2}+\dfrac{(2-a^2x^2)\cos ax}{a^3}\) |
+| \(\int x^2e^x\sin x\,dx\) | bậc 2 nhân \(e^x\sin,\cos\) | \(\dfrac{e^x}{2}[(x^2-1)\sin x-(x-1)^2\cos x]\) |
+| \(\int \dfrac{u'}{u}\,dx\) | \(\ln\|u\|\) | \(\ln\|u(x)\|\) |
+| \(\int \dfrac{u'}{1+u^2}\,dx\) | \(\arctan u\) | \(\arctan u(x)\) |
+| \(\int \dfrac{u'}{\sqrt{1-u^2}}\,dx\) | \(\arcsin u\) | \(\arcsin u(x)\) |
+| \(\int \dfrac{x}{(x^2+1)^2}\,dx\) | \(A/(x^2+1)\) | \(-1/(2(x^2+1))\) |
+| \(\int x^3e^{-x^2}\,dx\) | \((Ax^2+B)e^{-x^2}\) | \(-(x^2+1)e^{-x^2}/2\) |
+| \(\int x^4e^{-x^2}\,dx\) | \((Ax^3+Bx)e^{-x^2}+c\int e^{-x^2}\) | \(-(x^3/2+3x/4)e^{-x^2}+\tfrac34\int e^{-x^2}\) |
+
+Đây là **bảng cá nhân** có thể mở rộng mãi: mỗi lần gặp dạng mới, chạy D-lặp một lần, ghi lại công thức, và từ đó không cần nhớ nữa — chỉ cần nhớ quy trình.
+
+---
+
+## 10. Mẫu trình bày tự luận
+
+**Dạng tích phân bất định:**
+
+> Gọi \(f=f(x)\) là hàm số cần tìm sao cho
+> \[
+> \frac{df(x)}{dx}=g(x)
+> \]
+> trên khoảng \(I\). Ta tìm \(F=F(x)\) thỏa \(\dfrac{dF(x)}{dx}=g(x)\).  
+> Chọn không gian ansatz \(V=\operatorname{span}\{\dots\}\). Viết \(F(x)=\dots\).  
+> Đạo hàm: \(\dfrac{dF(x)}{dx}=\dots\).  
+> So khớp hệ số: \(\dots\). Giải: \(\dots\).  
+> Kiểm tra: \(\dfrac{dF(x)}{dx}=g(x)\).  
+> Vậy
+> \[
+> f(x)=F(x)+C.
+> \]
+
+**Dạng Vật Lý (biến độc lập \(t\)):**
+
+> Gọi \(x=x(t)\) là hàm vị trí theo biến độc lập \(t\), với
+> \[
+> \frac{dx(t)}{dt}=v(t).
+> \]
+> Ta tìm \(X=X(t)\) sao cho \(\dfrac{dX(t)}{dt}=v(t)\). Khi đó \(x(t)=X(t)+C\).
+
+**Dạng phương trình vi phân tách biến:**
+
+> Gọi \(y=y(t)\) là hàm cần tìm với
+> \[
+> \frac{dy(t)}{dt}=f(y(t)),\qquad f(y(t))\ne 0.
+> \]
+> Tách biến: \(\dfrac{dy(t)}{f(y(t))}=dt\).  
+> Tích phân: \(\displaystyle\int\frac{dy}{f(y)}=t+C\).  
+> Dùng D-lặp cho tích phân bên trái. Kết luận \(y(t)\).
+
+---
+
+## 11. Tóm tắt một trang
+
+\[
+\boxed{
+g(x)=\frac{df(x)}{dx}
+\;\Longrightarrow\;
+f(x)+C=\int g(x)\,dx
+}
+\]
+
+**Quy trình D-lặp:**
+
+1. Viết \(g(x)=df(x)/dx\).
+2. Chọn không gian ansatz \(V\) đóng dưới \(D\), chứa \(g\).
+3. Viết \(F(x)=\sum c_i v_i(x)\).
+4. Đạo hàm \(F\), so khớp hệ số với \(g\).
+5. Giải hệ tuyến tính cho \(c_i\).
+6. **Kiểm tra** \(\dfrac{dF(x)}{dx}=g(x)\).
+7. Kết luận \(f(x)=F(x)+C\).
+
+**Ba chế độ:**
+
+- **Nhận dạng:** \(g\) quen → tra bảng quy luật đạo hàm.
+- **Sinh mới:** \(g\) lạ → lập ansatz, giải hệ, có công thức mới.
+- **Thu gọn:** \(g\) không sơ cấp → biểu diễn qua tích phân chuẩn + số hạng sơ cấp.
+
+**Điểm mạnh:** biến tích phân thành đại số tuyến tính; sinh công thức tham số một lần dùng mãi; xử lý được biến thể ngoài bảng tích phân chuẩn; phân loại độ khó (sơ cấp / không sơ cấp) một cách tự nhiên.
+
+**Điểm giới hạn:** không đóng với hàm không sơ cấp; cần bảng quy luật đạo hàm cho các dạng đặc biệt (log, arctan, arcsin); luôn phải kiểm tra đạo hàm để biến đoán thành chứng minh.
+
+**Tinh thần:** đạo hàm là thuận, tích phân là ngược. D-lặp khai thác bất đối xứng đó. Nó không thay thế tư duy, nhưng nó biến "nhớ công thức" thành "chạy quy trình" — và quy trình thì có thể mở rộng, sửa, cá nhân hóa cho từng lớp bài toán.
+
+https://chat.deepseek.com/share/qvnu7ffka06jova0b2
