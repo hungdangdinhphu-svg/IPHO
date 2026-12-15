@@ -6,5 +6,5 @@ Ta có,
 
 $$f(x) + C = \int f'(x)\,dx = \int df(x)$$
 
-Nó hẳn là liên quan đến định lý cơ bản của giải tích.
+Nó hẳn là định lý cơ bản của giải tích.
 
