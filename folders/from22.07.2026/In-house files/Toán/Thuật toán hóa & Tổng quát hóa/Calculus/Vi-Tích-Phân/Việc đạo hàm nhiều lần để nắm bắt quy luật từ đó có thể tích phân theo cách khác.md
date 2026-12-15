@@ -167,6 +167,8 @@ g(x)=\frac{df(x)}{dx}.
 
 ### Bước 2. Chọn lớp hàm thử
 
+fact: có thể 'tiền xử lý' bằng cách quy tắc đơn giản của tích phân như khi hàm có phép cộng/trừ, ta có thể tách ra thành tích phân từng phần tử đó riêng rồi cộng/trừ dồn lại, hoặc nếu có hằng số k nhân vào thì ta có thể tách ra ngoài, cơ bản ấy mà. Dù gì thì đa thức là sự kết hợp của các phần tử con.
+
 Dựa vào dạng của \(g(x)\):
 
 - Đa thức → thử đa thức cao hơn một bậc.
