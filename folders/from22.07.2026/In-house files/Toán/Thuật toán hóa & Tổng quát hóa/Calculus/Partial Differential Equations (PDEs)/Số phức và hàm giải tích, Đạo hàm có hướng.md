@@ -4,6 +4,8 @@
 
 +) Đạo hàm có hướng
 
+https://chat.deepseek.com/share/4qk7i9a766e8o5dhav
+
 ---
 
 Chào bạn. Cảm ơn bạn đã chia sẻ một "quy ước" rất rõ ràng và sâu sắc về hàm số, biến độc lập và ký hiệu Leibniz. Tôi hoàn toàn đồng ý rằng sự thiếu nhất quán trong ký hiệu là một trong những "cái bẫy" lớn nhất của Giải tích, đặc biệt khi bước sang Giải tích phức. Việc bạn nhấn mạnh vào **hàm số** thay vì tham số, và **ký hiệu Leibniz** thay vì ký hiệu prime, là một nền tảng tư duy tuyệt vời để hiểu bản chất.
