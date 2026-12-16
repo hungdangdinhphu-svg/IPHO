@@ -463,3 +463,297 @@ plt.show()
 
 > **Khả vi phức = khả vi Fréchet + Jacobian phải là "nhân số phức" (2 tham số).** Điều kiện "mọi hướng cho cùng giới hạn" mới chỉ là **Gateaux** (yếu hơn Fréchet); còn CR mới là cái "khóa" Jacobian xuống dạng similarity — và chính cái khóa đó tạo ra toàn bộ sự rigid, conformality, analyticity của Giải tích phức.
 
+
+---
+
+# Mô phỏng trực quan: Đạo hàm có hướng trong $\mathbb{R}^2$ vs Đạo hàm phức
+
+Trước khi vào code, hãy nắm **chuỗi bao hàm nghiêm ngặt (strict inclusions)** — đây là toàn bộ câu chuyện:
+
+$$
+\underbrace{\{\text{complex diff}\}}_{\text{holomorphic}} \;\subsetneq\; \underbrace{\{\text{Fréchet diff } \mathbb{R}^2\}}_{\text{J bất kỳ } 2\times 2} \;\subsetneq\; \underbrace{\{\text{Gateaux diff}\}}_{\text{D}_w \text{ tồn tại mọi } w}
+$$
+
+Và điều kỳ diệu: **complex diff $\Longrightarrow$ $C^\infty$ + analytic + conformal**, trong khi Fréchet $\mathbb{R}^2$ tổng quát chỉ cho $C^1$ (thậm chí không), còn Gateaux thì chưa chắc liên tục.
+
+---
+
+## Code 1 — Vô hướng $f: \mathbb{R}^2 \to \mathbb{R}$: $D_w f = \nabla f \cdot w$
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+# ================================================================
+# FIGURE 1: f: R^2 -> R,  D_w f = grad f . w  (TUYẾN TÍNH theo w)
+# ================================================================
+def f_scalar(x, y): return x**2 + 2*x*y + 3*y**2
+def grad_f(x, y):   return np.array([2*x + 2*y, 2*x + 6*y])
+
+x0, y0 = 0.8, 0.5
+g = grad_f(x0, y0)
+th = np.linspace(0, 2*np.pi, 720)
+D_w = g[0]*np.cos(th) + g[1]*np.sin(th)   # = |grad f| cos(theta - theta_grad)
+
+fig, axes = plt.subplots(1, 3, figsize=(16, 5))
+
+# (a) Contour + arrows chi huong
+ax = axes[0]
+xx = np.linspace(-2, 2, 200); yy = np.linspace(-2, 2, 200)
+X, Y = np.meshgrid(xx, yy)
+ax.contourf(X, Y, f_scalar(X, Y), levels=25, cmap='viridis', alpha=0.55)
+ax.contour(X, Y, f_scalar(X, Y), levels=25, colors='k', alpha=0.3, linewidths=0.5)
+ax.plot(x0, y0, 'ro', ms=10, zorder=5)
+ax.annotate('', xy=(x0+g[0]*0.35, y0+g[1]*0.35), xytext=(x0, y0),
+            arrowprops=dict(arrowstyle='->', color='red', lw=3))
+ax.text(x0+g[0]*0.4, y0+g[1]*0.4, 'grad f', color='red', fontsize=14, fontweight='bold')
+for ang, col in [(0,'cyan'), (np.pi/2,'magenta'), (np.pi/4,'lime'), (np.pi,'orange')]:
+    ax.annotate('', xy=(x0+0.7*np.cos(ang), y0+0.7*np.sin(ang)), xytext=(x0, y0),
+                arrowprops=dict(arrowstyle='->', color=col, lw=2))
+ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+ax.set_title('f(x,y)=x^2+2xy+3y^2 tai z0=(0.8, 0.5)')
+
+# (b) Polar plot cua D_w f  -> DUONG TRON qua goc
+ax = axes[1]
+ax.plot(D_w*np.cos(th), D_w*np.sin(th), 'b-', lw=2.5)
+ax.quiver(0, 0, g[0], g[1], angles='xy', scale_units='xy', scale=1,
+          color='red', width=0.012)
+ax.axhline(0, color='gray', lw=0.5); ax.axvline(0, color='gray', lw=0.5)
+ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+ax.set_title('Polar: r(theta)=D_w f=grad f . w\n= |grad f| cos(theta - theta_grad)\n-> DUONG TRON qua goc')
+
+# (c) Mat cat theo huong w
+ax = axes[2]
+t = np.linspace(-1.2, 1.2, 300)
+for ang, col, lbl in [(0,'cyan','+x'), (np.pi/2,'magenta','+y'),
+                      (np.pi/4,'lime','45 deg'), (np.pi,'orange','-x')]:
+    d = np.array([np.cos(ang), np.sin(ang)])
+    vals = np.array([f_scalar(x0+tt*d[0], y0+tt*d[1]) for tt in t])
+    ax.plot(t, vals, color=col, lw=2, label=f'w->{lbl}')
+ax.axvline(0, color='gray', lw=0.5)
+ax.set_xlabel('t'); ax.set_ylabel('f(z0 + t*w)')
+ax.set_title('Mat cat theo huong w\nDo doc tai t=0 = D_w f')
+ax.legend(fontsize=8); ax.grid(True, alpha=0.3)
+
+plt.suptitle('DAO HAM CO HUONG R^2->R: D_w f = grad f . w — TUYEN TINH theo w', fontsize=12)
+plt.tight_layout(); plt.show()
+
+print(f"grad f(z0) = ({g[0]:.3f}, {g[1]:.3f}),  |grad f| = {np.linalg.norm(g):.3f}")
+print(f"D_w f in [{D_w.min():.3f}, {D_w.max():.3f}]")
+```
+
+**Đọc hình:** Panel (b) là điểm mấu chốt — $r(\theta) = D_w f$ chính là một **đường tròn đi qua gốc**. Đây là **hệ quả trực tiếp của tính tuyến tính** $D_w f = \nabla f \cdot w$: mọi đạo hàm có hướng trong $\mathbb{R}^2 \to \mathbb{R}$ đều là **cùng một vector gradient** chiếu lên $w$. Chính vì thế Fréchet differentiability trong trường hợp vô hướng chỉ cần **một vector** $\nabla f$ (2 tham số).
+
+---
+
+## Code 2 — Vector $F: \mathbb{R}^2 \to \mathbb{R}^2$: $D_w F = J \cdot w$ — ellipse vs circle
+
+```python
+# ================================================================
+# FIGURE 2: D_w F = J . w  — anh cua duong tron don vi
+# ================================================================
+th = np.linspace(0, 2*np.pi, 360)
+W = np.column_stack([np.cos(th), np.sin(th)])  # duong tron don vi
+
+# (A) Non-holomorphic (pure shear)
+J_shear = np.array([[1.0, 0.8], [0.0, 1.0]])
+imgs_shear = (J_shear @ W.T).T
+
+# (B) Holomorphic f(z)=z^2 tai z0=1+i:  J = [[2,-2],[2,2]] = similarity
+J_holo = np.array([[2.0, -2.0], [2.0, 2.0]])
+imgs_holo = (J_holo @ W.T).T
+
+fig, axes = plt.subplots(1, 2, figsize=(13, 6))
+
+for ax, J, imgs, title, col in [
+    (axes[0], J_shear, imgs_shear,
+     'NON-HOLOMORPHIC (shear)\nJ = [[1, 0.8], [0, 1]]', 'tab:blue'),
+    (axes[1], J_holo, imgs_holo,
+     'HOLOMORPHIC (similarity)\nf(z)=z^2, z0=1+i, f\'(z0)=2+2i', 'tab:green'),
+]:
+    ax.plot(W[:,0], W[:,1], 'k--', alpha=0.5, lw=2, label='w: duong tron don vi')
+    ax.plot(imgs[:,0], imgs[:,1], color=col, lw=2.5, label='D_w F = J . w')
+    for k in range(0, 360, 45):
+        ax.annotate('', xy=imgs[k], xytext=(0,0),
+                    arrowprops=dict(arrowstyle='->', color='red', lw=1.3, alpha=0.7))
+    ax.set_aspect('equal'); ax.grid(True, alpha=0.3); ax.legend(fontsize=9)
+    ax.set_title(title, fontsize=11)
+
+plt.suptitle('DAO HAM CO HUONG R^2->R^2: D_w F = J . w (anh cua duong tron don vi)\n'
+             'Shear -> ELLIPSE.  Holomorphic -> DUONG TRON (similarity).', fontsize=11)
+plt.tight_layout(); plt.show()
+```
+
+**Đọc hình:** Đây là **visual quan trọng nhất** cho câu hỏi "vì sao mạnh".
+
+- Panel trái: $J$ tùy ý (shear) → ảnh của đường tròn đơn vị là **ellipse** (2 bán trục khác nhau, 2 singular values $\sigma_1 \neq \sigma_2$).
+- Panel phải: $J$ holomorphic có dạng $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ → ảnh là **đường tròn** ($\sigma_1 = \sigma_2 = \sqrt{a^2+b^2}$).
+
+**Ý nghĩa:** Holomorphic = **ma trận Jacobian bị khóa xuống dạng similarity** = **2 tham số** ($a, b$) thay vì **4 tham số tự do** của $J$ tổng quát. Đó chính là 2 phương trình Cauchy–Riemann. Mất 2 bậc tự do → cực kỳ rigid → kéo theo hàng loạt tính chất (conformal, harmonic, analyticity).
+
+---
+
+## Code 3 — Thương sai phức: co về điểm vs vẽ thành đường cong
+
+```python
+# ================================================================
+# FIGURE 3: (f(z0+dz) - f(z0)) / dz  khi dz quet moi huong
+# ================================================================
+z0 = 1 + 1j
+eps = 1e-4
+th = np.linspace(0, 2*np.pi, 720)
+dz = eps * np.exp(1j*th)
+
+f_holo  = lambda z: z**2
+f_anti  = lambda z: np.conj(z)
+f_mixed = lambda z: z**2 + 0.5*np.conj(z)
+
+R_holo  = (f_holo(z0+dz)  - f_holo(z0))  / dz
+R_anti  = (f_anti(z0+dz)  - f_anti(z0))  / dz
+R_mixed = (f_mixed(z0+dz) - f_mixed(z0)) / dz
+
+fig, axes = plt.subplots(1, 3, figsize=(15, 5))
+for ax, R, name, col in [
+    (axes[0], R_holo,  'f(z)=z^2  (holomorphic)',     'tab:green'),
+    (axes[1], R_anti,  'f(z)=z-bar  (anti-holomorphic)', 'tab:red'),
+    (axes[2], R_mixed, 'f(z)=z^2+0.5*z-bar  (mixed)', 'tab:orange'),
+]:
+    ax.plot(R.real, R.imag, color=col, lw=1.5)
+    ax.scatter([R[0].real], [R[0].imag], color='black', s=80, zorder=5, label='dz=+eps')
+    c = R.mean()
+    ax.scatter([c.real], [c.imag], color='blue', s=120, marker='x', zorder=6, label='tam')
+    ax.axhline(0, color='gray', lw=0.5); ax.axvline(0, color='gray', lw=0.5)
+    ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+    ax.set_title(name, fontsize=11); ax.legend(fontsize=8)
+
+plt.suptitle('THUONG SAI (f(z0+dz)-f(z0))/dz khi dz quet moi huong\n'
+             'Holomorphic -> CO VE 1 DIEM. Non-holomorphic -> ve thanh duong cong.', fontsize=11)
+plt.tight_layout(); plt.show()
+
+print("Do tan cua thuong sai (std):")
+for nm, R in [('z^2', R_holo), ('z-bar', R_anti), ('z^2+0.5*z-bar', R_mixed)]:
+    print(f"  {nm:15s}: std = {R.std():.3e}   |R-mean|_avg = {np.abs(R-R.mean()).mean():.3e}")
+```
+
+**Đọc hình:** Đây là **định nghĩa trực tiếp** của khả vi phức.
+
+- $f(z)=z^2$: thương sai **co về đúng một điểm** $2+2i = f'(z_0)$ bất kể $\Delta z$ quét hướng nào. $\text{std} \sim 10^{-16}$.
+- $f(z)=\bar z$: thương sai là $e^{-2i\theta}$ — vòng tròn bán kính 1. Không có đạo hàm phức, dù đạo hàm có hướng trong $\mathbb{R}^2$ tồn tại theo **mọi** hướng (vì $\bar z$ là ánh xạ tuyến tính $\mathbb{R}^2 \to \mathbb{R}^2$!).
+- $f(z)=z^2+0.5\bar z$: vòng tròn bán kính $0.5$ tâm $2+2i$. Không holomorphic.
+
+**Điểm cực kỳ quan trọng:** $f(z)=\bar z$ có đạo hàm theo mọi hướng trong $\mathbb{R}^2$ (nó là ánh xạ tuyến tính!), nhưng **không khả vi phức** vì thương sai không hội tụ về một điểm. Đây chính là minh họa cho "$D_w$ tồn tại mọi hướng $\neq$ khả vi phức".
+
+---
+
+## Code 4 — Gateaux $\neq$ Fréchet: polar plot phơi bày tính tuyến tính
+
+```python
+# ================================================================
+# FIGURE 4: GATEAUX != FRECHET
+# F(x,y) = x^2*y/(x^2+y^2),  F(0,0)=0
+# D_w F(0) = w_x^2 * w_y / |w|^2  — ton tai moi huong, KHONG tuyen tinh theo w
+# G(x,y) = x^2+y^2  — Frechet kha vi (J = grad, similarity cho scalar)
+# ================================================================
+def D_gateaux(wx, wy):
+    return wx**2 * wy / (wx**2 + wy**2)
+
+th = np.linspace(0, 2*np.pi, 720)
+wx, wy = np.cos(th), np.sin(th)
+
+r_g = np.array([D_gateaux(a, b) for a, b in zip(wx, wy)])
+# Frechet example: G tai (0.5, 0.3), grad G = (1, 0.6)
+gx, gy = 1.0, 0.6
+r_f = gx*np.cos(th) + gy*np.sin(th)
+
+fig, axes = plt.subplots(1, 3, figsize=(15, 5))
+
+# (a) Polar plot — Gateaux example
+ax = axes[0]
+ax.plot(r_g*wx, r_g*wy, 'b-', lw=2.5)
+ax.axhline(0, color='gray', lw=0.5); ax.axvline(0, color='gray', lw=0.5)
+ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+ax.set_title('GATEAUX: F=x^2*y/(x^2+y^2)\nr(theta)=D_w F=cos^2(theta)*sin(theta)\n-> 2 mui, KHONG phai duong tron')
+
+# (b) Contour cua F gan goc
+ax = axes[1]
+xx = np.linspace(-0.5, 0.5, 300); yy = np.linspace(-0.5, 0.5, 300)
+X, Y = np.meshgrid(xx, yy)
+R2 = X**2 + Y**2
+Z = np.where(R2 > 1e-12, X**2*Y/(R2 + 1e-12), 0)
+ax.contourf(X, Y, Z, levels=30, cmap='RdBu_r')
+ax.contour(X, Y, Z, levels=30, colors='k', alpha=0.3, linewidths=0.5)
+ax.plot(0, 0, 'ro', ms=10)
+ax.set_aspect('equal')
+ax.set_title('F lien tuc tai goc (->0 theo moi tia)\nD_w F ton tai moi huong\nnhung KHONG Frechet kha vi')
+
+# (c) Polar plot — Frechet example
+ax = axes[2]
+ax.plot(r_f*wx, r_f*wy, 'g-', lw=2.5)
+ax.quiver(0, 0, gx, gy, angles='xy', scale_units='xy', scale=1,
+          color='red', width=0.012)
+ax.axhline(0, color='gray', lw=0.5); ax.axvline(0, color='gray', lw=0.5)
+ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+ax.set_title('FRECHET: G=x^2+y^2 tai (0.5,0.3)\nr(theta)=grad G . w = |grad G| cos(theta-theta_grad)\n-> DUONG TRON qua goc')
+
+plt.suptitle('GATEAUX (ton tai moi huong)  !=  FRECHET (xap xi tuyen tinh)\n'
+             'Frechet <=> w |-> D_w F TUYEN TINH <=> polar plot la DUONG TRON qua goc.', fontsize=11)
+plt.tight_layout(); plt.show()
+```
+
+**Đọc hình:** Đây là **counterexample kinh điển** chứng minh "đạo hàm theo mọi hướng" yếu hơn Fréchet.
+
+- $F(x,y) = \dfrac{x^2 y}{x^2+y^2}$, $F(0,0)=0$:
+  - $F$ **liên tục** tại gốc: $|F(x,y)| \le |x|^2 |y|/(x^2+y^2) \le r \to 0$.
+  - $D_w F(0) = w_x^2 w_y / |w|^2 = \cos^2\theta \sin\theta$ — **tồn tại theo mọi hướng**.
+  - Nhưng $w \mapsto \cos^2\theta\sin\theta$ **không tuyến tính** theo $w$: ví dụ $D_{(1,0)} F + D_{(0,1)} F = 0 + 0 = 0 \neq D_{(1,1)} F = \tfrac12$.
+  - Do đó **không Fréchet khả vi** (Fréchet đòi hỏi $D_w F = J \cdot w$ cho một ma trận $J$ duy nhất).
+- Polar plot panel (a) cho thấy rõ: **2 múi** — hoàn toàn khác đường tròn qua gốc của panel (c) (trường hợp Fréchet).
+
+---
+
+# Giải thích bằng lời: vì sao khả vi phức "mạnh hơn rất nhiều"?
+
+## 1. Ba khái niệm, ba mức độ chặt chẽ khác nhau
+
+| Khái niệm | Điều kiện | Hệ quả |
+|---|---|---|
+| **Gateaux** (đạo hàm có hướng tồn tại mọi hướng) | $\forall w, D_w F$ tồn tại | **Chưa chắc liên tục**, chưa chắc có xấp xỉ tuyến tính |
+| **Fréchet $\mathbb{R}^2$** (khả vi thực) | $\exists J$ tuyến tính: $F(x) = F(x_0) + J(x-x_0) + o(\|x-x_0\|)$ | $J$ **bất kỳ** $2\times 2$ (4 tham số). Không kéo theo $C^2$ |
+| **Khả vi phức** (holomorphic) | $\exists f'(z_0) \in \mathbb{C}$: $f(z) = f(z_0) + f'(z_0)(z-z_0) + o(\|z-z_0\|)$ | $J$ **bị khóa** dạng $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ → **$C^\infty$ + analytic** |
+
+## 2. Điểm mấu chốt: "cùng giới hạn" là điều kiện gì?
+
+Câu "$\lim_{\Delta z \to 0} \dfrac{f(z_0+\Delta z)-f(z_0)}{\Delta z}$ không phụ thuộc hướng $\Delta z$" **không chỉ** có nghĩa là "đạo hàm theo mọi hướng tồn tại". Nó có nghĩa mạnh hơn nhiều:
+
+$$
+\forall w \in \mathbb{C}, \; D_w f(z_0) = f'(z_0) \cdot w
+$$
+
+Tức là **tất cả** $D_w f$ phải là **cùng một phép nhân số phức** $f'(z_0)$. Nói cách khác, **ánh xạ $w \mapsto D_w f$ phải là similarity** — không chỉ tuyến tính, mà còn **bảo toàn góc** (conformal).
+
+So sánh:
+- **Gateaux**: $\forall w, D_w F$ tồn tại. Không yêu cầu tuyến tính → polar plot có thể là **2 múi**.
+- **Fréchet $\mathbb{R}^2$**: $D_w F = J \cdot w$ với $J$ bất kỳ → polar plot là **ellipse** (2 singular values $\sigma_1, \sigma_2$ bất kỳ).
+- **Complex**: $D_w f = f'(z_0) \cdot w$ với $f'(z_0) \in \mathbb{C}$ → polar plot là **đường tròn** ($\sigma_1 = \sigma_2$).
+
+Mỗi mức độ "khóa" thêm một bậc tự do:
+$$
+\text{Gateaux} \xrightarrow{\text{tuyến tính}} \text{Fréchet } J \text{ bất kỳ} \xrightarrow{\text{similarity (CR)}} \text{Complex } J = \begin{pmatrix}a&-b\\b&a\end{pmatrix}
+$$
+
+## 3. Vì sao similarity lại kéo theo $C^\infty$ + analytic?
+
+Đây là **phép màu của CR** (và là lý do Giải tích phức có "rigidity" kỳ diệu):
+
+1. $J$ dạng similarity $\Longleftrightarrow$ $u_x = v_y$, $u_y = -v_x$ (CR).
+2. CR $\Longrightarrow$ $\Delta u = u_{xx} + u_{yy} = 0$ và $\Delta v = 0$ ($u, v$ **harmonic**).
+3. Hàm harmonic **tự động analytic** (định lý về regularity của nghiệm elliptic).
+4. Từ đó $f$ **tự động có đạo hàm mọi cấp**, khai triển Taylor hội tụ, unique continuation, maximum modulus, Liouville...
+
+Trong $\mathbb{R}^2$ tổng quát: $J$ tùy ý cho phép shear, nên $F$ chỉ $C^1$ (nếu $J$ liên tục), **không** có bất kỳ regularity tự động nào. Một $C^1$ function trong $\mathbb{R}^2$ có thể không $C^2$, không analytic.
+
+## 4. Tóm gọn một câu
+
+> **Khả vi phức = Fréchet $\mathbb{R}^2$ + Jacobian bị khóa xuống dạng similarity (CR).** Cái "khóa" 2 phương trình CR chính là điều kiện "mọi hướng cho cùng thương sai", và chính nó tạo ra toàn bộ sự rigid (analyticity, conformality, harmonicity). Gateaux chỉ là "đạo hàm tồn tại theo mọi hướng", yếu hơn Fréchet — và Fréchet $\mathbb{R}^2$ yếu hơn khả vi phức rất nhiều.
+
+Code 2 và Code 4 chính là **hai hình ảnh trực quan** cho hai khoảng cách đó: ellipse vs circle (Fréchet vs phức), và 2 múi vs circle (Gateaux vs Fréchet).
