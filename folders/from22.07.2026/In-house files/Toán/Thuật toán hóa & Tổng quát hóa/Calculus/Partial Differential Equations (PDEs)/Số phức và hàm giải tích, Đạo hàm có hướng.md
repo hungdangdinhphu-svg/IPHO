@@ -4,6 +4,8 @@
 
 +) Đạo hàm có hướng
 
+https://youtu.be/UWS9V1AzVVA?t=190
+
 https://chat.deepseek.com/share/4qk7i9a766e8o5dhav
 
 ---
