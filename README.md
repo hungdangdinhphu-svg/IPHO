@@ -606,7 +606,11 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 
 "Tớ nghĩ là có, gần như chắc chắn là có, nhưng tớ nghĩ nên thêm thật nhiều ví dụ =)), và ví dụ vẫn chặt chẽ, nhưng nó chi tiết và rất nhiều ví dụ, hiểu ý tớ chứ?"
 
+https://vireal.vn/story/ve-dep-cua-vu-tru-la-toan-hoc-va-chi-ay/18242
+
 "Wow!"
+
+
 
 Farewell.
 
