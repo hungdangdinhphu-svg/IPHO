@@ -266,3 +266,200 @@ for name, w in directions.items():
 5.  **Ký hiệu**: Hãy tiếp tục sử dụng ký hiệu Leibniz \(\frac{df}{dz}\) để nhấn mạnh rằng ta đang xét sự thay đổi của hàm \(f\) theo biến độc lập \(z\). Tránh dùng ký hiệu \(f'\) nếu bạn muốn nhấn mạnh "đạo hàm theo cái gì". Tuy nhiên, trong giải tích phức, vì chỉ có một biến độc lập \(z\), nên \(f'\) thường được hiểu ngầm là \(\frac{df}{dz}\).
 
 Hy vọng bài giảng này giúp bạn có một cái nhìn sâu sắc và trực quan về Giải tích phức, đồng thời kết nối được với những nguyên tắc tư duy mà bạn đã đề ra. Nếu bạn muốn đi sâu hơn vào bất kỳ phần nào, hãy cho tôi biết.
+
+
+---
+
+# Vì sao "khả vi phức" mạnh hơn "có đạo hàm theo mọi hướng" rất nhiều
+
+Trước khi vào code, hãy nắm 3 ý cốt lõi:
+
+**Ý 1 — Đạo hàm là ánh xạ tuyến tính.**
+- Trong $\mathbb{R} \to \mathbb{R}$: đạo hàm là **1 con số** ($1$ tham số).
+- Trong $\mathbb{R}^2 \to \mathbb{R}^2$: đạo hàm là **ma trận Jacobian $2\times 2$** ($4$ tham số tự do). Ma trận này có thể là bất kỳ tổ hợp nào của co giãn, xoay, **và cắt xén (shear)**.
+- Trong $\mathbb{C} \to \mathbb{C}$: "nhân với số phức $a+bi$" tương ứng với ma trận $\begin{pmatrix}a & -b\\ b & a\end{pmatrix}$ — chỉ **2 tham số**.
+
+Vậy khả vi phức = điều kiện **ma trận Jacobian 4 tham số phải sụp xuống họ 2 tham số đặc biệt** $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$. Đó chính là **2 phương trình Cauchy–Riemann** ($u_x = v_y$, $u_y = -v_x$). Mất 2 bậc tự do → cực kỳ rigid.
+
+**Ý 2 — "Có đạo hàm theo mọi hướng" (Gateaux) yếu hơn cả Fréchet, chứ chưa nói gì tới phức.**
+Trong $\mathbb{R}^2$, hàm $F(x,y) = \frac{x^2 y}{x^2+y^2}$ có đạo hàm theo **mọi** hướng tại gốc đều bằng $0$, nhưng **không Fréchet khả vi** vì $F(x,y)/\sqrt{x^2+y^2} \not\to 0$ (dọc $y=x$: $F/|r| = 1/(2\sqrt2) \neq 0$). Vậy "mọi hướng tồn tại" còn chưa đủ để có xấp xỉ tuyến tính. Khả vi phức đòi hỏi **xấp xỉ tuyến tính + tuyến tính đó có dạng nhân số phức**.
+
+**Ý 3 — Cái mạnh thật sự đến từ hệ quả.**
+Một khi khả vi phức trên tập mở: **tự động $C^\infty$, tự động bằng chuỗi Taylor, có unique continuation, maximum modulus, Liouville, conformal (bảo toàn góc)...** Trong $\mathbb{R}^2$, $C^1$ không kéo theo $C^2$, không kéo theo analytic. Khả vi phức là "một điều kiện duy nhất đẻ ra cả một thế giới rigidity".
+
+---
+
+# Code Python trực quan
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+# ================================================================
+# Helper: Jacobian số của f: C -> C, xem như F: R^2 -> R^2
+# ================================================================
+def jacobian(f, x, y, h=1e-6):
+    def F(xx, yy):
+        w = f(xx + 1j*yy)
+        return w.real, w.imag
+    u0, v0 = F(x, y)
+    return np.array([
+        [(F(x+h, y)[0] - u0)/h, (F(x, y+h)[0] - u0)/h],
+        [(F(x+h, y)[1] - v0)/h, (F(x, y+h)[1] - v0)/h],
+    ])
+
+# ================================================================
+# FIGURE 1: Thương sai (difference quotient) theo mọi hướng Δz
+# ================================================================
+z0 = 1 + 1j
+eps = 1e-4
+thetas = np.linspace(0, 2*np.pi, 720)
+dz = eps * np.exp(1j * thetas)
+
+f_holo  = lambda z: z**2
+f_anti  = lambda z: np.conj(z)
+f_mixed = lambda z: z**2 + 0.5*np.conj(z)
+
+r_holo  = (f_holo(z0 + dz)  - f_holo(z0))  / dz
+r_anti  = (f_anti(z0 + dz)  - f_anti(z0))  / dz
+r_mixed = (f_mixed(z0 + dz) - f_mixed(z0)) / dz
+
+fig, axes = plt.subplots(1, 3, figsize=(15, 4.6))
+for ax, r, title, color in [
+    (axes[0], r_holo,  "f(z) = z²   →  holomorphic",     "tab:green"),
+    (axes[1], r_anti,  "f(z) = z̄   →  anti-holomorphic", "tab:red"),
+    (axes[2], r_mixed, "f(z) = z² + 0.5z̄  →  mixed",    "tab:orange"),
+]:
+    ax.plot(r.real, r.imag, color=color, lw=1.5)
+    ax.scatter([r[0].real], [r[0].imag], color='black', s=50, zorder=5)
+    ax.axhline(0, color='gray', lw=0.5); ax.axvline(0, color='gray', lw=0.5)
+    ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+    ax.set_title(title, fontsize=10)
+    ax.set_xlabel("Re[(f(z₀+Δz)−f(z₀))/Δz]")
+    ax.set_ylabel("Im[(f(z₀+Δz)−f(z₀))/Δz]")
+
+plt.suptitle(
+    "Thương sai khi Δz = ε·e^{iθ} quét hết mọi hướng quanh z₀ = 1+i\n"
+    "Holomorphic → co về MỘT ĐIỂM (đạo hàm duy nhất). Không holomorphic → vẽ thành đường cong.",
+    fontsize=11)
+plt.tight_layout()
+plt.show()
+
+# In số liệu để thấy rõ
+print("=== Thương sai tại z₀ = 1+i ===")
+print(f"f(z)=z²:      mean = {r_holo.mean():.4f}, std = {r_holo.std():.2e}  → hằng số 2+2i")
+print(f"f(z)=z̄:      |r| = {np.abs(r_anti).mean():.4f}, std|r| = {np.abs(r_anti).std():.2e}  → vòng tròn đơn vị")
+print(f"f(z)=z²+0.5z̄: center ≈ {r_mixed.mean():.4f}, |r-center| = {np.abs(r_mixed - r_mixed.mean()).mean():.4f}  → vòng tròn bán kính 0.5")
+
+# ================================================================
+# FIGURE 2: Biến dạng lưới vuông + ảnh của hai hướng +x, +y
+# ================================================================
+def plot_grid_and_arrows(ax, f, xlim, ylim, z0, n=15, arrow_len=0.1):
+    xs = np.linspace(*xlim, n); ys = np.linspace(*ylim, n)
+    X, Y = np.meshgrid(xs, ys); Z = X + 1j*Y; W = f(Z)
+    for i in range(X.shape[0]):
+        ax.plot(W[i,:].real, W[i,:].imag, 'b-', alpha=0.45, lw=0.7)
+    for j in range(X.shape[1]):
+        ax.plot(W[:,j].real, W[:,j].imag, 'b-', alpha=0.45, lw=0.7)
+    # Hai mũi tên tại f(z0): ảnh của hướng +x (đỏ) và +y (xanh lá)
+    p0  = f(z0)
+    p_x = f(z0 + arrow_len)
+    p_y = f(z0 + 1j*arrow_len)
+    ax.annotate('', xy=(p_x.real, p_x.imag), xytext=(p0.real, p0.imag),
+                arrowprops=dict(arrowstyle='->', color='red', lw=2.2))
+    ax.annotate('', xy=(p_y.real, p_y.imag), xytext=(p0.real, p0.imag),
+                arrowprops=dict(arrowstyle='->', color='green', lw=2.2))
+    ax.set_aspect('equal'); ax.grid(True, alpha=0.2)
+
+fig, axes = plt.subplots(2, 2, figsize=(11, 11))
+cases = [
+    (lambda z: z,                       "f(z) = z  (identity)"),
+    (lambda z: z**2,                    "f(z) = z²  (holomorphic: conformal)"),
+    (lambda z: np.conj(z),              "f(z) = z̄  (anti-holomorphic: góc bảo toàn, đổi dấu)"),
+    (lambda z: z**2 + 0.5*np.conj(z),   "f(z) = z² + 0.5z̄  (KHÔNG holomorphic: góc méo)"),
+]
+for ax, (f, title) in zip(axes.flat, cases):
+    plot_grid_and_arrows(ax, f, (0.8, 1.2), (0.8, 1.2), z0, n=15, arrow_len=0.1)
+    ax.set_title(title, fontsize=10)
+
+plt.suptitle(
+    "Biến dạng lưới vuông quanh z₀ = 1+i. Mũi tên đỏ/xanh = ảnh của +x / +y.\n"
+    "Holomorphic: đỏ ⊥ xanh LUÔN (conformal). Non-holomorphic: góc bị thay đổi (shear).",
+    fontsize=10)
+plt.tight_layout()
+plt.show()
+
+# ================================================================
+# FIGURE 3: Ma trận Jacobian — 4 tham số vs 2 tham số
+# ================================================================
+print("\n=== Jacobian tại z₀ = 1+i ===")
+for f, name in [
+    (lambda z: z**2,                    "f(z)=z²"),
+    (lambda z: np.conj(z),              "f(z)=z̄"),
+    (lambda z: z**2 + 0.5*np.conj(z),   "f(z)=z²+0.5z̄"),
+]:
+    J = jacobian(f, 1, 1)
+    ok = (np.isclose(J[0,0], J[1,1], atol=1e-4) and np.isclose(J[0,1], -J[1,0], atol=1e-4))
+    print(f"{name:16s} J = [[{J[0,0]:.3f}, {J[0,1]:.3f}],\n"
+          f"                    [{J[1,0]:.3f}, {J[1,1]:.3f}]]   dạng [[a,-b],[b,a]]? {ok}")
+
+# ================================================================
+# FIGURE 4: Jacobian tác động lên hình vuông đơn vị + đường tròn đơn vị
+# ================================================================
+fig, axes = plt.subplots(1, 3, figsize=(15, 4.6))
+thetas_c = np.linspace(0, 2*np.pi, 200)
+square = np.array([[-1,-1],[1,-1],[1,1],[-1,1],[-1,-1]]).T
+circle = np.array([np.cos(thetas_c), np.sin(thetas_c)])
+
+for ax, (f, name) in zip(axes, [
+    (lambda z: z**2,                    "f(z)=z²  (J dạng similarity)"),
+    (lambda z: np.conj(z),              "f(z)=z̄  (J là phản xạ)"),
+    (lambda z: z**2 + 0.5*np.conj(z),   "f(z)=z²+0.5z̄  (J có shear)"),
+]):
+    J = jacobian(f, 1, 1)
+    sq_img = J @ square
+    ci_img = J @ circle
+    ax.plot(square[0], square[1], 'k--', alpha=0.4, label='gốc')
+    ax.plot(sq_img[0], sq_img[1], 'b-', lw=2, label='J·hình vuông')
+    ax.plot(circle[0], circle[1], 'k:', alpha=0.4)
+    ax.plot(ci_img[0], ci_img[1], 'r-', lw=2, label='J·đường tròn')
+    ax.set_aspect('equal'); ax.grid(True, alpha=0.3)
+    ax.set_title(name, fontsize=10); ax.legend(fontsize=8, loc='upper left')
+
+plt.suptitle(
+    "J tác động lên hình vuông & đường tròn đơn vị.\n"
+    "Similarity: vuông→vuông, tròn→tròn. Có shear: vuông→bình hành, tròn→ellipse.",
+    fontsize=10)
+plt.tight_layout()
+plt.show()
+```
+
+---
+
+# Đọc kết quả từng hình
+
+**Figure 1 — đây là câu trả lời trực tiếp cho câu hỏi của bạn.**
+- Với $f(z)=z^2$: thương sai $\dfrac{f(z_0+\Delta z)-f(z_0)}{\Delta z}$ **co về đúng một điểm** $2+2i$ dù $\Delta z$ đến từ hướng nào. Đó là định nghĩa khả vi phức: **giới hạn duy nhất, không phụ thuộc hướng**.
+- Với $f(z)=\bar z$: thương sai là $e^{-2i\theta}$ — một **vòng tròn đơn vị** trong mặt phẳng phức. Mỗi hướng $\Delta z$ cho một giá trị khác nhau. Không có đạo hàm phức.
+- Với $f(z)=z^2+0.5\bar z$: vòng tròn bán kính $0.5$ tâm $2+2i$. Cũng không có đạo hàm phức.
+
+**Figure 2 — hệ quả hình học.**
+- Với $z^2$: lưới vuông → lưới vuông (chỉ xoay + co giãn). Hai mũi tên đỏ ($+x$) và xanh ($+y$) **luôn vuông góc** sau biến đổi — đây là **conformal (bảo toàn góc)**.
+- Với $\bar z$: lưới vuông → lưới vuông (nhưng bị lật, mũi tên xanh chỉ xuống dưới thay vì lên trên). Vẫn giữ góc vuông, nhưng đổi **orientation** — gọi là **anti-conformal**.
+- Với $z^2+0.5\bar z$: lưới vuông → **lưới bình hành** (shear). Hai mũi tên **không còn vuông góc**. Đây chính là "cắt xén" mà CR loại bỏ.
+
+**Figure 3 — lý do đại số.**
+- $f(z)=z^2$: $J=\begin{pmatrix}2&-2\\2&2\end{pmatrix}$ — đúng dạng $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ ($a=2,b=2$). Đây là phép nhân số phức $2+2i$.
+- $f(z)=\bar z$: $J=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$ — không phải $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ (vì cần $b=0$ từ $J_{12}=0$, nhưng $J_{21}=0$ trong khi phải bằng $b=0$, và $J_{22}=-1\neq a=1$). Đây là **phản xạ**, không phải similarity.
+- $f(z)=z^2+0.5\bar z$: $J=\begin{pmatrix}2.5&-2\\2&1.5\end{pmatrix}$ — không đối xứng kiểu similarity, có thành phần shear.
+
+**Figure 4 — hình ảnh trực quan của cùng sự kiện.**
+- Similarity: hình vuông → hình vuông, đường tròn → đường tròn (vẫn tròn, chỉ to/nhỏ hơn hoặc xoay).
+- Có shear: hình vuông → **bình hành**, đường tròn → **ellipse**. Đây là lý do tại sao ảnh của đường tròn nhỏ quanh $z_0$ dưới hàm holomorphic **luôn là đường tròn** — một tính chất kỳ diệu của ánh xạ conformal.
+
+---
+
+# Tóm gọn một câu
+
+> **Khả vi phức = khả vi Fréchet + Jacobian phải là "nhân số phức" (2 tham số).** Điều kiện "mọi hướng cho cùng giới hạn" mới chỉ là **Gateaux** (yếu hơn Fréchet); còn CR mới là cái "khóa" Jacobian xuống dạng similarity — và chính cái khóa đó tạo ra toàn bộ sự rigid, conformality, analyticity của Giải tích phức.
+
