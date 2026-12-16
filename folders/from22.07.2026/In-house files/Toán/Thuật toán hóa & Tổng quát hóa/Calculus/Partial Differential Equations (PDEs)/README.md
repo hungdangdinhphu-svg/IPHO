@@ -1,3 +1,5 @@
+### Liệu bản có đủ vâm:)?
+
 3blue1brown: https://www.youtube.com/watch?v=ly4S0oi3Yz8&t=896s&pp=ygUQM2JsdWUxYnJvd24gUERFcw%3D%3D ; https://www.youtube.com/shorts/FQ2mw6bRDf4?feature=share ; https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab ; https://youtu.be/r6sGWTCMz2k ; https://www.youtube.com/watch?v=spUNpyF58BY
 
 Orientation defined by an ordered set of vectors: https://en.wikipedia.org/wiki/Exterior_algebra#/media/File:N_vector_positive.svg
