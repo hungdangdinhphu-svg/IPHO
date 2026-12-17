@@ -979,6 +979,34 @@ Nguy cơ lún quá sâu vào toán trừu tượng, những lý thuyết quá tr
 
 **Sufficient Condition**: Chỉ cần có nó thì chắc chắn xong rồi;
 
+## Bổ sung
+
+"Em nhớ chị từng nói cái liên quan rồi, đó là search problem?"-Tôi
+
+"Ừm?"-krr
+
+"Việc tìm kiếm lời giải cũng như tìm trong rất nhiều thứ có thể viết ra thì có thứ chính xác là lời giải mình cần, nếu không gian tìm kiếm bản thân nó không hề có bất kỳ cấu trúc ẩn nào, chắc chắn sẽ không ai giải được, vì nếu muốn giải được, chỉ có thể là đang giải một bài toán kiểu như NP hoặc phải brute-force bằng một chiếc máy tính có vô hạn thời gian và sức mạnh vô hạn."-Tôi
+
+"Nhưng không gian tìm kiếm của Toán học không hề như vậy, nó là dạng không gian mà con người (là học sinh giỏi) giải được một cách ổn định, chứ không dựa vào may mắn thần kỳ hơn cả trúng số. Vậy tức chắc chắn tồn tại những thông tin ẩn."-Tôi
+
+"Thông tin ẩn chính là thứ triệt tiêu đi sự bất định, dẫn đến không vi phạm nguyên tắc bất khả thi cho bất kỳ ai giải được."-Tôi
+
+"Bước tiếp theo? Cái bước mà rất quan trọng nhưng rất nhiều người bỏ qua ấy?"-krr
+
+"Một khi có thể khả thi để tìm ra lời giải, mà thằng hsgqg toán nào đó tìm ra được với phong độ ổn định, thì hiển nhiên phương pháp để tìm ra lời giải đó cho một lớp bài toán/vấn đề nhất định chắc chắn không được nảy sinh một vấn đề tìm kiếm phụ có độ lớn khổng lồ tương đương, tức nó phải có không gian tìm kiếm nhỏ hơn cực kỳ đáng kể, có lẽ chỉ vài cái."-Tôi
+
+"Còn gì nữa, một cái quan trọng hơn nữa?"-krr
+
+"Thực tế, ngay cả khi biết phương pháp tìm ra lời giải, dù thằng hsgqg toán kia cũng dùng, thì bản thân vẫn gặp rất khó khăn để giải."-Tôi
+
+"Vì dù có phương pháp để tìm ra lời giải rồi, thì không gian tìm kiếm đúng là có giảm, nhưng thực tế vẫn lớn (dù không còn vô lý nữa), đủ lớn để đè bẹp sức của những con người yếu kém như em. Nhưng hsgqg toán kia vẫn giải ổn định dù dùng chung phương pháp đó với em, nhưng em thì không thể ổn định thậm chí không giải nổi. Thì chắc chắn còn tồn tại một phương pháp quan trọng khác để giảm không gian tìm kiếm xuống."-Tôi
+
+"Nó chắc chắn đòi hỏi một danh sách tường minh đầy đủ các phương pháp (có thể ghi ra thành lý thuyết để truyền đạt cho em, dù em mới chỉ là người thường) để tìm ra lời giải."-Tôi
+
+"Và tập hợp đầy đủ các phương pháp giải quyết vấn đề đó, khả thi để có thể viết ra thành lý thuyết rất chi tiết, chi tiết đến mức em hiểu hết toàn bộ, và giải được bài toán mà hsgqg toán giải được."-Tôi
+
+
+
 ## LỜI KẾT
 
 Hệ thống phương pháp này không chỉ giúp bạn chinh phục các kỳ thi HSGQG, VPHO, IPHO, APHO mà còn rèn luyện tư duy của một nhà khoa học thực thụ. Hãy nhớ rằng, mục tiêu cuối cùng không phải là điểm số, mà là khả năng tự mình khám phá và hiểu được vẻ đẹp của thế giới tự nhiên thông qua ngôn ngữ vật lý.
