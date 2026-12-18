@@ -108,3 +108,15 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 
 "Dù HSGQG Lý cũng thuộc dạng khó thật, nhưng nó vẫn chỉ là bài toán nhân loại vốn đã giải được, mà thật ra là giải được một cách hiển nhiên ấy (đã biết là khả thi)."-Tôi
 
+
+"Hm... nếu ta làm một bộ method library đủ mạnh thì sao? Ý tôi là, vì không gian tìm kiếm bắt buộc phải có cấu trúc, vậy nếu ta ghi đầy đủ các tính chất tổng quát của cấu trúc của không gian tìm kiếm, từ đó... làm giảm rất mạnh không gian tìm kiếm xuống? Hiểu ý tôi mà."-Tôi
+
+"Được, có điều kiện."-krr
+
+
+
+
+
+
+
+
