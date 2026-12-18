@@ -100,9 +100,11 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 
 "Và tập hợp đầy đủ các phương pháp giải quyết vấn đề đó, khả thi để có thể viết ra thành lý thuyết rất chi tiết, chi tiết đến mức em hiểu hết toàn bộ, và giải được bài toán mà hsgqg toán giải được."-Tôi
 
+"Với một lớp bài toán đủ hẹp như HSGQG, nếu một nhóm solver giải ổn định được, thì tồn tại một method library hữu hạn, mô tả được, đủ chi tiết để một người không bẩm sinh học và chuyển được sang bài mới trong cùng lớp. Đây là giả thuyết làm việc, không phải định lý; nhưng nó có thể kiểm bằng thực nghiệm giáo dục."-krr
 
+"Giả thuyết đó đủ mạnh."-Tôi
 
-
+"Không liên quan đến phạm vi nghiên cứu chuyên sâu nhé."-krr
 
 
 
