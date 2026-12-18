@@ -30,6 +30,8 @@ Backup: https://github.com/nahhididwin/IPHOupdate/tree/main
 
 Content: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/profile/content
 
+'Cấu trúc nào làm không gian tìm kiếm của một lớp bài toán co lại, và cấu trúc đó có ngoại hóa thành method library & meta skills đầy đủ thông tin để truyền đạt được không?'
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
