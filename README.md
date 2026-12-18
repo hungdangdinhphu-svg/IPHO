@@ -28,6 +28,8 @@ Vào đây để xem: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/fold
 
 Backup: https://github.com/nahhididwin/IPHOupdate/tree/main
 
+Content: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/profile/content
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
