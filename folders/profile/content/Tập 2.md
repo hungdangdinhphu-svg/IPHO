@@ -106,5 +106,5 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 
 "Không liên quan đến phạm vi nghiên cứu chuyên sâu nhé."-krr
 
-"Dù HSGQG Lý cũng thuộc dạng khó thật, nhưng nó vẫn chỉ là bài toán nhân loại vốn đã giải được, mà thật ra là giải được một cách hiển nhiên ấy."-Tôi
+"Dù HSGQG Lý cũng thuộc dạng khó thật, nhưng nó vẫn chỉ là bài toán nhân loại vốn đã giải được, mà thật ra là giải được một cách hiển nhiên ấy (đã biết là khả thi)."-Tôi
 
