@@ -2,7 +2,7 @@ Bí quyết đây này, bạn thả phím W ra khi bị đánh trúng, để h�
 
 https://www.reddit.com/r/CompetitiveMinecraft/comments/1bvnh3k/a_beginners_guide_to_midtrading/
 
-Một số thứ hay ho:
+Một số thứ hay ho khi bạn muốn leo top minemenclub 1.8 sumo:
 
 Chiến thuật 1:
 
