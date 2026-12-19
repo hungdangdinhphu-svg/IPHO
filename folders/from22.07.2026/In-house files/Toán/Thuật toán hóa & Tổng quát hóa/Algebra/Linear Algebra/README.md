@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/ftpo6bc4h9ma7ftf49
+
 
 Dưới đây là **bản giảng tổng quát – hoàn chỉnh – có hệ thống về Đại số tuyến tính (Linear Algebra)**, từ nền tảng đến nâng cao. Vì một câu trả lời không thể thay thế trọn bộ sách và mọi chứng minh, tôi trình bày theo dạng **“bản đồ toàn cảnh + định nghĩa + định lý chính + ý nghĩa + thuật toán + mở rộng”**. Bạn có thể dùng nó như khung học tập hoàn chỉnh; mỗi mục có thể tách thành một chương riêng.
 
