@@ -1,3 +1,5 @@
+3blue1brown: https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab
+
 https://chat.deepseek.com/share/ftpo6bc4h9ma7ftf49
 
 
