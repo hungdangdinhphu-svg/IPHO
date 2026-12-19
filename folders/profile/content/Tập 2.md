@@ -113,7 +113,9 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 
 "Được, có điều kiện."-krr
 
+"Khoa học tự nhiên đang chấp nhận các giả định nền tảng về bản thể luận, nhận thức luận và logic học từ Triết học để làm điểm xuất phát cho mọi nghiên cứu."-Tôi
 
+"Yea."-krr
 
 
 
