@@ -4,4 +4,12 @@ https://www.reddit.com/r/CompetitiveMinecraft/comments/1bvnh3k/a_beginners_guide
 
 Một số thứ hay ho:
 
+Chiến thuật 1:
+
 Hãy spam nhấp nhả W (luôn giữ ctrl), nhớ là spam nhấp nhả W cực nhanh nhé liên tục luôn! (luôn giữ ctrl) và spam click chuột trái (cỡ 18->22cps+, ko cần phải liên tục như thế, nhưng những lúc trade-hit thì xin spam cps đi, đặc biệt với sumo) khi đang trade-hit với đối phương, sau đó khi đối phương có văng nhẹ ra xa, hãy dừng lại một chút, rồi hold combo.
+
+Ping thấp tý, cỡ 50ms
+
+Chiến thuật 2:
+
+Hãy nhả W ra (luôn giữ ctrl từ đầu đến cuối trận) khi bị đánh trúng (nghe tiếng bằng tai), sau đó nhấp W lại và hit người ta (spam click), cứ làm như thế khi trade-hit, làm đúng cách á
