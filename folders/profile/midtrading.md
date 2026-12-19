@@ -12,4 +12,4 @@ Ping thấp tý, cỡ 50ms
 
 Chiến thuật 2:
 
-Hãy nhả W ra (luôn giữ ctrl từ đầu đến cuối trận) khi bị đánh trúng (nghe tiếng bằng tai), sau đó nhấp W lại và hit người ta (spam click), cứ làm như thế khi trade-hit, làm đúng cách á
+Hãy nhả W ra (luôn giữ ctrl từ đầu đến cuối trận) khi bị đánh trúng (nghe tiếng đầu tiên bằng tai, các tiếng sau tự đoán mà làm theo nhịp đúng cách chứ đừng dùng tai mà nghe), sau đó nhấp W lại và hit người ta (spam click), cứ làm như thế khi trade-hit, làm đúng cách á
