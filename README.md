@@ -22,7 +22,7 @@ Thậm chí, từ lúc tôi bắt đầu viết tài liệu này, tôi còn chư
 
 Mặc dù các file chủ yếu là .md (markdown), tuy nhiên github thường xuyên xuất hiện nhiều lỗi hiển thị (chứ bản thân file đó không có lỗi), hãy đổi sang ứng dụng/phần mềm/web hiển thị khác khi phát hiện lỗi.
 
-Có câu hỏi: "Liệu việc chuẩn bị trước đầy đủ lý thuyết (tạm bỏ qua bài tập nâng cao, nhưng cơ bản-khá thì giữ) của cấp trên cách mình vài năm học có thể để lại thời gian tích lũy tri thức ngầm và trực giác khổng lồ và có lợi về sau đến mức nào, đặc biệt với Giải Tích, vốn để lại hệ quả sâu sắc đến Vật Lý Lý Thuyết và các ngành khác."
+Có câu hỏi: "Liệu việc chuẩn bị trước đầy đủ lý thuyết (tạm bỏ qua bài tập nâng cao, nhưng cơ bản-khá thì giữ) của cấp trên cách mình vài năm học có thể để lại thời gian tích lũy tri thức ngầm và trực giác khổng lồ và có lợi về sau đến mức nào? Đặc biệt với Giải Tích (kèm với Triết), vốn để lại hệ quả sâu sắc đến Vật Lý Lý Thuyết và các ngành khác."
 
 # Bắt đầu xem
 
