@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/x6xrur7hf8zrrpd7un
+
 # Giảng đầy đủ về "BỘ GỐC TỐI THIỂU" — Từ 5 phương trình Maxwell đến toàn bộ thư viện điện–từ
 
 Trước khi vào nội dung, tôi xin **chốt lại quy ước ký hiệu** mà bạn yêu cầu, vì nó sẽ xuyên suốt toàn bộ bài giảng này.
