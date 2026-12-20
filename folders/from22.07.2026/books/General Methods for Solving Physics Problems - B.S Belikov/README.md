@@ -13,4 +13,4 @@ Cuốn sách này sử dụng tám khái niệm: hệ vật lý, đại lượng
 
 ""Việc sử dụng một hệ thống các khái niệm cơ bản cho phép hình thành định nghĩa quan trọng nhất về một bài toán vật lý lý thuyết: đó là một hiện tượng vật lý trong đó một số mối quan hệ và đại lượng chưa biết. Giải một bài toán vật lý nghĩa là thiết lập các mối quan hệ chưa biết và xác định các đại lượng vật lý cần tìm.""-B.S.Belikov
 
-
+Dĩ nhiên, câu nói trên nghe qua thôi là có thể cảm nhận được đó là hệ phương trình kèm đại số tuyến tính hoặc na ná thế trong rất nhiều lớp bài toán quen thuộc ở General Physics, tuy nhiên, nó sẽ khá là cấn khi áp dụng cho toàn bộ Vật Lý ngoài General Physics?
