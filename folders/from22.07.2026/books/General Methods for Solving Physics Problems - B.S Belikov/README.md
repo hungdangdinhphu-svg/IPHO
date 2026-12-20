@@ -11,3 +11,6 @@ Cái này thật sự cổ nhưng vàng =)), từ 1988 rồi, vẫn bá
 Cuốn sách này sử dụng tám khái niệm: hệ vật lý, đại lượng vật lý, định luật vật lý, trạng thái của một hệ vật lý, tương tác, hiện tượng vật lý, các đối tượng và quá trình lý tưởng hóa, và mô hình vật lý. Các khái niệm này liên hệ với nhau và tạo thành một hệ thống. Đặc biệt quan trọng là mối quan hệ giữa một hiện tượng vật lý với tất cả các khái niệm cơ bản khác.
 
 
+""Việc sử dụng một hệ thống các khái niệm cơ bản cho phép hình thành định nghĩa quan trọng nhất về một bài toán vật lý lý thuyết: đó là một hiện tượng vật lý trong đó một số mối quan hệ và đại lượng chưa biết. Giải một bài toán vật lý nghĩa là thiết lập các mối quan hệ chưa biết và xác định các đại lượng vật lý cần tìm.""-B.S.Belikov
+
+
