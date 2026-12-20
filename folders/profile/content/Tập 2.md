@@ -117,6 +117,16 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 
 "Yea."-krr
 
+"Every physical law has its method (algorithm) of application."-krr
+
+"Câu đó ở đâu vậy ạ?"-Tôi
+
+"ừm, nói cho vui thôi, cơ mà nó ở trong sách của B. S. Belikov."-krr
+
+"Nó có chính xác không ạ?"-Tôi
+
+"Trong những lớp bài toán lớn quan trọng ở sinh viên, thường là có?"-krr
+
 
 
 
