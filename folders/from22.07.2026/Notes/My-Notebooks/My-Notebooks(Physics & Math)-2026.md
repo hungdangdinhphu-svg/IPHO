@@ -479,7 +479,8 @@ https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/Not
 
 ### SAI SỐ, PHƯƠNG ÁN THỰC HÀNH, ĐƠN VỊ, PHÂN TÍCH THỨ NGUYÊN
 
-https://chat.deepseek.com/share/lo3mlb2sr93vdgs0s1
+https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/Notes/My-Notebooks/Sai%20s%E1%BB%91%2C%20Ph%C6%B0%C6%A1ng%20%C3%A1n%20th%E1%BB%B1c%20h%C3%A0nh%2C%20%C4%90%C6%A1n%20v%E1%BB%8B%2C%20Th%E1%BB%A9%20nguy%C3%AAn.md
+
 
 ---
 
