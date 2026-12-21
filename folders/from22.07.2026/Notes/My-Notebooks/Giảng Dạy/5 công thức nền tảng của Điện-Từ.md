@@ -369,3 +369,313 @@ plt.show()
 
 
 ok.
+
+
+---
+
+Được, ta sẽ “mổ” từng chữ một. Bạn cứ tưởng tượng **E** và **B** là hai “trường mũi tên” trong không gian: tại mỗi điểm \(\mathbf r\) và mỗi thời điểm \(t\), có một mũi tên \(\mathbf E(\mathbf r,t)\) và một mũi tên \(\mathbf B(\mathbf r,t)\). Bốn phương trình đầu nói về **cách các mũi tên này xoay, tỏa, khép kín**; phương trình (5) nói **mũi tên đó đẩy điện tích ra sao**.
+
+---
+
+## 1. Đọc ký hiệu trước cho đỡ rối
+
+- \(\mathbf r=(x,y,z)\): vị trí trong không gian 3D.
+- \(t\): thời gian.
+- \(\mathbf E(\mathbf r,t)\): vectơ điện trường tại điểm \(\mathbf r\), thời điểm \(t\). Đơn vị V/m.
+- \(\mathbf B(\mathbf r,t)\): vectơ từ trường. Đơn vị Tesla, T.
+- \(q\): điện tích, có thể dương hoặc âm. Đơn vị C.
+- \(\mathbf v(t)=d\mathbf r(t)/dt\): vận tốc của điện tích.
+- \(\mathbf F(t)\): lực tác dụng lên điện tích. Đơn vị N.
+
+### Mặt kín \(\Sigma\)
+
+\(\Sigma\) là một mặt 2D **kín**, ví dụ mặt cầu, mặt hộp, mặt bong bóng. Nó bao một khối 3D \(V\). Ký hiệu
+
+\[
+\Sigma=\partial V,\qquad \partial\Sigma=\varnothing
+\]
+
+nghĩa là: \(\Sigma\) là biên của khối \(V\), còn bản thân mặt kín không có “mép” — giống mặt cầu không có đường viền. Pháp tuyến \(\mathbf n\) của \(\Sigma\) được quy ước **hướng ra ngoài**.
+
+### Đường kín \(C\) và mặt tựa \(S_C\)
+
+\(C\) là một đường cong 1D kín, ví dụ một vòng dây, một đường tròn. Nó là biên của một mặt 2D \(S_C\):
+
+\[
+\partial S_C=C.
+\]
+
+\(S_C\) là “mặt tựa” của \(C\): bạn có thể tưởng tượng \(C\) là vành mũ, còn \(S_C\) là cái màng căng trên vành đó. \(S_C\) không duy nhất: cùng một \(C\), có thể chọn mặt phẳng, mặt cong, cái chảo, miễn là biên là \(C\).
+
+Chiều của \(C\) và pháp tuyến \(\mathbf n\) của \(S_C\) liên hệ bằng **quy tắc bàn tay phải**: nếu các ngón tay quay theo chiều \(C\), ngón cái chỉ chiều \(\mathbf n\).
+
+### Vi phân
+
+\[
+d\mathbf S=\mathbf n\,dS
+\]
+
+là vectơ diện tích của một mảnh mặt nhỏ: \(dS\) là diện tích nhỏ, \(\mathbf n\) là pháp tuyến đơn vị. Vì có hướng nên \(d\mathbf S\) là vectơ.
+
+\[
+d\mathbf l
+\]
+
+là vectơ độ dài nhỏ dọc theo \(C\), hướng theo chiều đã chọn của \(C\).
+
+Dấu \(\oiint_\Sigma\) là tích phân trên mặt kín; \(\oint_C\) là tích phân trên đường kín.
+
+---
+
+## 2. Hai khái niệm quan trọng: thông lượng và lưu số
+
+### Thông lượng: “trường xuyên qua mặt bao nhiêu?”
+
+Với một mặt \(S\),
+
+\[
+\Phi_E=\int_S \mathbf E\cdot d\mathbf S,\qquad
+\Phi_B=\int_S \mathbf B\cdot d\mathbf S.
+\]
+
+\(\mathbf E\cdot d\mathbf S\) là hình chiếu của \(\mathbf E\) lên pháp tuyến, nhân diện tích nhỏ. Cộng tất cả mảnh nhỏ lại được thông lượng.
+
+- Nếu \(\mathbf E\) chĩa ra ngoài mặt kín: thông lượng dương.
+- Nếu chĩa vào trong: thông lượng âm.
+- Nếu trường nằm song song với mặt: đóng góp bằng 0.
+
+Với mặt kín, \(\Phi\) là **thông lượng ròng hướng ra ngoài**.
+
+### Lưu số: “trường đẩy dọc theo vòng bao nhiêu?”
+
+\[
+\oint_C \mathbf E\cdot d\mathbf l,\qquad
+\oint_C \mathbf B\cdot d\mathbf l.
+\]
+
+\(\mathbf E\cdot d\mathbf l\) là hình chiếu của \(\mathbf E\) lên hướng dọc theo \(C\), nhân độ dài nhỏ. Cộng vòng lại được lưu số. Nó đo mức độ trường “xoáy” theo vòng \(C\).
+
+---
+
+## 3. Phương trình (1): Gauss cho điện trường
+
+\[
+\oiint_\Sigma \mathbf E\cdot d\mathbf S
+=\frac{Q_{\text{trong}}(t)}{\varepsilon_0}.
+\]
+
+Dịch bằng lời:
+
+> Thông lượng điện trường ròng đi ra khỏi một mặt kín \(\Sigma\) tỉ lệ thuận với tổng điện tích nằm **bên trong** mặt đó.
+
+Trong đó
+
+\[
+Q_{\text{trong}}(t)=\int_V \rho(\mathbf r,t)\,dV
+\]
+
+là tổng đại số điện tích trong khối \(V\) mà \(\Sigma\) bao quanh. \(\varepsilon_0\) là hằng số điện môi chân không.
+
+Ý nghĩa:
+
+- Điện tích dương là “nguồn” của \(\mathbf E\): đường sức điện đi ra.
+- Điện tích âm là “hút” \(\mathbf E\): đường sức đi vào.
+- Điện tích ở ngoài \(\Sigma\) vẫn tạo ra \(\mathbf E\), nhưng đóng góp vào thông lượng ròng qua mặt kín bằng 0: chỗ này đi vào, chỗ kia đi ra, triệt tiêu.
+- Phương trình không nói \(\mathbf E=0\) khi không có điện tích trong. Nó chỉ nói **thông lượng ròng bằng 0**.
+
+Nếu \(\Sigma\) cố định, \(Q_{\text{trong}}(t)\) thay đổi khi có dòng điện chạy qua mặt \(\Sigma\) vào/ra khối \(V\).
+
+---
+
+## 4. Phương trình (2): Gauss cho từ trường
+
+\[
+\oiint_\Sigma \mathbf B\cdot d\mathbf S=0.
+\]
+
+Dịch:
+
+> Thông lượng từ trường ròng qua bất kỳ mặt kín nào luôn bằng 0.
+
+Đây là câu “không có đơn cực từ”: không có “điện tích từ” dương/âm đứng riêng lẻ làm nguồn/hút \(\mathbf B\). Đường sức từ không có điểm bắt đầu hay kết thúc; chúng khép kín hoặc đi vô hạn.
+
+Đừng nhầm: phương trình không nói \(\mathbf B=0\). Nó chỉ nói **tổng thông lượng ròng qua mặt kín bằng 0**. Có thể có từ trường mạnh, nhưng cái gì đi vào mặt kín thì cũng có cái đi ra.
+
+---
+
+## 5. Phương trình (3): Faraday
+
+\[
+\oint_C \mathbf E\cdot d\mathbf l
+=-\frac{d\Phi_B(t)}{dt},
+\]
+
+với
+
+\[
+\Phi_B(t)=\int_{S_C}\mathbf B(\mathbf r,t)\cdot d\mathbf S,
+\]
+
+và \(S_C\) là mặt tựa có biên \(C\), \(\mathbf n\) chọn theo quy tắc bàn tay phải với chiều \(C\).
+
+Dịch:
+
+> Lưu số của điện trường dọc theo một vòng kín \(C\) bằng âm tốc độ biến thiên của từ thông qua mặt \(S_C\) căng trên vòng đó.
+
+Ý nghĩa:
+
+- Nếu từ thông qua \(S_C\) biến thiên, nó sinh ra một điện trường “xoáy” dọc theo \(C\).
+- Dấu trừ là **định luật Lenz**: điện trường cảm ứng chống lại sự biến thiên từ thông.
+- Nếu \(\mathbf B\) tĩnh, \(\Phi_B\) không đổi, thì \(\oint_C \mathbf E\cdot d\mathbf l=0\). Khi đó \(\mathbf E\) là trường tĩnh điện thông thường, có thế điện.
+- Nếu \(\mathbf B\) biến thiên, \(\mathbf E\) không còn là trường thế đơn thuần; nó có thành phần xoáy.
+
+Ví dụ dấu: nếu \(\mathbf n\) hướng ra khỏi trang giấy, \(C\) quay ngược chiều kim đồng hồ, và \(\mathbf B\) hướng ra ngoài đang tăng, thì \(\Phi_B\) dương và tăng, \(d\Phi_B/dt>0\), nên lưu số \(\mathbf E\) âm: điện trường cảm ứng quay theo chiều kim đồng hồ, chống lại sự tăng.
+
+---
+
+## 6. Phương trình (4): Ampère–Maxwell
+
+\[
+\oint_C \mathbf B\cdot d\mathbf l
+=
+\mu_0 I_{\text{trong}}(t)
++\mu_0\varepsilon_0\frac{d\Phi_E(t)}{dt}.
+\]
+
+Trong đó
+
+\[
+I_{\text{trong}}(t)=\int_{S_C}\mathbf J\cdot d\mathbf S
+\]
+
+là dòng điện dẫn có dấu xuyên qua mặt \(S_C\), và
+
+\[
+\Phi_E(t)=\int_{S_C}\mathbf E(\mathbf r,t)\cdot d\mathbf S.
+\]
+
+Dịch:
+
+> Lưu số của từ trường dọc theo vòng kín \(C\) được tạo bởi hai thứ: dòng điện dẫn xuyên qua mặt \(S_C\), và tốc độ biến thiên của thông lượng điện trường qua \(S_C\).
+
+Hai số hạng:
+
+1. \(\mu_0 I_{\text{trong}}\): dòng điện thường, ví dụ electron chạy trong dây.
+2. \(\mu_0\varepsilon_0\,d\Phi_E/dt\): **dòng điện dịch**. Nó không phải dòng hạt điện tích thật, mà là tác dụng của điện trường biến thiên. Nó cứu định luật Ampère trong trường hợp tụ điện đang nạp/xả: giữa hai bản tụ không có dòng dẫn, nhưng \(\mathbf E\) biến thiên nên vẫn tạo ra \(\mathbf B\).
+
+Hằng số:
+
+\[
+\mu_0\varepsilon_0=\frac{1}{c^2},
+\]
+
+với \(c\) là tốc độ ánh sáng. Đây là dấu hiệu cho thấy điện và từ là hai mặt của điện từ trường.
+
+Dấu và chiều:
+
+- \(I_{\text{trong}}\) có dấu: dòng theo chiều \(\mathbf n\) của \(S_C\) là dương, ngược chiều là âm.
+- \(\mathbf n\) của \(S_C\) chọn theo bàn tay phải với chiều \(C\).
+- Nếu đổi chiều \(C\), cả hai vế của (4) đổi dấu; phương trình vẫn đúng.
+- \(I_{\text{trong}}\) không nhất thiết là “dòng nằm bên trong vòng dây” theo nghĩa đời thường; nó là **dòng xuyên qua mặt \(S_C\)** căng trên \(C\). Cùng một \(C\), chọn \(S_C\) khác nhau thì \(I\) và \(d\Phi_E/dt\) có thể đổi riêng lẻ, nhưng tổ hợp của chúng giữ nguyên, nhờ bảo toàn điện tích.
+
+Nếu trường tĩnh và không có dòng điện, (4) thành \(\oint \mathbf B\cdot d\mathbf l=0\). Nếu có dòng ổn định, nó thành định luật Ampère quen thuộc.
+
+---
+
+## 7. Phương trình (5): lực Lorentz
+
+\[
+\mathbf F(t)
+=
+q\left(
+\mathbf E(\mathbf r(t),t)
++\mathbf v(t)\times\mathbf B(\mathbf r(t),t)
+\right).
+\]
+
+Dịch:
+
+> Lực lên một điện tích điểm \(q\) tại vị trí \(\mathbf r(t)\), chuyển động với vận tốc \(\mathbf v(t)\), là tổng của lực điện và lực từ.
+
+- \(\mathbf E\) và \(\mathbf B\) được lấy **tại đúng vị trí và thời điểm của điện tích**.
+- \(q\mathbf E\): lực điện. Cùng chiều \(\mathbf E\) nếu \(q>0\), ngược chiều nếu \(q<0\).
+- \(q\,\mathbf v\times\mathbf B\): lực từ. Nó vuông góc với cả \(\mathbf v\) và \(\mathbf B\).
+- Lực từ không sinh công: \(\mathbf v\cdot(\mathbf v\times\mathbf B)=0\). Nó làm đổi hướng chuyển động, không làm tăng/giảm tốc độ theo nghĩa công cơ học.
+- Nếu \(q\) âm, toàn bộ biểu thức trong ngoặc bị nhân bởi số âm, nên chiều lực đảo.
+
+Phương trình (5) là phương trình **lực**, không phải phương trình trường. Bốn phương trình đầu nói trường \(\mathbf E,\mathbf B\) được tạo và biến đổi thế nào; (5) nói trường tác động lên điện tích thế nào.
+
+---
+
+## 8. Bảng “ngóc ngách” về dấu và hướng
+
+1. **Mặt kín \(\Sigma\)**: pháp tuyến luôn hướng ra ngoài. Đổi hướng pháp tuyến sẽ đổi dấu thông lượng, nhưng quy ước là ra ngoài.
+2. **Đường kín \(C\)**: phải chọn chiều. Mặt \(S_C\) có pháp tuyến \(\mathbf n\) theo quy tắc bàn tay phải với chiều \(C\).
+3. **Faraday**: dấu trừ là Lenz, không phải lỗi. Nếu \(\Phi_B\) tăng theo \(\mathbf n\), điện trường cảm ứng “chống lại” chiều tăng đó.
+4. **Ampère–Maxwell**: dòng dương là dòng theo chiều \(\mathbf n\). Nếu đổi chiều \(C\), cả hai vế đổi dấu.
+5. **\(S_C\) không duy nhất**: chọn mặt nào cũng được, miễn biên là \(C\). Với Faraday, từ thông qua các mặt khác nhau cùng biên là như nhau vì \(\nabla\cdot\mathbf B=0\). Với Ampère–Maxwell, tổ hợp dòng dẫn + dòng dịch giữ nguyên nhờ bảo toàn điện tích.
+6. **Bản này \(\Sigma,C\) cố định**: nên \(d\Phi/dt\) chỉ là đạo hàm theo thời gian của trường qua mặt cố định. Nếu vòng dây hoặc mặt chuyển động, Faraday có thêm số hạng “chuyển động”; bản này không có.
+
+---
+
+## 9. Nhìn bằng dạng vi phân để nối kiến thức
+
+Nếu trường đủ trơn, bốn phương trình tích phân tương đương:
+
+\[
+\nabla\cdot\mathbf E=\frac{\rho}{\varepsilon_0},
+\qquad
+\nabla\cdot\mathbf B=0,
+\]
+
+\[
+\nabla\times\mathbf E=-\frac{\partial\mathbf B}{\partial t},
+\qquad
+\nabla\times\mathbf B
+=\mu_0\mathbf J+\mu_0\varepsilon_0\frac{\partial\mathbf E}{\partial t}.
+\]
+
+Đọc nhanh:
+
+- \(\nabla\cdot\mathbf E=\rho/\varepsilon_0\): điện tích là nguồn của \(\mathbf E\).
+- \(\nabla\cdot\mathbf B=0\): không có nguồn từ.
+- \(\nabla\times\mathbf E=-\partial\mathbf B/\partial t\): \(\mathbf B\) biến thiên tạo \(\mathbf E\) xoáy.
+- \(\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial\mathbf E/\partial t\): dòng điện và \(\mathbf E\) biến thiên tạo \(\mathbf B\) xoáy.
+
+---
+
+## 10. Tóm tắt bằng 5 câu
+
+1. **Gauss điện**: điện tích trong mặt kín tạo thông lượng \(\mathbf E\) ròng ra ngoài.
+2. **Gauss từ**: không có đơn cực từ, nên thông lượng \(\mathbf B\) ròng qua mặt kín luôn 0.
+3. **Faraday**: từ thông biến thiên tạo điện trường xoáy; dấu trừ là chống lại biến thiên.
+4. **Ampère–Maxwell**: dòng điện dẫn và điện trường biến thiên tạo từ trường xoáy.
+5. **Lorentz**: điện tích chịu lực \(q\mathbf E+q\mathbf v\times\mathbf B\).
+
+Nếu bạn muốn, bước tiếp theo mình có thể giảng riêng từng phương trình bằng hình ảnh vật lý và ví dụ cụ thể: tụ điện, vòng dây, nam châm, dây dẫn.
+
+https://chat.deepseek.com/share/eonk44nq2f8376i5vo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
