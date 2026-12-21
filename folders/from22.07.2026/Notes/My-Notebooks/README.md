@@ -1,3 +1,5 @@
+Feynman Lectures (Hẳn là Vật Lý Lý Thuyết, nói chung thích cái gì học cái đấy, không ép, nhưng mà đúng là ấn tượng) : https://www.feynmanlectures.caltech.edu/
+
 Sổ tay Vật Lý (có cả Toán, nhưng không đầy đủ) của tôi vào năm 2026 : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/Notes/My-Notebooks/My-Notebooks(Physics%20%26%20Math)-2026.md
 
 Sổ tay Một số thứ chủ chốt tại The Art of Insight in Science and Engineering : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/Notes/My-Notebooks/M%E1%BB%99t%20s%E1%BB%91%20th%E1%BB%A9%20ch%E1%BB%A7%20ch%E1%BB%91t%20t%E1%BA%A1i%20The%20Art%20of%20Insight%20in%20Science%20and%20Engineering.md
