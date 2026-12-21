@@ -22,3 +22,9 @@ $\mathbf{E}(\mathbf{r}, t)$ : Trường vector ($\mathbb{R}^3$), Hàm (của $\m
 
 $\mathbf{B}(\mathbf{r}, t)$ : Trường vector ($\mathbb{R}^3$), Hàm (của $\mathbf{r}, t$)
 
+$d\mathbf{l}$ : Vector vi phân, Phần tử tích phân đường
+
+$\mathbf{F}(t)$ : Vector ($\mathbb{R}^3$), Hàm (của $t$)
+
+$\mathbf{v}(t)$ : Vector ($\mathbb{R}^3$), Hàm (của $t$)
+
