@@ -15,3 +15,10 @@ $C$ : Tập hợp / đường 1D, Đối tượng hình học (cố định tron
 
 $d\mathbf{S}$ : Vector vi phân, Phần tử tích phân mặt, $d\mathbf{S} = \mathbf{n}\,dS$, với $\mathbf{n}$ là pháp tuyến đơn vị định hướng của $\Sigma$ (ở (1), (2)) hoặc của $S_C$ (ở $\Phi_B, \Phi_E, I_{\text{trong}}$).
 
+$\mathbf{r}$ : Vector ($\mathbb{R}^3$)
+
+
+$\mathbf{E}(\mathbf{r}, t)$ : Trường vector ($\mathbb{R}^3$), Hàm (của $\mathbf{r}, t$)
+
+$\mathbf{B}(\mathbf{r}, t)$ : Trường vector ($\mathbb{R}^3$), Hàm (của $\mathbf{r}, t$)
+
