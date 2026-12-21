@@ -29,7 +29,10 @@ $\mathbf{F}(t)$ : Vector ($\mathbb{R}^3$), Hàm (của $t$)
 $\mathbf{v}(t)$ : Vector ($\mathbb{R}^3$), Hàm (của $t$)
 
 
+
 ---
+
+```py
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -353,8 +356,16 @@ def update(frame):
     return []
 
 
+
+
 # ==================== CHẠY ANIMATION ====================
 anim = FuncAnimation(fig, update, frames=N_FRAMES,
                      interval=1000 / FPS, blit=False, repeat=True)
 
 plt.show()
+
+
+```
+
+
+ok.
