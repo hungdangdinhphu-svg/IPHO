@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/slt8lln4sy3l0rgm5s
+
 
 # Tích phân kín (Closed Integral) — Tích phân đường kín và Tích phân mặt kín
 
