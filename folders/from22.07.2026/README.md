@@ -18,6 +18,8 @@ Thế bạn có nghĩ Triết Học là nền tảng của khoa học cơ bản 
 
 Bạn có bao giờ nghĩ rằng, chỉ cần hiểu sâu sắc Toán Học, thì mọi bài Vật Lý dù là HSGQG Vật Lý đều được đơn giản hóa kinh khủng không?
 
+Vật Lý: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/physics.md
+
 **Các thứ chủ chốt:**
 
 "Tôi học xong hết Toán trước, ý là toàn bộ Giải Tích, Đại số tuyến tính, Hình học,.... và Lý thuyết thông tin, Triết học và mở rộng,  Mô Hình Hóa và Tư duy giải Lý rồi mới học Vật Lý."
