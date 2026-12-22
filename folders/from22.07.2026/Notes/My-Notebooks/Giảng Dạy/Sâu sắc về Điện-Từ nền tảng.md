@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/hbo6sdnl1e4qwv5odz
+
 Được. Tôi sẽ giảng theo đúng tinh thần bạn yêu cầu: **tường minh từng ký hiệu, phân biệt rõ biến độc lập – hàm – hằng số – phần tử vi phân – đối tượng hình học**, và tuân thủ quy ước của bạn: mọi đại lượng phụ thuộc \(t\) được viết là hàm của \(t\); \(r\) là biến độc lập không gian; \(r(t)\) là quỹ đạo của hạt; không dùng “tham số” lẫn lộn; chỉ dùng ký hiệu Leibniz kiểu \(\frac{d}{dt}\), \(\frac{\partial}{\partial t}\), \(d\mathbf{S}\), \(d\mathbf{l}\).
 
 Tôi sẽ đi theo thứ tự:
