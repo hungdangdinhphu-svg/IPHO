@@ -29,13 +29,15 @@ Mặc dù các file chủ yếu là .md (markdown), tuy nhiên github thường 
 
 # Bắt đầu xem
 
-Vào đây để xem: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/README.md
+Thứ tự đọc: (4) -> (3) -> (1)
 
-Backup: https://github.com/nahhididwin/IPHOupdate/tree/main
+(1) Vào đây để xem: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/README.md
 
-Content: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/profile/content
+(2) Backup: https://github.com/nahhididwin/IPHOupdate/tree/main
 
-Content compliant with mathematics : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/Formal%20(pl)/2.md
+(3) Content: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/profile/content
+
+(4) Content compliant with mathematics : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/Formal%20(pl)/2.md
 
 ---
 
