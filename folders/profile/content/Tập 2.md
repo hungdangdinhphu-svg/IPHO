@@ -128,7 +128,7 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 "Trong những lớp bài toán lớn quan trọng ở sinh viên, thường là có?"-krr
 
 
-
+"Em nghĩ ra một ví dụ nữa rồi, hay á chị. Ta biết rằng việc tìm kiếm trong không gian tìm kiếm cỡ vài tỷ tỷ cái hộp, và chỉ có một cái hộp có kim cương cần tìm, vậy thì xác suất tìm thấy nó trong thời gian ngắn tiến thẳng về 0%, và ta chắc chắn biết rằng đây là search problem, một không gian không hề có gợi ý. Còn khi nhảy sang search problem kiểu của toán học, nó rõ ràng không trông như vậy. Và thường chúng ta hay tự mặc định nghĩ rằng, đúng vậy, chính vì toán học là search problem phiên bản có các thông tin ẩn ngầm, tạo nên cấu trúc của không gian tìm kiếm đặc biệt này (Toán học), vậy nên chỉ những người thông minh cỡ VMO nào đó mới có thể đứng ra xử lý nổi, còn chúng ta vô vọng. Nhưng nếu nhìn kỹ lại điều này, hóa ra chính cái chi tiết 'có các thông tin ẩn ngầm' sẽ giúp ngược chúng ta như này, bằng cách thiết kế tinh vi ra một hướng dẫn (nó không có bùng nổ vô hạn đâu lmao) gồm các phương pháp xử lý để hỗ trợ ta tìm ra thứ cần tìm, nó sẽ thu hẹp không gian tìm kiếm, và sau đó ta đụng phải một bức tường, và hầu như mọi người tạch ở đây, đó là dù đã thu hẹp không gian tìm kiếm, không gian tìm kiếm từ mức vô lý đã giảm xuống mức dễ thở hơn, nhưng nó vẫn là một không gian tìm kiếm lớn. Nhưng thực tế, có vẻ gần như mọi nếu không muốn nói là tất cả (như ở VPHO thì chắc chắn là tất cả) đều có nguyên lý sau: Nếu có các phương pháp thu hẹp phạm vi tìm kiếm xuống, nhưng không gian tìm kiếm vẫn đủ lớn, đủ lớn để ta thì bất lực, nhưng bọn VMO vẫn giải được, thì tức vẫn còn tồn tại các phương pháp thu hẹp phạm vi khác nữa, và mấu chốt là có thể viết ra thành lý thuyết để truyền đạt được! Tức ta bắt chước được."-Tôi
 
 
 
