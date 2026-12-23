@@ -132,3 +132,25 @@ Nhìn vào những người giỏi, đa phần có vẻ là chăm chỉ và họ
 
 
 
+"Tại sao em chưa từng ghi nhận điều này được dạy hay truyền đạt cho học sinh vậy?"-Tôi
+
+"hm... vì sao thứ tuyệt vời như này tôi chưa ghi nhận được dạy á hả? mặc dù ai đó có thể phản biện rằng cái này ko thể là phát minh mới, chị đồng tình, nhưng sự thật là nó một là đã bị hình thức hóa quá mức chặt chẽ đóng vào một chuyên môn nào đó khác rồi, có thể là AI hay gì đó khác, và sự thật là, ngay cả những người đi viết bài báo để phát minh ra thứ mà chị em mình bàn với nhau (dù chặt chẽ hơn hay không) gần như chắc chắn không đạt giải VMO hay VPHO..."-krr
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
