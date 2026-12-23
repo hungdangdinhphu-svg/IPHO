@@ -1,3 +1,5 @@
+# một hệ thống ký hiệu và quy tắc để biến tích phân trên mặt/đường/khối cong thành tích phân thường trên miền phẳng (u,v), đồng thời tự động xử lý dấu (hướng) và diện tích/thể tích
+
 https://chat.deepseek.com/share/qkigguomh4mpcwmco9
 
 ---
