@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/w9mo0hslijvjvjdwkz
+
 
 # Phương pháp hệ số bất định trên không gian hàm
 
