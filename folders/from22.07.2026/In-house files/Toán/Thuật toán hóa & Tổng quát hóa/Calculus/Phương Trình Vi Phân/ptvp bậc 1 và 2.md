@@ -56,6 +56,8 @@ One might even start thinking that "hey, if my computer can just solve all these
 
 ```
 
+**Nói vui vậy th, chứ mục tiêu chính vẫn là hiểu Vật Lý, ừ, nếu bỏ qua PDEs và ODEs, đố hiểu nổi Theoretical Physics :v, giống kiểu như khi ta đang muốn hiểu vẻ đẹp của cái gì đó của Hawking chẳng hạn, ừ, việc bỏ qua toán học thì sao mà hiểu được, thật đấy, thẩm mĩ chưa đủ, dĩ nhiên là không thể đủ.**
+
 Lý do nổi bật của việc giải Phương trình vi phân rất thường xuyên không tầm thường như việc chỉ đơn giản tích phân là vì:
 
 Vì ptvp là mối quan hệ giữa ẩn là hàm ta cần tìm với đạo hàm của chính ẩn đó. Mở rộng đến Hệ PTVP, hệ ptvp là mối quan hệ giữa các ẩn là các hàm ta cần tìm với các đạo hàm của chính các ẩn đó.
