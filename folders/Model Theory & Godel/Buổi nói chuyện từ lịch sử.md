@@ -8,16 +8,7 @@
 
 ---
 
-## một chút thú vị:
 
-Như đã nói, bất kỳ hệ thống hình thức khép kín nào cũng bị giới hạn bởi định lý Gödel. Tuy nhiên, tâm trí con người dường như không phải là một hệ thống hình thức cố định. Con người có thể thay đổi giả định, chấp nhận tiên đề mới, tạm thời dung nạp mâu thuẫn để vượt qua các nghịch lý không thể giải quyết trong hệ thống hiện tại. Như Hofstadter mô tả, ý thức và hiểu biết nảy sinh từ các "vòng lặp kỳ lạ" (strange loops)—khả năng tự tham chiếu và nhảy giữa các cấp bậc phân cấp. Khi gặp một mệnh đề Gödel không thể chứng minh trong hệ thống, tâm trí có thể bước ra siêu cấp (meta-level) để xác nhận tính đúng đắn của nó từ bên ngoài.
-
-đặc biệt là các mô hình ngôn ngữ lớn (LLM), thao tác trên các ký hiệu (token) theo quy tắc cú pháp và thống kê, nhưng thiếu sự gắn kết trải nghiệm với thế giới. Floridi và cộng sự đã chứng minh rằng LLM vòng tránh (circumvent) chứ không giải quyết vấn đề nền tảng ký hiệu: chúng thiếu ánh xạ trực tiếp từ trải nghiệm đến thế giới.
-Nhận thức sinh học có cấu trúc phân tầng: ngôn ngữ được xây dựng trên các tầng tiền ngôn ngữ—cảm giác nội tạng (interoception), khớp nối cảm giác–vận động, phân loại tri giác, và tư duy khái niệm. AI "đảo ngược" cấu trúc này: nó đặt ngôn ngữ lên trên cùng mà không có các tầng nền tảng. Đây không phải là sự thiếu hụt định lượng có thể khắc phục bằng cách mở rộng quy mô hoặc gắn thêm robot; đó là một lỗi miền (domain error): các phép toán "nền tảng" được định nghĩa trên không gian khái niệm, trong khi LLM hoạt động trên không gian token—một miền hoàn toàn khác biệt về mặt phân loại.
-
-
-
----
 
 ### Chương I: Euclid và giấc mơ về những viên gạch hoàn hảo (khoảng 300 TCN)
 
