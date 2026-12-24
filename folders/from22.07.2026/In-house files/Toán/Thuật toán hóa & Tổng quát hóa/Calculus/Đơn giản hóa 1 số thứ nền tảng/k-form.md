@@ -76,6 +76,35 @@ Cho $L(v) = 2v_1 - 3v_2 + 5v_3$. Kiểm tra:
 - $L((0,1,0)) = -3$.
 - $L(2\cdot(1,0,0)) = L((2,0,0)) = 4 = 2 \cdot 2 = 2 L((1,0,0))$. ✓
 
+---
+
+
+Đây là một ví dụ minh họa **phiếm hàm tuyến tính** (linear functional) trên $\mathbb{R}^3$ — nói nôm na là một ánh xạ tuyến tính nhận vector 3 thành phần và trả về một số vô hướng:
+
+$$L(v) = 2v_1 - 3v_2 + 5v_3, \quad v = (v_1, v_2, v_3) \in \mathbb{R}^3$$
+
+Ba dòng kiểm tra chỉ đang thay số vào thôi:
+
+* $L(1, 1, 1) = 2(1) - 3(1) + 5(1) = 4$
+* $L(0, 1, 0) = 2(0) - 3(1) + 5(0) = -3$
+* $L(2 \cdot (1,0,0)) = L(2,0,0) = 4 = 2 \cdot 2 = 2L(1,0,0)$ (minh họa tính thuần nhất bậc 1: $L(c v) = c L(v)$)
+
+### Những chỗ hơi "cấn" về mặt ký hiệu / trình bày
+
+* **Không phân biệt kiểu trả về:** Đề viết $L(v)$ như một hàm số thực, nhưng nếu nhìn theo góc độ hình học/đại số đa tuyến thì đây là một **1-form** (đối vector) trên $\mathbb{R}^3$:
+
+$$\omega = 2\,dx^1 - 3\,dx^2 + 5\,dx^3$$
+
+
+
+Khi ghép với vector cơ sở chuẩn $(e_1, e_2, e_3)$, kết quả là vô hướng; viết gọn kiểu "ví dụ cụ thể" thì chấp nhận được, nhưng hơi thiếu ngữ cảnh miền giá trị.
+* **Dòng cuối hơi rườm rà:** $L(2\cdot(1,0,0)) = \dots = 2\cdot 2 = 2L(1,0,0)$ đúng về mặt số học, nhưng đáng lẽ nên tách rõ hai vế của tính tuyến tính (cộng tính + thuần nhất) thay vì nhét mỗi phép nhân vô hướng kèm dấu tick.
+* **Thiếu chú thích không gian:** Không nói rõ trường vô hướng là $\mathbb{R}$ hay $\mathbb{C}$ (dù nhìn số thì ngầm hiểu là $\mathbb{R}$).
+
+Tóm lại: không có lỗi tính toán nghiêm trọng, chỉ là một đoạn slide/ghi chú nhập môn đại số tuyến tính viết hơi cụt và thiếu khung hình thức. Bạn đang đọc nó trong mục nào (đại số tuyến tính hay phần mở đầu sang dạng vi phân)?
+
+---
+
 ### 2.3. Điều kỳ diệu: phiếm hàm tuyến tính được xác định bởi giá trị trên cơ sở
 
 Vì $v = v_1 e_1 + v_2 e_2 + v_3 e_3$ và $L$ tuyến tính:
@@ -85,6 +114,58 @@ $$
 Nghĩa là: **chỉ cần biết ba số $L(e_1), L(e_2), L(e_3)$ là biết toàn bộ $L$**. Ba số đó gọi là **thành phần** của $L$ theo cơ sở.
 
 Ví dụ trên: $L(e_1)=2$, $L(e_2)=-3$, $L(e_3)=5$.
+
+---
+
+Nói thẳng ra thì đây là định lý **ánh xạ tuyến tính được xác định hoàn toàn bởi giá trị trên cơ sở**, viết lại dưới dạng "kỳ diệu" cho phiếm hàm tuyến tính (tiếp nối đúng ví dụ $L(v) = 2v_1 - 3v_2 + 5v_3$ ở ảnh trước).
+
+Ý cốt lõi rất đơn giản:
+
+* Mọi vector $v \in V$ đều phân tích được theo cơ sở $\{e_1, e_2, e_3\}$:
+
+$$v = v_1 e_1 + v_2 e_2 + v_3 e_3$$
+
+
+* Vì $L$ tuyến tính (bảo toàn cộng và nhân vô hướng), bạn không cần phải "dò" $L(v)$ cho vô số vector nữa; chỉ cần áp dụng tính tuyến tính một lần là bung ra ngay:
+
+$$L(v) = v_1 L(e_1) + v_2 L(e_2) + v_3 L(e_3)$$
+
+
+* Nên nếu biết 3 con số $a_i = L(e_i)$, bạn biết công thức của $L$ trên **toàn bộ** không gian.
+
+
+
+### Vì sao nó "cấn" khi đọc (nhất là nếu bạn đang nhìn từ góc đối ngẫu / 1-form)
+
+* **Không có gì "kỳ diệu" cả, đây là hệ quả trực tiếp của định nghĩa tuyến tính:** Trong không gian hữu hạn chiều, mọi ánh xạ tuyến tính đều bị chốt bởi ảnh của cơ sở. Gọi nó là "điều kỳ diệu" chủ yếu là văn phong diễn giải nhập môn.
+* **Ngầm giả định $\{e_1, e_2, e_3\}$ là cơ sở của không gian:** Đoạn này không nhắc lại giả thiết đó; nếu chỉ là tập sinh chưa độc lập tuyến tính thì biểu diễn tọa độ không duy nhất, còn nếu là cơ sở chuẩn tắc thì $L(e_1), L(e_2), L(e_3)$ trùng khớp với các hệ số $(2, -3, 5)$ ở ảnh trước.
+
+
+* **Góc nhìn đối ngẫu (dual space) bị làm mờ:** Nếu viết theo cơ sở đối ngẫu $\{e^1, e^2, e^3\}$ (với $e^i(e_j) = \delta^i_j$), thì:
+
+$$L = L(e_1)\,e^1 + L(e_2)\,e^2 + L(e_3)\,e^3$$
+
+
+
+Khi đó $(L(e_1), L(e_2), L(e_3))$ mới thực sự hiện rõ là **tọa độ của $L$ trong không gian đối ngẫu $V^*$**, chứ không chỉ là "3 số lẻ loi gắn với cơ sở gốc".
+
+Tóm lại: nội dung toán học đúng, chỉ là kiểu viết "hype" cho một mệnh đề cơ bản của đại số tuyến tính. Bạn có thấy chỗ nào trong phần định nghĩa "thành phần của $L$" này còn mập mờ khi chuyển sang ma trận hàng/1-form không?
+
+Bổ sung thêm tý:
+
+Cái máy $L$ này chỉ biết "ăn" vector và "nhả" ra 1 con số, mà tính kiểu cộng/nhân thẳng thừng.
+
+Giả sử bạn có 3 cục gạch mẫu: $e_1, e_2, e_3$. Bất kỳ vector $v$ nào cũng chỉ là đem 3 cục gạch đó trộn lại theo tỷ lệ $(v_1, v_2, v_3)$.
+
+Thay vì bắt máy $L$ thử từng đống trộn một, bạn chỉ cần hỏi nó đúng 3 câu:
+
+* $e_1$ ra mấy? $\rightarrow 2$
+* $e_2$ ra mấy? $\rightarrow -3$
+* $e_3$ ra mấy? $\rightarrow 5$
+
+Xong. Từ giờ có đưa vector nào thì cứ lấy tỷ lệ nhân với 3 số đó rồi cộng lại là ra kết quả. Không cần hỏi thêm gì nữa.
+
+---
 
 ### 2.4. Không gian đối ngẫu $(\mathbb{R}^3)^*$
 
@@ -110,6 +191,29 @@ Ba phiếm hàm này lập thành **cơ sở đối ngẫu** (dual basis) của 
 $$
 L = L(e_1)\, dx + L(e_2)\, dy + L(e_3)\, dz.
 $$
+
+---
+
+Nó đang định nghĩa **cơ sở đối ngẫu** $\{dx, dy, dz\}$ — thực chất chỉ là 3 cái **hàm lấy tọa độ** (coordinate projection functionals):
+
+* $dx$ nhận vector $v = (v_1, v_2, v_3)$ và trả về đúng số thứ nhất: $dx(v) = v_1$.
+* $dy$ trả về đúng số thứ hai: $dy(v) = v_2$.
+* $dz$ trả về đúng số thứ ba: $dz(v) = v_3$.
+
+
+
+Mấy dòng $dx(e_1) = 1, dx(e_2) = 0, dx(e_3) = 0$ chỉ là áp dụng quy tắc đó vào 3 vector cơ sở chuẩn $e_1 = (1,0,0)$, $e_2 = (0,1,0)$, $e_3 = (0,0,1)$. Viết gọn theo ký hiệu Kronecker delta là $dx^i(e_j) = \delta^i_j$.
+
+**Mục đích của nó** (nối thẳng về ví dụ $L(v) = 2v_1 - 3v_2 + 5v_3$ ở ảnh đầu):
+Vì $v_1 = dx(v)$, $v_2 = dy(v)$, $v_3 = dz(v)$, nên cái hàm $L$ ban đầu có thể viết lại thành tổ hợp tuyến tính của 3 hàm $dx, dy, dz$:
+
+
+$$L = 2\,dx - 3\,dy + 5\,dz$$
+
+
+Thế nên $\{dx, dy, dz\}$ đóng vai trò là **cơ sở** của không gian các phiếm hàm tuyến tính (không gian đối ngẫu $V^*$). Mọi 1-form / phiếm hàm tuyến tính đều chỉ là cộng trừ nhân số mấy cái $dx, dy, dz$ này lại với nhau.
+
+---
 
 ⚠️ **Cảnh báo cực quan trọng**: Ký hiệu $dx$ ở đây **không phải** "một lượng vô cùng bé". Nó là **một phiếm hàm tuyến tính** cụ thể. Sách giáo khoa hay dùng $dx$ cho cả hai nghĩa; hãy nhớ: trong ngữ cảnh form, $dx$ = phiếm hàm "lấy tọa độ $x$".
 
