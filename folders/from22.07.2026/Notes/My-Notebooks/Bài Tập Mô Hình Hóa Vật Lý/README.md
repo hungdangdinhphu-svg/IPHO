@@ -42,7 +42,7 @@ Tiếp theo, vì bước đầu bạn đã làm cực kỳ tốt, nên bạn nh�
 
 Biết cách dùng công cụ Toán học đã có đúng cách, với việc tự đặt ra các tính chất trên lý thuyết của một vật thể tưởng tượng được đánh giá là hữu ích để suy ra một phần thông tin liên quan đến vật thể thật sự ngoài đời. Nhấn mạnh là tự đặt ra một vật thể tưởng tượng có các tính chất có thể mô tả được qua lượng thông tin hữu hạn trên lý thuyết, chứ thường không phải cố gắng mô tả vật thể thật sự chính xác, thậm chí bất khả thi, và sẽ khó khăn hơn.
 
-Sau đó lập luận dựa trên những thứ đã có, Toán học, và làm sáng tỏ một điều gì đó bằng Logic.
+Sau đó lập luận dựa trên những thứ đã có, Toán học, và làm sáng tỏ một điều gì đó.
 
 
 
