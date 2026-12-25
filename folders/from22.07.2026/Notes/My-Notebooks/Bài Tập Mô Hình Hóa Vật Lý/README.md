@@ -31,3 +31,20 @@ Hãy biết phân biệt giữa Vật Thể, Chuyển động, Quỹ đạo.
 Nói thẳng nhé: Gần như chắc chắn ta chỉ có thể phân tích được đề bằng hình học Euclid thôi, công cụ phân tích hình học chỉ đến thế! 
 
 Hầu như quy trình trên xài cho mọi vấn đề vật lý, cơ mà nếu động đến các vấn đề vật lý khó hơn thì dĩ nhiên quy trình sẽ thay đổi (kiểu như đa tạp riemann), cơ mà cốt lõi vẫn sẽ là đảm bảo ta có thể modeling từ vấn đề thực tế vũ trụ -> cấu trúc lý tưởng toán học, nếu nói về việc không cần modeling thì thường sẽ là kiểu các dạng vật lý mà ta có thể đo đạc đầy đủ thông tin, chứ nếu ta xét trong một hệ vĩ mô, chừng nào con người chưa đo được thông tin đầy đủ từ vi mô đến vĩ mô của hệ đó và khả năng tính toán của chúng ta đủ mạnh, chúng ta đủ phát triển hơn rất nhiều trong quá nhiều mặt, chừng đó còn modeling. Cơ mà khả năng là mãi mãi phải modeling thôi.
+
+---
+
+Tổng quát hơn:
+
+Các đối tượng, các đại lượng, các thông tin,... điều khó khăn đầu tiên là làm sao để phân loại ra thành các tầng có độ chính xác khác nhau một cách hiệu quả và có ích.
+
+Tiếp theo, vì bước đầu bạn đã làm cực kỳ tốt, nên bạn nhận ra rằng có thể áp dụng những công cụ Toán học sẵn có để dùng, nhưng có vẻ còn "thiếu" hay "thừa" một chút gì đó (có thể là chi tiết, độ phức tạp, nhiễu,...)? 
+
+Biết cách dùng công cụ Toán học đã có đúng cách, với việc tự đặt ra các tính chất trên lý thuyết của một vật thể tưởng tượng được đánh giá là hữu ích để suy ra một phần thông tin liên quan đến vật thể thật sự ngoài đời. Nhấn mạnh là tự đặt ra một vật thể tưởng tượng có các tính chất có thể mô tả được qua lượng thông tin hữu hạn trên lý thuyết, chứ thường không phải cố gắng mô tả vật thể thật sự chính xác, thậm chí bất khả thi, và sẽ khó khăn hơn.
+
+Sau đó lập luận dựa trên những thứ đã có, Toán học, và làm sáng tỏ một điều gì đó bằng Logic.
+
+
+
+
+
