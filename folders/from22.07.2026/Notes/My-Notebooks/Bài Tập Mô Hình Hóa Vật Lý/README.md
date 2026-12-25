@@ -44,7 +44,9 @@ Biết cách dùng công cụ Toán học đã có đúng cách, với việc t�
 
 Sau đó lập luận dựa trên những thứ đã có, Toán học, và làm sáng tỏ một điều gì đó.
 
+1. Sự kỷ luật tuyệt đối với Thực nghiệm & Toán học: Bạn phải hiểu sâu sắc toàn bộ hệ thống lý thuyết cũ và giới hạn của máy đo đến mức biết chính xác chỗ nào lý thuyết cũ đang "rò rỉ";
 
+Fact : Nếu mở rộng thành thí nghiệm tưởng tượng, Sự "vô kỷ luật" có chủ đích về Tư duy (Epistemic Rebellion): Bạn phải dám vứt bỏ những tiên đề hiển nhiên nhất mà hàng triệu người khác coi là chân lý (như thời gian trôi đều cho mọi người, hay vị trí và vận tốc của hạt xác định đồng thời) để dựng lên một mô hình mới nghe có vẻ điên rồ nhưng lại tự nhất quán. Ừ, nghe hay mà =))
 
 
 
