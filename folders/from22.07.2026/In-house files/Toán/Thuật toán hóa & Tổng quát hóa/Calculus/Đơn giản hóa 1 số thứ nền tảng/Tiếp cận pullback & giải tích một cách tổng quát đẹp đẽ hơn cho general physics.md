@@ -981,3 +981,349 @@ Tóm lại: NSA giúp trực giác về vi phân; form giúp tính toán và t�
 ---
 
 Bạn cứ nói chỗ nào còn cấn; mình sẽ khoanh đúng chỗ đó và làm chậm lại.
+
+
+---
+
+https://chat.deepseek.com/share/1u1ey6ixwlg2b1egau
+
+---
+
+Dưới đây là bài giảng chi tiết, đầy đủ, tuân thủ tuyệt đối quy ước của bạn: **chỉ dùng biến độc lập (input gốc) và hàm số phụ thuộc; không dùng tham số mơ hồ; chỉ dùng ký hiệu Leibniz; phân biệt rạch ròi hàm đa biến, hàm hợp, và dùng nền tảng Non-standard Analysis (NSA / Hyperreal \(\mathbb{R}^*\)) để giải quyết tận gốc những cái bẫy ký hiệu của Giải tích cổ điển.**
+
+---
+
+# Mở đầu (Định nghĩa chuẩn mực theo quy ước tự luận)
+
+Gọi \(t\) là biến độc lập (biến đầu vào gốc) mô tả thời gian trong Vật lý. Khi xét trường vật lý trong không gian – thời gian, các biến độc lập gốc là \((x,y,z,t)\), trong đó \(x,y,z\) là các tọa độ độc lập không gian tại thời điểm \(t\).
+
+Gọi \(\mathbf{r}(u,v)\) là hàm vectơ vị trí (ánh xạ tham số hóa bề mặt \(S\)), trong đó \(u,v\) là các **biến độc lập** của ánh xạ bề mặt (không gọi là "tham số" để tránh nhầm lẫn với hằng số). Khi đó:
+\[
+x(u,v), \quad y(u,v), \quad z(u,v)
+\]
+là các **hàm tọa độ phụ thuộc** vào hai biến độc lập \(u,v\).
+
+Nếu bề mặt chuyển động theo thời gian, ta viết \(\mathbf{r}(u,v,t)\) với \(x(u,v,t), y(u,v,t), z(u,v,t)\) là các hàm phụ thuộc vào ba biến độc lập \(u,v,t\).
+
+Gọi \(f(x,y,z,t)\) là hàm vô hướng (trường vô hướng) và \(\mathbf{F}(x,y,z,t)\) là hàm vectơ (trường vectơ), nhận các biến độc lập gốc \(x,y,z,t\). Khi hạn chế lên bề mặt \(S\), ta thu được **hàm hợp**:
+\[
+f_S(u,v,t) = f(x(u,v,t), y(u,v,t), z(u,v,t), t)
+\]
+\[
+\mathbf{F}_S(u,v,t) = \mathbf{F}(x(u,v,t), y(u,v,t), z(u,v,t), t)
+\]
+Ở đây \(f_S, \mathbf{F}_S\) là các hàm phụ thuộc vào \(u,v,t\). Theo quy tắc chuỗi đa biến, đạo hàm của hàm hợp này theo \(u\) hay \(v\) phải dùng đạo hàm riêng \(\frac{\partial}{\partial u}, \frac{\partial}{\partial v}\).
+
+---
+
+# Phần 0: Nền tảng NSA (Hyperreal \(\mathbb{R}^*\)) và ý nghĩa của \(dS, d\vec{S}\)
+
+Trước khi chứng minh 4 bài, ta giải quyết vấn đề gốc rễ mà bạn đã nêu:
+
+1. **Tại sao điểm \((x_0,y_0,z_0)\) không hề "trống rỗng" và không mâu thuẫn với divergence?**
+   Trong \(\mathbb{R}\) chuẩn (Standard Analysis), một điểm là thuần túy không có kích thước. Nếu lấy lân cận \((x_0 - dx, x_0 + dx)\), người ta bị bẫy bởi chữ "vô cùng nhỏ".
+   Trong \(\mathbb{R}^*\) (NSA), tồn tại các số **vô cùng bé dương** \(dx, dy, dz, du, dv > 0\) sao cho:
+   \[
+   0 < dx < r \quad \forall r \in \mathbb{R}, r>0.
+   \]
+   Mọi điểm chuẩn \((x_0,y_0,z_0)\) có một **monad** (lân cận vô cùng bé) gồm các điểm hyperreal \((x_0 + \alpha dx, y_0 + \beta dy, z_0 + \gamma dz)\). Trường vectơ \(\mathbf{E}(x,y,z,t)\) được xác định tại **mọi điểm hyperreal** này. Do đó không có chuyện "điểm không có vectơ".
+
+2. **Ý nghĩa hình học của \(dx\) trong NSA (giải đáp chỗ "dị hợm"):**
+   Giữa \(x_0\) và \(x_0 + dx\) không có số thực chuẩn nào, nhưng có vô số số hyperreal như \(x_0 + \frac{dx}{2}, x_0 + \frac{dx}{100}\). Vì thế \(dx\) không phải là "khoảng cách ngắn nhất", mà là **đơn vị pixel vô cùng bé** ở thang vi mô. Bề mặt trơn \(S\) được lát kín bởi vô hạn (hyperfinite) các "pixel" hình bình hành vô cùng bé.
+
+3. **Hai loại vi phân diện tích:**
+   - **\(dS\) (vô hướng):** Diện tích của pixel bề mặt, luôn dương: \(dS > 0\).
+   - **\(d\vec{S}\) (vectơ có hướng):** \(d\vec{S} = \mathbf{n} \, dS\), trong đó \(\mathbf{n}\) là hàm vectơ pháp tuyến đơn vị, phụ thuộc vào lựa chọn hướng của mặt \(S\) (ký hiệu dấu định hướng \(\varepsilon \in \{+1,-1\}\)).
+
+4. **Vi phân bề mặt từ hàm \(\mathbf{r}(u,v)\):**
+   Với các gia số vô cùng bé \(du, dv > 0\), ta có vi phân vectơ vị trí:
+   \[
+   d\mathbf{r}(u,v) = \frac{\partial \mathbf{r}(u,v)}{\partial u} du + \frac{\partial \mathbf{r}(u,v)}{\partial v} dv.
+   \]
+   Hai cạnh của pixel bề mặt là:
+   \[
+   \mathbf{a} = \frac{\partial \mathbf{r}(u,v)}{\partial u} du, \qquad \mathbf{b} = \frac{\partial \mathbf{r}(u,v)}{\partial v} dv.
+   \]
+   Tích có hướng (diện tích có hướng của pixel):
+   \[
+   \mathbf{a} \times \mathbf{b} = \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv.
+   \]
+   Độ lớn (diện tích vô hướng pixel):
+   \[
+   dS(u,v) = \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv > 0.
+   \]
+   Vectơ pháp tuyến có hướng:
+   \[
+   d\vec{S}(u,v) = \varepsilon \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv = \mathbf{n}(u,v) \, dS(u,v),
+   \]
+   với \(\varepsilon = \pm 1\) là dấu định hướng đã chọn, và \(\mathbf{n}(u,v)\) là hàm pháp tuyến đơn vị.
+
+---
+
+# Bài 1: Hàm vô hướng \(f\), diện tích vô hướng \(dS\)
+
+\[
+\int_S f \, dS
+\]
+
+### 1. Bản chất và cách hiểu
+- \(f(x,y,z,t)\) là hàm vô hướng (trả về một số tại mỗi điểm).
+- \(dS\) là vi phân diện tích vô hướng (luôn dương).
+- Tích \(f \, dS\) là một số vô hướng vô cùng bé. Tổng hyperfinite các số này cho ra một **số vô hướng**.
+- Vì \(dS\) không chứa pháp tuyến \(\mathbf{n}\), việc lật hướng mặt \(S\) (\(\mathbf{n} \to -\mathbf{n}\)) không làm thay đổi \(dS\). Do đó kết quả **không phụ thuộc hướng**. Đây là **tích phân mặt loại 1**.
+
+### 2. Chứng minh công thức
+Chia miền biến độc lập \(D \subset \mathbb{R}^2\) của \((u,v)\) thành các hình chữ nhật vô cùng bé \(du \times dv\). Ứng với mỗi ô là một pixel bề mặt có diện tích:
+\[
+dS(u,v) = \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv.
+\]
+Tại pixel đó, giá trị hàm vô hướng là hàm hợp:
+\[
+f(\mathbf{r}(u,v), t) = f(x(u,v), y(u,v), z(u,v), t).
+\]
+Tổng hyperfinite (định nghĩa tích phân trong NSA):
+\[
+\sum_D f(\mathbf{r}(u,v), t) \, dS(u,v) = \sum_D f(\mathbf{r}(u,v), t) \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv.
+\]
+Lấy phần chuẩn (standard part), thu được tích phân 2 lớp trên miền \(D\):
+\[
+\boxed{\int_S f \, dS = \iint_D f(\mathbf{r}(u,v), t) \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv.}
+\]
+Nếu bề mặt tĩnh (không phụ thuộc \(t\)), bỏ \(t\) trong ký hiệu hàm.
+
+---
+
+# Bài 2: Trường vectơ \(\mathbf{F}\), nhân với \(dS\) vô hướng
+
+\[
+\int_S \mathbf{F} \, dS
+\]
+
+### 1. Bản chất và cách hiểu
+- \(\mathbf{F}(x,y,z,t) = \left( F_x(x,y,z,t), F_y(x,y,z,t), F_z(x,y,z,t) \right)\) là hàm vectơ.
+- Nhân một vectơ với một số vô hướng dương \(dS\) cho một vectơ vô cùng bé cùng phương \(\mathbf{F}\), độ lớn gấp \(dS\) lần.
+- Kết quả là một **vectơ** (tổng các vectơ vô cùng bé). Vì \(dS\) vô hướng, không dùng \(\mathbf{n}\), nên kết quả **không phụ thuộc hướng mặt**.
+- **Cảnh báo:** Đây **không phải thông lượng** (flux). Thông lượng phải là tích vô hướng \(\mathbf{F} \cdot d\vec{S}\) (Bài 3). Bài 2 đôi khi gọi là tích phân "mật độ vectơ trên diện tích vô hướng", xuất hiện trong cơ học khi tính mômen diện tích, trọng tâm mặt, hoặc lực phân bố không qua pháp tuyến.
+
+### 2. Chứng minh công thức
+Tích phân vectơ được định nghĩa theo từng thành phần (linearity). Trong NSA, tổng hyperfinite:
+\[
+\sum_D \mathbf{F}(\mathbf{r}(u,v), t) \, dS(u,v) = \left( \sum_D F_x \, dS, \; \sum_D F_y \, dS, \; \sum_D F_z \, dS \right).
+\]
+Thay \(dS(u,v)\):
+\[
+\sum_D \mathbf{F}(\mathbf{r}(u,v), t) \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv.
+\]
+Lấy phần chuẩn:
+\[
+\boxed{\int_S \mathbf{F} \, dS = \iint_D \mathbf{F}(\mathbf{r}(u,v), t) \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv,}
+\]
+và viết theo thành phần:
+\[
+\int_S \mathbf{F} \, dS = \left( \int_S F_x \, dS, \; \int_S F_y \, dS, \; \int_S F_z \, dS \right).
+\]
+**Ứng dụng vật lý:** Khối tâm của một mặt \(S\) có hàm mật độ khối lượng mặt \(\sigma(x,y,z)\):
+\[
+\mathbf{r}_{CM} = \frac{\int_S \sigma(\mathbf{r}) \mathbf{r} \, dS}{\int_S \sigma(\mathbf{r}) \, dS},
+\]
+trong đó \(\sigma(\mathbf{r}) \mathbf{r}\) là tích hàm vô hướng với hàm vectơ vị trí, tích phân theo \(dS\) vô hướng (thuộc dạng Bài 2 hoặc Bài 1 tùy cách nhóm).
+
+---
+
+# Bài 3: Trường vectơ \(\mathbf{E}\), dùng \(d\vec{S}\) có hướng
+
+\[
+\int_S \mathbf{E} \cdot d\vec{S} = \int_S \mathbf{E} \cdot \mathbf{n} \, dS
+\]
+
+### 1. Bản chất và cách hiểu
+- \(\mathbf{E}(x,y,z,t)\) là hàm vectơ (ví dụ điện trường).
+- \(d\vec{S} = \mathbf{n} \, dS\) là vi phân diện tích có hướng.
+- Tích vô hướng \(\mathbf{E} \cdot d\vec{S} = |\mathbf{E}| \cos\theta \, dS\) là **một số vô hướng vô cùng bé** (có thể âm hoặc dương tùy góc giữa \(\mathbf{E}\) và \(\mathbf{n}\)).
+- Tổng lại cho **kết quả vô hướng**, nhưng **có hướng** theo nghĩa: nếu đổi hướng pháp tuyến \(\mathbf{n} \to -\mathbf{n}\) (tức \(\varepsilon \to -\varepsilon\)), kết quả đổi dấu. Đây là **thông lượng (flux)** của trường \(\mathbf{E}\) qua mặt \(S\).
+
+### 2. Chứng minh công thức
+Tại pixel \((u,v)\), diện tích có hướng là:
+\[
+d\vec{S}(u,v) = \varepsilon \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv.
+\]
+Tích vô hướng với trường \(\mathbf{E}\) tại điểm \(\mathbf{r}(u,v)\):
+\[
+\mathbf{E}(\mathbf{r}(u,v), t) \cdot d\vec{S}(u,v) = \mathbf{E}(\mathbf{r}(u,v), t) \cdot \left[ \varepsilon \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) \right] du \, dv.
+\]
+Tổng hyperfinite và lấy phần chuẩn:
+\[
+\boxed{\int_S \mathbf{E} \cdot d\vec{S} = \iint_D \mathbf{E}(\mathbf{r}(u,v), t) \cdot \left( \varepsilon \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv.}
+\]
+Mặt khác, vì \(d\vec{S} = \mathbf{n} \, dS\) với \(\mathbf{n}\) là hàm pháp tuyến đơn vị, ta cũng có:
+\[
+\int_S \mathbf{E} \cdot d\vec{S} = \int_S \mathbf{E} \cdot \mathbf{n} \, dS = \iint_D \mathbf{E}(\mathbf{r}(u,v), t) \cdot \mathbf{n}(u,v) \left| \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right| du \, dv.
+\]
+
+### 3. Ngôn ngữ dạng vi phân (2-form) — tránh bẫy ký hiệu Giải tích
+Trong hình học vi phân, tại mỗi điểm, ta có các dạng 1-form cơ sở \(dx, dy, dz\). Ở đây \(dx, dy, dz\) **không phải** là biến độc lập, mà là các hàm tuyến tính trên vectơ tiếp tuyến vô cùng bé (đo hình chiếu của chuyển động lên các trục).
+
+Dạng 2-form thông lượng của \(\mathbf{E}\):
+\[
+\omega_{\mathbf{E}} = E_x(x,y,z,t) \, dy \wedge dz + E_y(x,y,z,t) \, dz \wedge dx + E_z(x,y,z,t) \, dx \wedge dy.
+\]
+Tích phân của 2-form trên mặt có hướng \(S\) chính là thông lượng:
+\[
+\boxed{\int_S \omega_{\mathbf{E}} = \int_S \mathbf{E} \cdot d\vec{S}.}
+\]
+**Chứng minh tương đương:** Trên pixel bề mặt, hai vectơ tiếp tuyến vô cùng bé là \(d\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}du\) và \(d\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}dv\). Khi ngoại diện (exterior product) \(dy \wedge dz\) tác động lên cặp \((d\mathbf{r}_u, d\mathbf{r}_v)\), nó cho \(dy_u dz_v - dy_v dz_u\), chính là thành phần \(x\) của tích có hướng \(\left(\frac{\partial \mathbf{r}}{\partial u} \times \frac{\partial \mathbf{r}}{\partial v}\right)_x du\,dv\). Nhân với \(E_x\) và cộng ba thành phần chính là \(\mathbf{E} \cdot (\dots)\).
+
+### 4. Mặt kín và Định lý Gauss (Divergence Theorem)
+Với mặt kín \(\partial V\) bao quanh thể tích \(V\), ta chọn pháp tuyến \(\mathbf{n}\) hướng ra ngoài (\(\varepsilon\) tương ứng). Khi đó:
+\[
+\oint_{\partial V} \mathbf{E} \cdot d\vec{S} = \iiint_V \operatorname{div} \mathbf{E} \, dV,
+\]
+trong đó (viết chuẩn Leibniz, không viết tắt \(\partial_x\)):
+\[
+\operatorname{div} \mathbf{E}(x,y,z,t) = \frac{\partial E_x(x,y,z,t)}{\partial x} + \frac{\partial E_y(x,y,z,t)}{\partial y} + \frac{\partial E_z(x,y,z,t)}{\partial z}.
+\]
+**Trong ngôn ngữ dạng vi phân:**
+\[
+d\omega_{\mathbf{E}} = \left( \frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z} \right) dx \wedge dy \wedge dz,
+\]
+và định lý Stokes tổng quát cho đa tạp có biên:
+\[
+\int_{\partial V} \omega_{\mathbf{E}} = \int_V d\omega_{\mathbf{E}}.
+\]
+
+### 5. Chứng minh định lý Gauss bằng NSA (và giải quyết bẫy divergence vs derivative)
+Xét một hộp lập phương vô cùng bé tại điểm \((x_0,y_0,z_0)\) với các cạnh \(dx, dy, dz > 0\):
+\[
+V_{\text{hộp}} = dx \, dy \, dz.
+\]
+Thông lượng ra khỏi hộp gồm 6 mặt:
+- Hai mặt vuông góc trục \(x\): tại \(x_0 + dx\) và \(x_0\).
+  Thông lượng qua mặt phải: \(+ E_x(x_0+dx, y_0, z_0, t) \, dy \, dz\).
+  Thông lượng qua mặt trái: \(- E_x(x_0, y_0, z_0, t) \, dy \, dz\).
+  Hiệu: \(\left[ E_x(x_0+dx, y_0, z_0, t) - E_x(x_0, y_0, z_0, t) \right] dy \, dz = \frac{\partial E_x}{\partial x} dx \, dy \, dz + o(dx)dy\,dz\).
+  Trong \(\mathbb{R}^*\), nếu \(dx\) là vô cùng bé, phần dư \(o(dx)\) có thể bỏ qua khi lấy phần chuẩn (hoặc dùng đạo hàm hyperreal: \(\frac{E_x(x_0+dx)-E_x(x_0)}{dx} \approx \frac{\partial E_x}{\partial x}\)).
+- Tương tự cho hai mặt \(y\) và \(z\).
+
+Tổng thông lượng hộp:
+\[
+\oint_{\text{hộp}} \mathbf{E} \cdot d\vec{S} = \left( \frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z} \right) dx \, dy \, dz.
+\]
+Chia cho thể tích hộp \(dx\,dy\,dz\), ta được chính xác biểu thức divergence tại \((x_0,y_0,z_0)\). Cộng hyperfinite trên toàn \(V\), các phần mặt trong triệt tiêu nhau từng đôi (do pháp tuyến ngược dấu), chỉ còn mặt ngoài \(\partial V\). Lấy phần chuẩn thu được định lý Gauss. **Điều này chứng tỏ divergence không mâu thuẫn với đạo hàm: nó là giới hạn (phần chuẩn) của tỷ số thông lượng hộp vô cùng bé trên thể tích hộp.**
+
+---
+
+# Bài 4: Hàm vô hướng \(f\), dùng \(d\vec{S}\) có hướng
+
+\[
+\int_S f \, d\vec{S} = \int_S f \mathbf{n} \, dS
+\]
+
+### 1. Bản chất và cách hiểu
+- \(f(x,y,z,t)\) là hàm vô hướng.
+- \(d\vec{S} = \mathbf{n} \, dS\) là vectơ vi phân diện tích có hướng.
+- Nhân số vô hướng \(f\) với vectơ \(d\vec{S}\) cho một **vectơ vô cùng bé** \(f \mathbf{n} \, dS\).
+- Tổng lại là một **vectơ**, và **có hướng** (đổi dấu nếu đổi \(\varepsilon \to -\varepsilon\)).
+- Đây là **dạng 2-form nhận giá trị vectơ (vector-valued 2-form)**: bản chất mỗi thành phần là một 2-form vô hướng như Bài 3, sau đó ghép bộ ba thành vectơ.
+
+### 2. Chứng minh công thức
+Tại pixel \((u,v)\):
+\[
+d\vec{S}(u,v) = \varepsilon \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv.
+\]
+Nhân với hàm vô hướng \(f(\mathbf{r}(u,v),t)\):
+\[
+f(\mathbf{r}(u,v),t) \, d\vec{S}(u,v) = f(\mathbf{r}(u,v),t) \, \varepsilon \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv.
+\]
+Tổng hyperfinite và lấy phần chuẩn:
+\[
+\boxed{\int_S f \, d\vec{S} = \iint_D f(\mathbf{r}(u,v),t) \, \varepsilon \left( \frac{\partial \mathbf{r}(u,v)}{\partial u} \times \frac{\partial \mathbf{r}(u,v)}{\partial v} \right) du \, dv.}
+\]
+Viết theo thành phần 2-form:
+\[
+\boxed{\int_S f \, d\vec{S} = \left( \int_S f \, dy \wedge dz, \; \int_S f \, dz \wedge dx, \; \int_S f \, dx \wedge dy \right).}
+\]
+Chứng minh: Chiếu lên trục \(x\), vectơ \(d\vec{S}\) có thành phần \(x\) là \(\varepsilon \left(\frac{\partial \mathbf{r}}{\partial u} \times \frac{\partial \mathbf{r}}{\partial v}\right)_x du\,dv = dy \wedge dz\), hoàn toàn tương tự Bài 3 nhưng thay \(\mathbf{E}\) bằng \((f,0,0)\) cho từng thành phần.
+
+### 3. Ứng dụng vật lý: Lực áp suất thủy tĩnh / khí động học
+Gọi \(p(x,y,z,t)\) là hàm áp suất (vô hướng) của chất lưu tại điểm \((x,y,z)\) thời điểm \(t\). Áp suất luôn tác dụng lực **vuông góc hướng vào trong** bề mặt vật thể. Nếu \(d\vec{S}\) được chọn hướng ra ngoài (pháp tuyến ngoài \(\mathbf{n}\)), thì lực áp suất vô cùng bé tác dụng lên pixel là:
+\[
+d\mathbf{F}_{\text{áp suất}} = - p \, d\vec{S} = - p \mathbf{n} \, dS.
+\]
+Tổng lực áp suất lên toàn mặt kín \(S = \partial V\):
+\[
+\boxed{\mathbf{F}_{\text{áp suất}} = - \oint_{\partial V} p \, d\vec{S}.}
+\]
+
+### 4. Chứng minh các tính chất và định lý Archimedes
+
+#### a) Nếu \(p = p_0\) hằng số trên mặt kín thì lực bằng \(\mathbf{0}\)
+Ta có:
+\[
+\mathbf{F}_{\text{áp suất}} = - p_0 \oint_{\partial V} d\vec{S}.
+\]
+Xét thành phần \(x\): \(\oint_{\partial V} dy \wedge dz\). Áp dụng định lý Gauss cho trường vectơ hằng \(\mathbf{c} = (1,0,0)\):
+\[
+\oint_{\partial V} \mathbf{c} \cdot d\vec{S} = \iiint_V \operatorname{div} \mathbf{c} \, dV.
+\]
+Nhưng \(\operatorname{div} \mathbf{c} = \frac{\partial 1}{\partial x} + \frac{\partial 0}{\partial y} + \frac{\partial 0}{\partial z} = 0\). Do đó \(\oint_{\partial V} dy \wedge dz = 0\). Tương tự cho hai thành phần kia. Vậy \(\oint_{\partial V} d\vec{S} = \mathbf{0}\), suy ra \(\mathbf{F}_{\text{áp suất}} = \mathbf{0}\). Vật chìm trong chất lưu có áp suất đều bốn phía thì hợp lực bằng 0.
+
+#### b) Nếu \(p\) biến thiên: Định lý Gradient cho lực đẩy Archimedes
+Giả sử áp suất là hàm của độ sâu \(z\) (chọn trục \(z\) hướng xuống dưới), chất lỏng tĩnh có khối lượng riêng \(\rho\) hằng:
+\[
+p = p(z) = \rho g z + p_0.
+\]
+Đạo hàm của hàm \(p(z)\) theo biến độc lập \(z\):
+\[
+\frac{dp(z)}{dz} = \rho g.
+\]
+Ta chứng minh công thức tổng quát cho lực áp suất trên mặt kín \(\partial V\):
+\[
+-\oint_{\partial V} p \, d\vec{S} = - \iiint_V \nabla p \, dV.
+\]
+**Chứng minh:** Lấy một hàm vectơ hằng bất kỳ \(\mathbf{c} = (c_x, c_y, c_z)\). Xét trường vectơ \(\mathbf{G}(x,y,z,t) = p(x,y,z,t) \mathbf{c}\). Divergence của nó:
+\[
+\operatorname{div} \mathbf{G} = \frac{\partial (p c_x)}{\partial x} + \frac{\partial (p c_y)}{\partial y} + \frac{\partial (p c_z)}{\partial z} = c_x \frac{\partial p}{\partial x} + c_y \frac{\partial p}{\partial y} + c_z \frac{\partial p}{\partial z} = \mathbf{c} \cdot \nabla p.
+\]
+Áp dụng định lý Gauss:
+\[
+\oint_{\partial V} \mathbf{G} \cdot d\vec{S} = \iiint_V \operatorname{div} \mathbf{G} \, dV
+\]
+\[
+\implies \mathbf{c} \cdot \oint_{\partial V} p \, d\vec{S} = \mathbf{c} \cdot \iiint_V \nabla p \, dV.
+\]
+Vì \(\mathbf{c}\) là vectơ hằng bất kỳ, ta rút ra đẳng thức vectơ:
+\[
+\oint_{\partial V} p \, d\vec{S} = \iiint_V \nabla p \, dV.
+\]
+Với \(p = \rho g z + p_0\), gradient (hàm vectơ của các biến độc lập \(x,y,z\)) là:
+\[
+\nabla p = \left( \frac{\partial p}{\partial x}, \frac{\partial p}{\partial y}, \frac{\partial p}{\partial z} \right) = (0, 0, \rho g).
+\]
+Do đó:
+\[
+\mathbf{F}_{\text{áp suất}} = - \oint_{\partial V} p \, d\vec{S} = - \iiint_V (0, 0, \rho g) \, dV = (0, 0, -\rho g V),
+\]
+hướng ngược chiều dương trục \(z\) (tức hướng lên trên), độ lớn \(\rho g V\) — chính là **lực đẩy Archimedes**. Nếu vật chiếm thể tích \(V\) trong chất lưu, đó là trọng lượng phần chất lưu bị chiếm chỗ.
+
+---
+
+# Tổng kết bảng phân biệt 4 loại tích phân
+
+| Bài | Tích phân | Hàm nhân | Vi phân | Kiểu dữ liệu kết quả | Phụ thuộc hướng mặt? | Ý nghĩa / Dạng vi phân |
+|---|---|---|---|---|---|---|
+| 1 | \(\int_S f \, dS\) | Vô hướng \(f\) | Vô hướng \(dS>0\) | Vô hướng (số) | Không | Tích phân mặt loại 1 / mật độ vô hướng |
+| 2 | \(\int_S \mathbf{F} \, dS\) | Vectơ \(\mathbf{F}\) | Vô hướng \(dS>0\) | Vectơ | Không | Mật độ vectơ trên diện tích vô hướng |
+| 3 | \(\int_S \mathbf{E} \cdot d\vec{S}\) | Vectơ \(\mathbf{E}\) | Vectơ \(d\vec{S}\) | Vô hướng (số) | Có (đổi dấu) | Thông lượng / 2-form vô hướng \(\omega_{\mathbf{E}}\) |
+| 4 | \(\int_S f \, d\vec{S}\) | Vô hướng \(f\) | Vectơ \(d\vec{S}\) | Vectơ | Có (đổi dấu) | 2-form nhận giá trị vectơ / lực áp suất |
+
+---
+
+# Giải mã triệt để mối liên hệ với NSA và quy tắc hàm số
+
+1. **Không có "điểm trống" trong trường vectơ:** Trong \(\mathbb{R}^*\), mỗi điểm chuẩn có monad vô cùng bé. Các đạo hàm riêng \(\frac{\partial E_x(x,y,z,t)}{\partial x}\) thực chất là tỷ số sai phân hyperreal giữa hai điểm trong monad. Divergence là tổng các tỷ số đó, hoàn toàn nhất quán.
+2. **\(dx, dy, dz\) trong dạng vi phân:** Khi viết \(dx \wedge dy\), \(dx\) là dạng 1-form đo hình chiếu của vectơ tiếp tuyến lên trục \(x\). Khi thay vectơ tiếp tuyến bằng \(d\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}du\), nó cho \(dx_u = \frac{\partial x(u,v)}{\partial u}du\), tuân thủ đúng ký hiệu Leibniz \(\frac{\partial x(u,v)}{\partial u}du\).
+3. **Không dùng tham số:** \(u,v\) được gọi là biến độc lập của ánh xạ bề mặt; \(x(u,v), y(u,v), z(u,v)\) là hàm phụ thuộc. Khi đưa trường \(\mathbf{E}(x,y,z,t)\) lên mặt, ta dùng hàm hợp \(\mathbf{E}(x(u,v),y(u,v),z(u,v),t)\). Nếu cần đạo hàm theo \(t\) khi bề mặt chuyển động, ta dùng quy tắc chuỗi đa biến:
+\[
+\frac{d}{dt}\left[ f(x(u,v,t), y(u,v,t), z(u,v,t), t) \right] = \frac{\partial f}{\partial x}\frac{\partial x(u,v,t)}{\partial t} + \frac{\partial f}{\partial y}\frac{\partial y(u,v,t)}{\partial t} + \frac{\partial f}{\partial z}\frac{\partial z(u,v,t)}{\partial t} + \frac{\partial f}{\partial t}.
+\]
+Tất cả đều chỉ dùng biến độc lập và hàm phụ thuộc, chỉ dùng ký hiệu Leibniz, loại bỏ hoàn toàn mọi mơ hồ của lối viết tắt Giải tích cổ điển.
