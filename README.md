@@ -26,6 +26,7 @@ Thậm chí, từ lúc tôi bắt đầu viết tài liệu này, tôi còn chư
 
 Mặc dù các file chủ yếu là .md (markdown), tuy nhiên github thường xuyên xuất hiện nhiều lỗi hiển thị (chứ bản thân file đó không có lỗi), hãy đổi sang ứng dụng/phần mềm/web hiển thị khác khi phát hiện lỗi.
 
+Giáo dục ngày nay tỏ ra thường xuyên xoay quanh việc cố tình/vô tình đơn giản hóa những định nghĩa nền tảng và chặt chẽ của các khái niệm, các ký hiệu,... của Toán học & Vật Lý, và nó có thể (HOẶC KHÔNG) giúp dễ hiểu hơn, nhìn chung nó có thể giúp dễ hiểu lúc ban đầu, và về sau có thể chỉ cần chỉnh sửa nhẹ và dần dần để hiểu ở tầng định nghĩa chặt chẽ gốc, nhưng cũng có thể gây ra ảo giác nặng nề và làm cho về sau cực kỳ mệt mỏi với việc phải học lại định nghĩa gốc, hoặc tệ hơn là họ có thể cả đời tin rằng mình đã hiểu rõ nền tảng, định nghĩa chặt chẽ.
 
 # Bắt đầu xem
 
