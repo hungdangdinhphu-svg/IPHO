@@ -46,7 +46,7 @@ VPhO Problems and Solutions : https://olimpicos.net/vpho/
 
 "Vietnam's national olympiad for upper-secondary students (Kỳ thi chọn học sinh giỏi quốc gia THPT), set by the Ministry of Education and Training: two written papers on consecutive days, with a practical day in some years. Each edition is named for the school year it closes; the best scorers go on to the team selection test."
 
-Xin hãy cân nhắc đọc hết toàn bộ :
+Xin hãy cân nhắc đọc hết toàn bộ (Nếu muốn mở rộng hơn cho Vật Lý Lý Thuyết hoặc đi sâu thêm vào các ngành khác, bạn cứ tự mở rộng chứ không nhất thiết là chỉ danh sách bên dưới) :
 
 https://vi.wikipedia.org/wiki/C%C6%A1_h%E1%BB%8Dc ; https://en.wikipedia.org/wiki/Newtonian%20mechanics ; 
 
