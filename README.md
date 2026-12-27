@@ -40,6 +40,8 @@ Thứ tự đọc: (4) -> (3) -> (1)
 
 (4) Content compliant with mathematics : https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/Formal%20(pl)/2.md
 
+**Quy tắc phòng thi kinh dị 36 (VLTN):** https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/Quy%20t%E1%BA%AFc%20kinh%20d%E1%BB%8B%20ph%C3%B2ng%20thi%2036
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
