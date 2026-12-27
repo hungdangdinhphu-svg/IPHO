@@ -17,7 +17,7 @@ Vì tôi biết có rất nhiều vấn đề xoay quanh tính chặt chẽ, s�
 
 "tự nhiên không hề có 'ranh giới tựa các môn học riêng biệt'—chỉ có một thực tại duy nhất đang vận hành"
 
-**Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.**
+**Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.** Thực tế, tôi chỉ toàn sử dụng những nguồn tài liệu mà đã đăng công khai trên internet, còn những tài liệu kín mà cần phải trả tiền hoặc tài liệu lớp học riêng từ chưa được công khai trên mạng, tôi sẽ không đưa lên. Tuy nhiên, nó vẫn rất đầy đủ (nếu không muốn nói là dư thừa) kiến thức.
 
 Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
 
