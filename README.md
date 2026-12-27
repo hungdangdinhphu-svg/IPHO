@@ -42,6 +42,12 @@ Thứ tự đọc: (4) -> (3) -> (1)
 
 **Quy tắc phòng thi kinh dị 36 (VLTN):** https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/Quy%20t%E1%BA%AFc%20kinh%20d%E1%BB%8B%20ph%C3%B2ng%20thi%2036
 
+VPhO Problems and Solutions : https://olimpicos.net/vpho/
+
+"Vietnam's national olympiad for upper-secondary students (Kỳ thi chọn học sinh giỏi quốc gia THPT), set by the Ministry of Education and Training: two written papers on consecutive days, with a practical day in some years. Each edition is named for the school year it closes; the best scorers go on to the team selection test."
+
+
+
 ---
 
 # Motivation & "Meta", "General", "Purpose", "Method",... ?
