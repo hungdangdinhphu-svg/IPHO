@@ -52,7 +52,7 @@ https://vi.wikipedia.org/wiki/C%C6%A1_h%E1%BB%8Dc ; https://en.wikipedia.org/wik
 
 https://vi.wikipedia.org/wiki/Nhi%E1%BB%87t_h%E1%BB%8Dc ;
 
-https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_t%E1%BB%AB_h%E1%BB%8Dc ;
+https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_t%E1%BB%AB_h%E1%BB%8Dc ; https://en.wikipedia.org/wiki/Electromagnetism
 
 https://vi.wikipedia.org/wiki/Quang_h%E1%BB%8Dc ;
 
