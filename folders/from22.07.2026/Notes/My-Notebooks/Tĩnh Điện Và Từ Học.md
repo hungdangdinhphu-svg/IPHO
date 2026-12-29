@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/cu3cq0en8g1hdo4bsx
+
 # THƯ VIỆN CÔNG CỤ & THUẬT TOÁN "TÌM CHỖ" — TĨNH ĐIỆN, TỪ HỌC
 *(Hoàn thành Vấn đề 1 = nhận diện công cụ + tiền xử lý; Vấn đề 2 = chuyển Vật Lý → Toán. Không đụng Vấn đề 3.)*
 
