@@ -232,6 +232,9 @@ Cách nhớ: E là vectơ cực, B là giả vectơ nên hai quy tắc "ngược
 - **BẪY:** cực đại công suất trên nguồn ≠ cực đại công suất trên tải; công suất cực đại theo R khác cực đại theo biến khác.
 
 ### D.15. THUẬT TOÁN GIẢI MẠCH ĐIỆN (trả lời trực tiếp ví dụ mạch điện của bạn)
+
+Mẹo đại số mạnh cho Nodal Analysis: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/RESEARCH/NodalAnalysis
+
 **Bước 0 — Tiền xử lý:** T1 (gộp nút), T2 (đối xứng), T3, T4, T5.
 
 **Bước 1 — Đếm & chọn phương pháp:** cho mạch có b nhánh, n nút:
