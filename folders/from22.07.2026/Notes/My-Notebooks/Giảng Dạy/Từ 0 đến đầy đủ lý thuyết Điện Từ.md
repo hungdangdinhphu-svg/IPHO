@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/68o80v5sv2s09hcp4y
+
 # HÀNH TRÌNH TỪ SỐ 0 ĐẾN HSGQG: ĐIỆN–TỪ HỌC QUA LĂNG KÍNH CƠ HỌC & GIẢI TÍCH
 
 > **Ghi chú dành cho người đọc (bạn lớp 8, đã biết Cơ học + Giải tích):** Tài liệu gốc bạn nhận là "bản đồ" của một người đã học xong Điện–Từ. Bạn đang đứng *trước* bản đồ đó. Nhiệm vụ của tôi là **dựng lại toàn bộ lãnh thổ** từ đầu, dùng ngôn ngữ bạn đã thạo (lực, thế năng, đạo hàm, tích phân, đối xứng) làm bàn đạp. Mỗi khái niệm mới tôi sẽ: (1) nói **bản chất vật lý**, (2) **so sánh với cơ học**, (3) **viết toán**, (4) **ví dụ mẫu**, (5) **bài tập**. Cuối cùng tôi quay lại *giải mã* từng phần của file gốc.
