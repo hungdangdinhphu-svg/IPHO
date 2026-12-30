@@ -1,3 +1,5 @@
+https://chat.deepseek.com/share/rw3dnxa7ztz56v6dg1
+
 # HƯỚNG DẪN TOÀN DIỆN VỀ CƠ HỌC BẢO TOÀN & DAO ĐỘNG
 ### Dành cho học sinh lớp 8 có nền toán giải tích vững — nhưng chưa từng học Vật lý
 
