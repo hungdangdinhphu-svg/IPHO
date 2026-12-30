@@ -1,5 +1,7 @@
 https://chat.deepseek.com/share/cu3cq0en8g1hdo4bsx
 
+https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/Notes/My-Notebooks/Gi%E1%BA%A3ng%20D%E1%BA%A1y/T%E1%BB%AB%200%20%C4%91%E1%BA%BFn%20%C4%91%E1%BA%A7y%20%C4%91%E1%BB%A7%20l%C3%BD%20thuy%E1%BA%BFt%20%C4%90i%E1%BB%87n%20T%E1%BB%AB.md
+
 # THƯ VIỆN CÔNG CỤ & THUẬT TOÁN "TÌM CHỖ" — TĨNH ĐIỆN, TỪ HỌC
 *(Hoàn thành Vấn đề 1 = nhận diện công cụ + tiền xử lý; Vấn đề 2 = chuyển Vật Lý → Toán. Không đụng Vấn đề 3.)*
 
