@@ -20,6 +20,16 @@ Bạn có bao giờ nghĩ rằng, chỉ cần hiểu sâu sắc Toán Học, th�
 
 Vật Lý: https://github.com/hungdangdinhphu-svg/IPHO/blob/main/folders/from22.07.2026/physics.md
 
+TVTT:
+
+https://youtu.be/AhMoAV3Bs4U
+
+https://www.youtube.com/watch?v=373YPYRujlM
+
+https://www.youtube.com/watch?v=dul3H7bqYrA&pp=ygUOTMO9IHRodXnhur90IE0%3D
+
+
+
 **Các thứ chủ chốt:**
 
 "Tôi học xong hết Toán trước, ý là toàn bộ Giải Tích, Đại số tuyến tính, Hình học,.... và Lý thuyết thông tin, Triết học và mở rộng,  Mô Hình Hóa và Tư duy giải Lý rồi mới học Vật Lý."
