@@ -26,6 +26,14 @@ Sau đó đưa file .md đó cho AI rồi gõ :
 
 "Hãy chỉnh sửa cho bài tập Vật Lý này chặt chẽ tuyệt đối và logic, hạn chế tối đa các từ ngữ 'tối nghĩa', 'lấp liếm', 'hán việt' nếu có, hãy đưa hết về ngôn ngữ chặt chẽ toán học. Và viết lại toàn bộ để đảm bảo toàn bộ bài logic, không bị thiếu các 'điều kiện', 'điều kiện biên', các điều kiện 'ngầm hiểu' không được phép tồn tại mà không được nêu rõ tường minh ra."
 
+6. Giảng sâu sắc đầy đủ thống nhất (mạnh nhất) cho vật lý :
+
+"Đây là nhiệm vụ rất khó nhằn và cần hướng dẫn rất dài: 
+
+Bạn hãy giảng cực kỳ chi tiết, bao gồm các ví dụ giải mẫu từ dễ -> khó, các bài tập từ cơ bản -> khó -> HSGQG Lý; Và giảng cực kỳ kỹ bản chất vật lý, thực tế cho mỗi dạng mới, mỗi lý thuyết, mỗi khái niệm mới; 
+
+Vì sao lại là toàn bộ? Vì thực tế, mục tiêu là để bạn học sinh kia có thể hiểu toàn bộ file .md mà tôi đã gửi cho bạn, nhưng bạn ấy mới lớp 8, tức nói thẳng ra là chưa hề biết gì về cái phần trong file .md tôi đã gửi cho bạn); Nhưng toán học (giải tích, tích phân, đạo hàm, giải tích đa biến,...) thì hiểu sâu sắc rồi, yên tâm;"
+
 
 
 
