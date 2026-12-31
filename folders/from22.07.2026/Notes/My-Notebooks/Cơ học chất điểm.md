@@ -1018,6 +1018,8 @@ Thực tế sai vì mặc dù khi ta phân tích lực của hệ ở trạng th
 
 Tức, ta cần phân tích lực cho đầy đủ các trạng thái cho từng vật trong hệ để hạn chế ảo giác.
 
+Kỹ hơn, nếu ta nghĩ cây trước lúc va chạm mà vẫn có lực do đất (thực tế là triệt tiêu rồi) tác dụng lên, thì cây nó sẽ tự di chuyển dù có đạn bắn hay ai đẩy cái cây hay không, tức là cây đi bộ =))
+
 - **Kiểu CHỖ:** (Σ, khoảng thời gian [t₁, t₂], phương e).
 - **Nội dung:**
   - **p** = m**v**; ΣF_ext = d**P**/dt.
