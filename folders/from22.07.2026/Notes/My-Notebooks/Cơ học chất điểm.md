@@ -1029,6 +1029,8 @@ Nếu điều này thỏa mãn: dP_e(t)/dt = tổng hợp lực của hệ là h
 Có thể thấy rằng cái bẫy ở trên (phản ví dụ ở trên) là dựa vào việc nó cố tình cho t rời khỏi đoạn [a,b] (trạng thái đầu, trạng thái cuối, với trạng thái đầu trong [a,b] còn trạng thái sau thì không);
 
 
+**Thật sự đáng lo: Vậy nên, đây chính là lý do ta cần đầy đủ công cụ toán học giải tích chặt chẽ, cũng như tôi nói thật là rất có thể nên cực kỳ hạn chế tin tưởng vào các phát biểu từ các giáo trình, bài giảng trên trường, bạn nên lên wiki và tự lên mạng đọc định nghĩa gốc rễ chặt chẽ tổng quát nhất của nó, và hiểu đầy đủ.**
+
 
 - **Kiểu CHỖ:** (Σ, khoảng thời gian [t₁, t₂], phương e).
 - **Nội dung:**
