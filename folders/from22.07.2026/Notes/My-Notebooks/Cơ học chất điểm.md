@@ -1012,6 +1012,12 @@ Rất là Ok: https://chat.deepseek.com/share/dtt66wfhuqv2een3fh
 
 ### C1. Xung lượng và bảo toàn động lượng **[C]**
 
+Một ví dụ phản trực giác: Khi ta bắn đạn vào cây gỗ, xét hệ gồm gỗ và đạn thì hệ này bảo toàn động lượng theo phương ngang (x);
+
+Thực tế sai vì mặc dù khi ta phân tích lực của hệ ở trạng thái đầu (chưa va chạm) thì cây phương ngang không bị tác dụng lực gì, tương tự với viên đạn (với góc nhìn, canh thời điểm đúng cách) giữ nguyên vận tốc (với không có lực cản không khí). Nhưng ở trạng thái sau, khi đạn va chạm với cây, cây vốn bị đất giữ chặt lại nên lý tưởng thì cây không hề chuyển động (nó nghe khá giống ma sát nghỉ), tức cây bị ngoại lực tác dụng lên (là đất).
+
+Tức, ta cần phân tích lực cho đầy đủ các trạng thái cho từng vật trong hệ để hạn chế ảo giác.
+
 - **Kiểu CHỖ:** (Σ, khoảng thời gian [t₁, t₂], phương e).
 - **Nội dung:**
   - **p** = m**v**; ΣF_ext = d**P**/dt.
