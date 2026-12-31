@@ -1020,6 +1020,16 @@ Tức, ta cần phân tích lực cho đầy đủ các trạng thái cho từng
 
 Kỹ hơn, nếu ta nghĩ cây trước lúc va chạm mà vẫn có lực do đất (thực tế là triệt tiêu rồi) tác dụng lên, thì cây nó sẽ tự di chuyển dù có đạn bắn hay ai đẩy cái cây hay không, tức là cây đi bộ =))
 
+Nên là ta nên quy ước như vầy: t thuộc [a,b], tức là chỉ cần t lệch ra khỏi đoạn [a,b] thì coi như không còn chặt chẽ nữa;
+
+P_e(t) là hàm động lượng của hệ theo thời gian t và phương e,
+
+Nếu điều này thỏa mãn: dP_e(t)/dt = tổng hợp lực của hệ là hàm F_ext,hệ,e(t) = 0 với mọi t thuộc [a,b] thì theo phương e, và t trong [a,b] có bảo toàn động lượng;
+
+Có thể thấy rằng cái bẫy ở trên (phản ví dụ ở trên) là dựa vào việc nó cố tình cho t rời khỏi đoạn [a,b] (trạng thái đầu, trạng thái cuối, với trạng thái đầu trong [a,b] còn trạng thái sau thì không);
+
+
+
 - **Kiểu CHỖ:** (Σ, khoảng thời gian [t₁, t₂], phương e).
 - **Nội dung:**
   - **p** = m**v**; ΣF_ext = d**P**/dt.
