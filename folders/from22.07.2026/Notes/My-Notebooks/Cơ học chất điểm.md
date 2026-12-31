@@ -917,6 +917,10 @@ Tọa độ suy rộng + Lagrangian. Chọn vị trí nêm là \(x\), vị trí 
 
 Nhắc lại nguyên lý ở 1.6: **mỗi định luật bảo toàn là một máy khử ẩn.** Vì vậy mỗi thẻ ở đây có mục "Suf-test" dưới dạng thuật toán kiểm điều kiện, đây là nơi phép "duyệt từng pixel" trong README hiệu quả nhất.
 
+Đóng góp mới nhất cho phần này từ 31/12/2026:
+
+https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/Notes/My-Notebooks/baitap/T%C3%B3m%20t%E1%BA%AFt%20l%C3%BD%20thuy%E1%BA%BFt%20ch%E1%BA%B7t%20ch%E1%BA%BD%20h%C6%A1n%20v%C3%A0%20d%E1%BB%85%20hi%E1%BB%83u%20h%C6%A1n%20h%E1%BB%87%20th%E1%BB%91ng%20h%C6%A1n%20cho%20b%E1%BA%A3o%20to%C3%A0n%2C%20va%20ch%E1%BA%A1m%2C%20c%C3%B4ng%2C%20c%C3%B4ng%20su%E1%BA%A5t%2C%20xung%2C%20n%C4%83ng%20l%C6%B0%E1%BB%A3ng%20c%C3%A1c%20ki%E1%BB%83u
+
 ---
 
 Bài toán mẫu: Một hạt khối lượng m trượt không ma sát trên một vòng dây tròn bán kính R. Vòng dây này quay đều với vận tốc góc w quanh trục thẳng đứng đi qua tâm của nó.
