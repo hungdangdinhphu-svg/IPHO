@@ -30,6 +30,8 @@ Giáo dục ngày nay tỏ ra thường xuyên xoay quanh việc cố tình/vô 
 
 "Sự bùng nổ tri thức khoa học phần lớn là bùng nổ về chi tiết ở những tầng "vụn vặt", còn cấu trúc nguyên lý gốc rễ thì ngày vẫn được nén lại tinh gọn và giải thích rõ ràng minh bạch hơn. Chủ yếu là lý thuyết hiệu dụng và các cơ sở gốc liên kết giữa các lý thuyết hiệu dụng đó. Dĩ nhiên là nói 'vụn vặt' cho vui thôi chứ nó rất quan trọng, hẳn là không thể thiếu. Nhưng nó cho ta quyền tập trung phần lớn sức của mình vào một ngành có thể ở đỉnh cao theo một cách nào đó. Ý tôi là tri thức khoa học vốn có tính logic rất mạnh nên sẽ thật tốt khi ta biết cách học tập tinh vi để 'nén' chúng lại đúng cách, cả toán học cũng vậy, hiển nhiên."
 
+Vật lý học (thường gọi tắt là vật lý, lý hoặc lí) là ngành khoa học tự nhiên nghiên cứu vật chất, các thành phần cơ bản của nó, chuyển động và tương tác trong không gian và thời gian, cùng với năng lượng và lực.
+
 # Bắt đầu xem
 
 Thứ tự đọc: (4) -> (3) -> (1)
