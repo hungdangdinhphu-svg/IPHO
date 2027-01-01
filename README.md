@@ -119,7 +119,7 @@ Backup ở Drive (12/10/2026 - DD/MM/YYYY), nhưng là phiên bản cũ: https:/
 
 Content: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/profile/content
 
-
+from VN, https://youtu.be/NCPCoAtCqfc?list=RDNCPCoAtCqfc 
 
 
 
