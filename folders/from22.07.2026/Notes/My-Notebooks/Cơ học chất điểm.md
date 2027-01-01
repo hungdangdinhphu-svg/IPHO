@@ -812,6 +812,8 @@ với dm/dt là tốc độ đổi khối lượng của vật (âm khi phóng r
 - **Trình tự cố định (V1):** (1) Chọn hệ **cố định về mặt vật chất tại t** (gồm phần chính + phần dm sắp vào/ra); (2) viết p(t + dt) − p(t) = F_ext·dt; (3) chuyển thành d**p**/dt; (4) chiếu.
 - **Bẫy:** Dùng **bảo toàn cơ năng** khi có va chạm mềm/mắt xích dừng đột ngột (mất năng lượng); áp dụng F = m dv/dt sai; nhầm hệ quy chiếu của **u**.
 
+https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/Notes/My-Notebooks/T%C3%AAn%20l%E1%BB%ADa%20Meshchersky%20C%C6%A1%20h%E1%BB%8Dc
+
 ---
 
 ### D9. Hệ quy chiếu chuyển động có gia tốc tịnh tiến **[C]**
