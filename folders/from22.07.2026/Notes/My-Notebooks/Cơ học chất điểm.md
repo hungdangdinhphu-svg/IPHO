@@ -924,6 +924,8 @@ Nhắc lại nguyên lý ở 1.6: **mỗi định luật bảo toàn là một m
 https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/Notes/My-Notebooks/baitap/T%C3%B3m%20t%E1%BA%AFt%20l%C3%BD%20thuy%E1%BA%BFt%20ch%E1%BA%B7t%20ch%E1%BA%BD%20h%C6%A1n%20v%C3%A0%20d%E1%BB%85%20hi%E1%BB%83u%20h%C6%A1n%20h%E1%BB%87%20th%E1%BB%91ng%20h%C6%A1n%20cho%20b%E1%BA%A3o%20to%C3%A0n%2C%20va%20ch%E1%BA%A1m%2C%20c%C3%B4ng%2C%20c%C3%B4ng%20su%E1%BA%A5t%2C%20xung%2C%20n%C4%83ng%20l%C6%B0%E1%BB%A3ng%20c%C3%A1c%20ki%E1%BB%83u
 
 
+https://chat.deepseek.com/share/rw3dnxa7ztz56v6dg1
+
 https://vi.wikipedia.org/wiki/M%C3%B4_men_l%E1%BB%B1c#/media/T%E1%BA%ADp_tin:Torque_animation.gif
 
 
