@@ -56,7 +56,7 @@ VPhO Problems and Solutions : https://olimpicos.net/vpho/ ; https://github.com/h
 
 Xin hãy cân nhắc đọc hết toàn bộ (Nếu muốn mở rộng hơn cho Vật Lý Lý Thuyết hoặc đi sâu thêm vào các ngành khác, bạn cứ tự mở rộng chứ không nhất thiết là chỉ danh sách bên dưới) :
 
-https://vi.wikipedia.org/wiki/C%C6%A1_h%E1%BB%8Dc ; https://en.wikipedia.org/wiki/Newtonian%20mechanics ; 
+https://vi.wikipedia.org/wiki/C%C6%A1_h%E1%BB%8Dc ; https://en.wikipedia.org/wiki/Newtonian%20mechanics ; https://vi.wikipedia.org/wiki/C%C6%A1_h%E1%BB%8Dc_m%C3%B4i_tr%C6%B0%E1%BB%9Dng_li%C3%AAn_t%E1%BB%A5c ;
 
 https://vi.wikipedia.org/wiki/Nhi%E1%BB%87t_h%E1%BB%8Dc ;
 
